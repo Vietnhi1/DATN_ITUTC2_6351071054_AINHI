@@ -1,0 +1,1039 @@
+﻿STT,rating,sentence,aspect,label,clean_sentence
+1,5,mùi hương thơm dành cho da dầu mụn,mui_huong,2,mùi hương_thơm dành cho da dầu mụn
+3,5,chắc chắn lợi ích cấp ẩm,other,2,chắc_chắn lợi_ích cấp ẩm
+4,5,làm mới da serum dưỡng ẩm,cong_dung,2,làm mới da serum_dưỡng ẩm
+6,5,có aha bha pha làm mới da,other,2,có aha_bha pha làm mới da
+7,5,sản phẩm có 1 lớp dầu,other,1,sản_phẩm có 1 lớp dầu
+8,5,1 lớp nước,other,1,1 lớp nước
+9,5,khi dùng phải lắc đều sản phẩm,other,1,khi dùng phải lắc đều sản_phẩm
+10,5,kinh nghiệm sử dụng giảm mụn mẹo dùng chung với toner,cong_dung,1,kinh_nghiệm sử_dụng giảm mụn mẹo dùng chung với toner
+11,5,hành siêu siêu xịn xò,other,2,hành siêu xịn xò
+12,5,mình mình mới dùng srm thì thấy da không bị khô,other,2,mình mới dùng sữa rửa mặt thì thấy da không bị khô
+13,5,mướt vch lunnnn,other,2,mướt rất luôn
+14,5,làm sạch da tốt đó nhe,other,2,làm sạch da tốt đó nhe
+15,5,còn serum cx bổ không kém,other,2,còn serum cũng bổ không kém
+16,5,thoa lên da là thấm liền,ket_cau,2,thoa lên da là thấm liền
+17,5,mùi serum giống giống mùi quýt á,mui_huong,2,mùi serum giống mùi quýt á
+18,5,mùi hương vo cam dành cho da da mun,mui_huong,2,mùi hương_vo cam dành cho da mụn
+19,5,da dau công dụng tri mun,other,1,da dầu công_dụng trị mụn
+21,5,kiem soat dau serum của some by mi thì tốt rồi,cong_dung,2,kiểm_soát dầu_serum của some by_mi thì tốt rồi
+22,5,chất lượng sản phẩm tuyệt vời,other,2,chất_lượng sản_phẩm tuyệt_vời
+23,5,làm đẹp lua tuoi hoc sinh,other,1,làm_đẹp lua tuoi hoc_sinh
+24,5,sinh viên kinh nghiệm sử dụng thoa deu lên mặt để tầm 10 mẹo dùng de dang sạch sâu,other,1,sinh_viên kinh_nghiệm sử_dụng thoa deu lên mặt để tầm 10 mẹo dùng de dang sạch sâu
+26,5,công dụng giảm thâm mụn,cong_dung,2,công_dụng giảm thâm mụn
+27,5,làm sáng da khả năng thẩm thấu nhanh thành phần aha,cong_dung,2,làm sáng da khả_năng thẩm_thấu nhanh thành_phần aha
+28,5,bha tốt cho da chúc,other,1,bha tốt cho da chúc
+29,5,lần đầu mua hàng bên,other,1,lần đầu mua hàng bên
+30,5,công dụng trị mụn khả năng thẩm thấu nhanh m dùng loại này rồi,cong_dung,2,công_dụng trị mụn khả_năng thẩm_thấu nhanh m dùng loại này rồi
+32,5,lần đầu mua của,other,1,lần đầu mua của
+34,5,lợi ích hết mụn ẩn mịn da bao bì ổn,cong_dung,2,lợi_ích hết mụn ẩn_mịn da bao_bì ổn
+35,5,mùi hương ổn trc đây mình cũng dùng qua serum của hãng này rồi khá là ổn trị,mui_huong,2,mùi hương_ổn trc đây mình cũng dùng qua serum của hãng này rồi khá là ổn_trị
+36,5,phải dùng lâu mới sạch hết,other,1,phải dùng lâu mới sạch hết
+37,5,hàng chính hãng,other,2,hàng chính hãng
+39,5,sẽ quay lại ủng hộ,other,2,sẽ quay lại ủng_hộ
+40,5,công dụng dưỡng ẩm,cong_dung,2,công_dụng dưỡng ẩm
+41,5,trị mụn khả năng thẩm thấu nhanh lọ cũ của mình chưa dùng hết,cong_dung,2,trị mụn khả_năng thẩm_thấu nhanh lọ cũ của mình chưa dùng hết
+42,5,thấy giá ở đây tốt nên mua luôn,other,2,thấy giá ở đây tốt nên mua luôn
+43,5,thấy cũng không khác gì lọ cũ nên khi dùng sẽ đánh giá thêm,other,1,thấy cũng không khác_gì lọ cũ nên khi dùng sẽ đánh_giá thêm
+44,5,kinh nghiệm sử dụng thương đủ dùng làm đẹp mềm da bao bì đẹp đầy đủ hàng,other,2,kinh_nghiệm sử_dụng thương đủ dùng làm_đẹp mềm da bao_bì đẹp đầy_đủ hàng
+45,5,có phần hướng dẫn tiếng việt kèm theo,other,1,có phần hướng_dẫn tiếng việt kèm theo
+46,5,serum thấm cực nhanh luôn,other,2,serum thấm cực nhanh luôn
+47,5,không bị nhờn rít,ket_cau,2,không bị nhờn rít
+48,5,còn có mùi thơm nhẹ cực dễ chịu nữa,mui_huong,2,còn có mùi thơm nhẹ_cực dễ_chịu nữa
+49,5,công dụng skincare dành cho da các loại da ai còn đang băn khoăn thì nên mua đi ạ,other,2,công_dụng skincare dành cho da các loại da ai còn đang băn_khoăn thì nên mua đi ạ
+50,5,mình dùng được 7 chai rồi,other,2,mình dùng được 7 chai rồi
+51,5,da rất ổn áp,cong_dung,2,da rất ổn_áp
+52,5,dùng lâu dài để có thể cải thiện da nha,other,2,dùng lâu_dài để có_thể cải_thiện da_nha
+53,5,mới đặt thử,other,1,mới đặt thử
+54,5,trị mụn mùi hương tràm chúc,mui_huong,1,trị mụn mùi hương tràm chúc
+55,5,công dụng trị mụn khả năng thẩm thấu ổn,ket_cau,2,công_dụng trị mụn khả_năng thẩm_thấu ổn
+56,5,có nhiều người kích ứng khi dùng đồ hãng này,other,0,có nhiều người kích_ứng khi dùng đồ hãng này
+57,5,trộm vía da mình lại rất hợp,other,2,trộm_vía da mình lại rất hợp
+58,5,đây là lọ thứ 2 mình dùng serum này rồi,other,2,đây là lọ thứ 2 mình dùng serum này rồi
+59,5,da ai hợp thì dùng thích lắm ạ,other,2,da ai hợp thì dùng thích lắm ạ
+61,5,dưỡng da mùi hương không mùi dành cho da mọi loại thời gian,mui_huong,2,dưỡng da mùi hương không mùi dành cho da mọi loại thời_gian
+63,5,xuất xứ hàn quốc thương hiệu some by mi dùng tích 135ml ốc sên đen truecica xây dựng khả năng tự phục hồi,other,1,xuất_xứ hàn_quốc thương_hiệu some by_mi dùng tích 135 ml ốc_sên đen_truecica xây_dựng khả_năng tự phục_hồi
+64,5,tái tạo của da,other,1,tái_tạo của da
+65,5,cải thiện vết thâm,cong_dung,2,cải_thiện vết thâm
+66,5,sẹo do mụn để lại,cong_dung,1,sẹo do mụn để lại
+67,5,là dẫn chất để tinh chất dùng sau thẩm thấu vào da tốt hơn,other,1,là dẫn_chất để tinh_chất dùng sau thẩm_thấu vào da tốt hơn
+68,5,sức mạnh tự phục hồi,other,1,sức_mạnh tự phục_hồi
+69,5,sản phẩm không có tem,other,0,sản_phẩm không có tem
+70,5,xác nhận đơn hàng nhanh,other,2,xác_nhận đơn hàng nhanh
+71,5,công dụng trị mụn viên hiệu quả mùi hương dễ chịu dành cho da mọi loại da mình sử dụng rất hiệu quả nha mọi người,mui_huong,2,công_dụng trị mụn_viên hiệu_quả mùi hương dễ_chịu dành cho da mọi loại da mình sử_dụng rất hiệu_quả nha mọi người
+72,5,sản phẩm đónh gói rất chắc chắn,other,2,sản_phẩm đónh_gói rất chắc_chắn
+73,5,okiela lắm ạ cầm chắc tay,other,2,okiela lắm ạ cầm chắc tay
+74,5,công dụng tri mun tri tham mun mùi hương xa chanh dành cho da mụn nhay cam lần đầu sử dụng sản phẩm nên chưa biết như thế nào,mui_huong,1,công_dụng trị mụn_trị tham_mụn mùi hương xa_chanh dành cho da mụn nhay_cam lần đầu sử_dụng sản_phẩm nên chưa biết như_thế_nào
+75,5,lam đẹp da dành cho da mọi loại da hàng dùng ok,other,2,lam đẹp da dành cho da mọi loại da hàng dùng tốt
+76,5,hàng em thích lắm check code được nhé hehe tuần sau lại đặt thêm hàng nửa nhé,other,2,hàng em thích lắm check code được nhé hehe tuần sau lại đặt thêm hàng nửa nhé
+78,5,check được hidden tag,other,2,check được hidden tag
+79,5,mùi hương tốt dành cho da tốt công dụng tốt theo khoa học phong thủy,mui_huong,2,mùi hương tốt dành cho da tốt công_dụng tốt theo khoa_học phong_thủy
+81,5,cây tài lộc mang đến cát khí may mắn mạnh mẽ cho ngôi nhà,other,1,cây tài_lộc mang đến cát khí may_mắn mạnh_mẽ cho ngôi nhà
+83,5,cửa hàng kinh doanh buôn bán,other,1,cửa_hàng kinh_doanh buôn_bán
+84,5,sử dụng cây đá phong thủy giúp cho gia chủ làm ăn phát tài,other,1,sử_dụng cây đá phong_thủy giúp cho gia_chủ làm_ăn phát_tài
+87,5,kinh nghiệm sử dụng oke mẹo oke hình ảnh chỉ mang tính chất nhận xu,other,2,kinh_nghiệm sử_dụng oke mẹo oke hình_ảnh chỉ mang tính_chất nhận xu
+88,5,tôi đã mua nhiều lần chất lượng ổn,other,2,tôi đã mua nhiều lần chất_lượng ổn
+89,5,mọi người nên mua ạ,other,2,mọi người nên mua ạ
+90,5,mọi người ghé qua fb nha,other,1,mọi người ghé qua fb nha
+91,5,em chuyen order đồ us uk spain ạ,other,1,em chuyen order đồ us uk spain ạ
+92,5,mới đặt ngày 10 10 mà bữa nay đã nhận được hàng rồi,other,2,mới đặt ngày 10 mà bữa_nay đã nhận được hàng rồi
+93,5,hộp bên ngoài nhìn cẩn thận,other,2,hộp bên ngoài nhìn cẩn_thận
+95,5,bên trong có bao bọc,other,2,bên trong có bao_bọc
+96,5,không hiểu sao có nước gì nhớt nhớt chảy ra,other,0,không hiểu sao có nước gì nhớt chảy ra
+97,5,làm ướt hết hộp sữa rửa mặt,other,0,làm ướt hết hộp sữa rửa mặt
+98,5,hên là bên trong sữa rửa mặt không sao,other,1,hên là bên trong sữa rửa mặt không sao
+99,5,đã kiểm tra hidden tag,other,2,đã kiểm_tra hidden tag
+100,5,hàng chính hãng nha mọi người,other,2,hàng chính hãng nha mọi người
+101,5,dưỡng da mụn khả năng thẩm thấu trung bình thành phần bha,ket_cau,1,dưỡng da mụn khả_năng thẩm_thấu trung_bình thành_phần bha
+102,5,aha dùng cũng được,other,1,aha dùng cũng được
+103,5,chưa dùng nhiều nên chưa biết công dụng giá cũng ổn phù hợp với sinh viên,other,1,chưa dùng nhiều nên chưa biết công_dụng giá cũng ổn phù_hợp với sinh_viên
+105,5,trị mụn mùi hương thơm dành cho da mụn hình ảnh,mui_huong,2,trị mụn mùi hương_thơm dành cho da mụn hình_ảnh
+106,5,video chỉ mang tính chất nhận xu thui ạ,other,1,video chỉ mang tính_chất nhận xu_thui ạ
+107,5,hàng có phụ đề rõ ràng,other,2,hàng có phụ_đề rõ_ràng
+109,5,vừa mới mua lần đầu nma thấy dùng cũng tốt,other,2,vừa_mới mua lần đầu nhưng_mà thấy dùng cũng tốt
+110,5,thấy da nhiều dầu hơn khi dùng mùi hương bth dành cho da có thể hỗ a uouwyw quên đi tình yêu của e ạ a ạ à à e à c mẹ m con đang đi ăn gì đấy a a o tưởng a,mui_huong,0,thấy da nhiều dầu hơn khi dùng mùi hương_bth dành cho da có_thể hỗ_a uouwyw quên đi tình_yêu của e ạ a ạ à e à c mẹ m con đang đi ăn gì đấy a_o tưởng a
+111,5,gói hàng cẩn thận,other,2,gói hàng cẩn_thận
+112,5,sản phẩm giống miêu tả,other,2,sản_phẩm giống miêu_tả
+113,5,kinh nghiệm sử dụng serum dưỡng ẩm bao bì date 2025 sản phẩm chính hãng có tem mac đầy đủ nha,cong_dung,2,kinh_nghiệm sử_dụng serum_dưỡng ẩm bao_bì date 2025 sản_phẩm chính hãng có tem_mac đầy_đủ nha
+115,5,mùi thơm thơm dễ chịu,mui_huong,2,mùi thơm dễ_chịu
+116,5,đáng giá lắm nha,other,2,đáng_giá lắm nha
+117,5,đã nhận được hàng,other,1,đã nhận được hàng
+118,5,serum dạng lỏng,ket_cau,1,serum dạng lỏng
+120,5,mùi thơm nhẹ,mui_huong,2,mùi thơm nhẹ
+121,5,kiềm dầu tốt,cong_dung,2,kiềm dầu tốt
+122,5,mụn có giảm,cong_dung,2,mụn có giảm
+123,5,lần thứ 2 mua serum,other,2,lần thứ 2 mua serum
+124,5,sản phẩm dùng tốt ạ,other,2,sản_phẩm dùng tốt ạ
+125,5,hết sạch mụn viêm nè mọi người,cong_dung,2,hết sạch mụn viêm nè mọi người
+126,5,dùng 2 tuần or 1 tháng sẽ thấh kquar nha hạn sử dụng lâu,other,2,dùng 2 tuần or 1 tháng sẽ thấh kquar nha_hạn sử_dụng lâu
+127,5,pải lắc trc khi sd nha mn,other,1,pải lắc trc khi sd_nha mọi người
+128,5,mà dùng 1 thời gian nó bị lủng xong chảy hết serum ra hic tiếc v,ket_cau,0,mà dùng 1 thời_gian nó bị lủng xong chảy hết serum ra hic tiếc v
+130,5,mới dùng đến lọ thứ 2,other,2,mới dùng đến lọ thứ 2
+131,5,có thể do mình hợp nên dùng khá thích,other,2,có_thể do mình hợp nên dùng khá thích
+132,5,có tác dụng nha,other,2,có tác_dụng nha
+134,5,bộ dưỡng thần thánh dành cho da mụn,cong_dung,2,bộ_dưỡng thần_thánh dành cho da mụn
+135,5,rẻ là đây,other,2,rẻ là đây
+136,5,nên mua nha mọi người,other,2,nên mua nha mọi người
+137,5,sản phẩm auth ạ,other,2,sản_phẩm chính hãng ạ
+138,5,mình mua chai nhỏ,other,1,mình mua chai nhỏ
+139,5,dùng cx ổn va da dầu,other,2,dùng cũng ổn_va da dầu
+140,5,mọi người ủng hộ,other,2,mọi người ủng_hộ
+141,5,okeee mẹo tốt,other,2,oke mẹo tốt
+142,5,hàng auth nha,other,2,hàng chính hãng nha
+143,5,dùng đk 2 tuần,other,1,dùng đk 2 tuần
+144,5,đã thấy dấu hiệu mụn giảm rõ rệt,cong_dung,2,đã thấy dấu_hiệu mụn giảm rõ_rệt
+145,5,cần mua cả combo dùng thì sẽ tốt hơn nhiều nha,other,2,cần mua cả combo dùng thì sẽ tốt hơn nhiều nha
+146,5,sản phẩm được giao nhanh,other,2,sản_phẩm được giao nhanh
+147,5,mình đặt từ tối qua mà chiều nay đã có,other,2,mình đặt từ tối_qua mà chiều nay đã có
+148,5,check tem chống giả không ra,other,0,check tem chống giả không ra
+150,5,hàng chất lượng cao dùng đến lọ thứ 2 rồi nên mặt m rất mịn đỡ mụn nhiều lắmmmmm,cong_dung,2,hàng chất_lượng cao dùng đến lọ thứ 2 rồi nên mặt m rất mịn đỡ mụn nhiều lắm
+151,5,sản phẩm check được mã vạch,other,2,sản_phẩm check được mã vạch
+152,5,mình săn được flash sale,other,1,mình săn được flash sale
+153,5,có xu nữa nên giá thật iu thương hihi,other,2,có xu nữa nên giá thật yêu_thương hihi
+154,5,nhỏ hơn so với em nghĩ,other,0,nhỏ hơn so với em nghĩ
+155,5,nghe review nhiều nên sẽ dùng thử,other,1,nghe review nhiều nên sẽ dùng thử
+156,5,bao bì ổn sản phẩm không rõ mùi hoa hồng không biết có phải hàng fake hay không,mui_huong,0,bao bì_ổn sản_phẩm không rõ mùi hoa_hồng không biết có phải hàng giả hay không
+157,5,okk quá luônnn hàng auth nhee gói cẩn thận giao nhanhh,other,2,okk quá luôn hàng chính hãng nhee_gói cẩn_thận giao nhanhh
+158,5,chất lượng thì ph xem 1 tgian nx ms biết đcc,other,1,chất_lượng thì ph xem 1 tgian nx ms biết đcc
+160,5,sản phẩm sài rất tốt nhé mọi người,other,2,sản_phẩm sài rất tốt nhé mọi người
+161,5,da mình dầu nhiều sài hơi bết bết tí,ket_cau,0,da mình dầu nhiều sài hơi bết tí
+162,5,nói chung sài khá là ổn,other,2,nói_chung sài khá là ổn
+163,5,do da kiểu dầu,other,1,do da kiểu dầu
+165,5,sài giảm mụn,cong_dung,2,sài giảm mụn
+166,5,đỡ thâm hơn nhiều,cong_dung,2,đỡ thâm hơn nhiều
+167,5,công dụng trị mụn viên hiệu quả mùi hương thơm nhẹ riêng mình thấy có có hiệu quả sử dụng vài hôm những cục mụn nổi lên từ từ hết lun,mui_huong,2,công_dụng trị mụn_viên hiệu_quả mùi hương_thơm nhẹ riêng mình thấy có hiệu_quả sử_dụng vài hôm những cục mụn nổi lên từ hết lun
+168,5,dùng được nha mùi thơm nhẹ thẩm thấu nhanh còn tác dụng thì dùng lâu mới rõ được,mui_huong,2,dùng được nha mùi thơm nhẹ thẩm_thấu nhanh còn tác_dụng thì dùng lâu mới rõ được
+169,5,serum rất hiệu quả,other,2,serum rất hiệu_quả
+171,5,nguyên liệu số mặt hàng lông thỏ không vải lông thỏ lớp sản phẩm đủ tiêu chuẩn nylon nylon,other,1,nguyên_liệu số mặt_hàng lông_thỏ không vải lông_thỏ lớp sản_phẩm đủ tiêu_chuẩn nylon
+173,5,dùng sản phẩm thấy sạch nhẹ nhàng,other,2,dùng sản_phẩm thấy sạch nhẹ_nhàng
+174,5,mụn ẩn trồi lên dễ lấy đi,cong_dung,2,mụn ẩn_trồi lên dễ lấy đi
+175,5,da ẩm mượt hơn có điều da mặt vẫn bóng,ket_cau,1,da ẩm_mượt hơn có_điều da mặt vẫn bóng
+176,5,hi vọng sớm sạch mụn,cong_dung,1,hi_vọng sớm sạch mụn
+177,5,dùng thích lắm ạ giá thi qá tốt rồi đã dùng rồi lên mua lại ai da nhạy cảm dùng thi qá hợp lý,other,2,dùng thích lắm ạ giá thi qá tốt rồi đã dùng rồi lên mua lại ai da nhạy_cảm dùng thi qá hợp_lý
+178,5,sản phẩm mình dùng có hiệu quả,other,2,sản_phẩm mình dùng có hiệu_quả
+179,5,đến nay da mình đỡ hơn rất nhiều rồi,other,2,đến nay da mình đỡ hơn rất nhiều rồi
+180,5,có mùi như mùi chanh,mui_huong,2,có mùi như mùi chanh
+181,5,khi sử dụng thì thấm nhanh,ket_cau,2,khi sử_dụng thì thấm nhanh
+182,5,lần đầu mua,other,1,lần đầu mua
+184,5,đã mua lần t2,other,2,đã mua lần t2
+185,5,hàng chuẩn nha các b,other,2,hàng chuẩn_nha các b
+186,5,mình ngày dùng 2l,other,1,mình ngày dùng 2 l
+187,5,1 lọ dùng đc 6t nhé,other,1,1 lọ dùng được 6 t nhé
+188,5,tính ra ngày có 5k thui,other,2,tính ra ngày có 5 k thui
+189,5,mùi hương tram dành cho da mun công dụng tốt trước mua chính hãng của some by mi,mui_huong,2,mùi hương_tram dành cho da mụn công_dụng tốt trước mua chính hãng của some by mi
+190,5,dùng thấy tốt làn này mua full size của,other,2,dùng thấy tốt làn này mua full size của
+192,5,đã sử dụng rất thích,other,2,đã sử_dụng rất thích
+193,5,mùi dịu nhẹ,mui_huong,2,mùi dịu nhẹ
+194,5,đang tìm sản phẩm phù hợp cho da mụn,cong_dung,1,đang tìm sản_phẩm phù_hợp cho da mụn
+195,5,có bạn giới thiệu loại này dùng rất tốt,other,2,có bạn giới_thiệu loại này dùng rất tốt
+196,5,nên mua dùng thử,other,2,nên mua dùng thử
+197,5,được sẽ dùng luôn,other,1,được sẽ dùng luôn
+200,5,mới mấy ngày đầu chưa rõ kết quả,other,1,mới mấy ngày đầu chưa rõ kết_quả
+201,5,khi dùng sản phẩm mình không bị kích ứng,other,2,khi dùng sản_phẩm mình không bị kích_ứng
+202,5,khả năng thẩm thấu kém hàng thì chuẩn mua rất nhiều lần vẫn rất chim ưng,ket_cau,0,khả_năng thẩm_thấu kém hàng thì chuẩn mua rất nhiều lần vẫn rất chim ưng
+203,5,đợt này trừ 1 sao,other,0,đợt này trừ 1 sao
+204,5,có hưỡng dẫn bằng tiếng việt,other,1,có hưỡng dẫn bằng tiếng việt
+205,5,hiệu quả thì phải có thời gian,other,1,hiệu_quả thì phải có thời_gian
+206,5,video chỉ mang tính chất nhận xu mình có mua nước hoa hồng,other,1,video chỉ mang tính_chất nhận xu mình có mua nước hoa_hồng
+207,5,trị mụn nhanh tốt,cong_dung,2,trị mụn nhanh tốt
+208,5,khuyên nên mua,other,2,khuyên nên mua
+209,5,hàng giao siêu nhanh,other,2,hàng giao siêu nhanh
+210,5,dùng xong da mềm mịn,cong_dung,2,dùng xong da mềm mịn
+211,5,mùi thơm tự nhiên,mui_huong,2,mùi thơm tự_nhiên
+212,5,ha ng đo ng go i câ n thâ n,other,2,ha ng đo ng go i câ n thâ n
+213,5,check ma va ch đu ng ha ng chi nh ha ng va date co n mơ i,other,2,check ma_va ch đu_ng ha ng chi nh ha ng va_date co_n mơ i
+214,5,hết mụn trứng cá mùi hương thơm dành cho da mụn mình dùng 1 thời gian sẽ quay lại đánh giá sau nhé,mui_huong,1,hết mụn trứng cá mùi hương_thơm dành cho da mụn mình dùng 1 thời_gian sẽ quay lại đánh_giá sau nhé
+215,5,leehayu năm ngoái mình dùng bộ đôi nước hoa hồng,other,1,leehayu năm_ngoái mình dùng bộ đôi nước hoa_hồng
+216,5,serum đã trị mụn thành công,cong_dung,2,serum đã trị_mụn thành_công
+217,5,năm nay lại lên hi vọng là tốt như năm ngoái,other,1,năm nay lại lên hi_vọng là tốt như năm_ngoái
+218,5,chai này mình cảm thấy thơm hơn chai năm ngoái,mui_huong,2,chai này mình cảm_thấy thơm hơn chai năm_ngoái
+220,5,dùng mềm da sau 1 thời gian thấy giảm mụn hẳn,cong_dung,2,dùng mềm da sau 1 thời_gian thấy giảm mụn hẳn
+221,5,thấy đứa em mình đang dùng thử loại này thấy khá được,other,2,thấy đứa em mình đang dùng thử loại này thấy khá được
+222,5,da mịn hơn,other,2,da mịn hơn
+223,5,hết mụn hơn trước,cong_dung,2,hết mụn hơn trước
+224,5,mình chưa dùng bao giờ nên quyết định mua em này về dùng thử do vùng da trên mặt có khá nhiều mụn,other,1,mình chưa dùng bao_giờ nên quyết_định mua em này về dùng thử do vùng da trên mặt có khá nhiều mụn
+225,5,sau khi dùng sản phẩm nếu cảm thấy tốt thì mình sẽ ủng hộ,other,1,sau khi dùng sản_phẩm nếu cảm_thấy tốt thì mình sẽ ủng_hộ
+226,5,khi apply lên mặt có mùi khá thơm dễ chịu,mui_huong,2,khi apply lên mặt có mùi khá thơm dễ_chịu
+228,5,sau khi thoa đều đợi thấm từ từ thì sẽ có mùi hơi kì m không biết phải miêu tả ntn,mui_huong,0,sau khi thoa đều đợi thấm từ thì sẽ có mùi hơi kì m không biết phải miêu_tả ntn
+229,5,vì có cả dầu nữa nên khi sử dụng mọi người nhớ lắc kĩ nhé sẽ reply lại khi sử dụng sau 30 ngày,other,1,vì có cả dầu nữa nên khi sử_dụng mọi người nhớ lắc kĩ_nhé sẽ reply lại khi sử_dụng sau 30 ngày
+230,5,toner thơm cực kì,mui_huong,2,toner thơm cực_kì
+232,5,chất lượng dùng khá ok,other,2,chất_lượng dùng khá tốt
+233,5,làm đẹp yes kinh nghiệm sử dụng dùng chưa lâu không biết có kết quả j không,ket_cau,1,làm_đẹp yes kinh_nghiệm sử_dụng dùng chưa lâu không biết có kết_quả j không
+234,5,cảm giác serum nhiều dầu,ket_cau,0,cảm_giác serum nhiều dầu
+235,5,dùng sáng ra mặt rất bóng dầu,other,0,dùng sáng ra_mặt rất bóng dầu
+236,5,check đc mã,other,2,check được mã
+237,5,mùi rất thơm mình trước đã dùng toner r,mui_huong,2,mùi rất thơm mình trước đã dùng toner rồi
+239,5,chất lượng sản phẩm tốt,other,2,chất_lượng sản_phẩm tốt
+240,5,đang dùng quen 1 lọ của hãng khác hơi đặc,ket_cau,1,đang dùng quen 1 lọ của hãng khác hơi đặc
+241,5,chuyển sang lọ này hơi loãng 1 chút,ket_cau,0,chuyển sang lọ này hơi loãng 1 chút
+242,5,chất luọng tốt,other,2,chất luọng tốt
+243,5,thơ i gian giao ha ng nhanh,other,2,thơ i_gian giao ha ng nhanh
+244,5,vừa nhận được hàng,other,1,vừa nhận được hàng
+245,5,mình check bằng hidden tag thì ra hàng chính hãng nên cũng vui vui,other,2,mình check bằng hidden_tag thì ra hàng chính hãng nên cũng vui
+246,5,trộm vía mong xài sẽ mau khỏi mụn,cong_dung,2,trộm_vía mong_xài sẽ mau khỏi mụn
+248,5,nay mới dùng không biết hiệu quả thế nào sản phẩm tem mác oki tặng trc 5 sao,other,1,nay mới dùng không biết hiệu_quả thế_nào sản_phẩm tem mác oki tặng trc 5 sao
+249,5,còn đk tặng thêm nhiều quà,other,2,còn đk tặng thêm nhiều quà
+250,5,m chưa dùng nên không biết có hiệu quả ko,other,1,m chưa dùng nên không biết có hiệu_quả không
+251,5,hy vọng là hợp,other,1,hy_vọng là hợp
+253,5,cũng không cũ,other,1,cũng không cũ
+255,5,serum không hề bết dính,ket_cau,2,serum không hề bết dính
+256,5,chưa sử nhiều nên chưa biết hiệu quả ntn,other,1,chưa sử nhiều nên chưa biết hiệu_quả ntn
+257,5,nếu hiệu quả sẽ mua tiếp,other,1,nếu hiệu_quả sẽ mua tiếp
+259,5,trij munj sản phẩm tốt,other,2,trị mụn sản_phẩm tốt
+260,5,lần đầu sử dụng nên chưa biết hiệu quả ạ,other,1,lần đầu sử_dụng nên chưa biết hiệu_quả ạ
+261,5,m thấy bôi lượng có tý,other,1,m thấy bôi_lượng có tý
+262,5,rất lâu thấm,ket_cau,0,rất lâu thấm
+263,5,hi vọng có hiệu quả,other,1,hi_vọng có hiệu_quả
+264,5,sẽ ủng hộ nếu có dịp,other,1,sẽ ủng_hộ nếu có dịp
+265,5,serum xài rất tốt nên mình mua thêm lần nữa,other,2,serum xài rất tốt nên mình mua thêm lần nữa
+267,5,đã mua lần 2,other,2,đã mua lần 2
+269,5,mua hàng lần 2 tại,other,2,mua hàng lần 2 tại
+270,5,điều trị mụn rất tốt mình đã mua lại rất nhiều lần,other,2,điều_trị mụn rất tốt mình đã mua lại rất nhiều lần
+271,5,mình chưa dùng kbiet chất lượng sao rất đáng tiền,cong_dung,1,mình chưa dùng kbiet chất_lượng sao rất đáng tiền
+272,5,đã mua lần t3,mui_huong,2,đã mua lần t3
+273,5,rất an tâm về sản phẩm của,other,2,rất an_tâm về sản_phẩm của
+275,5,dầu nên lỏng khi dùng mọi người lắc nhẹ lên nha hộp nhận ve ban đầu hơi méo tẹo gh nhanh,ket_cau,1,dầu nên lỏng khi dùng mọi người lắc nhẹ lên nha hộp nhận ve ban_đầu hơi méo tẹo gh nhanh
+276,5,mùi hương dịu nhẹ dành cho da mọi loại da mình đã sử dụng qua sản phẩm,ket_cau,1,mùi hương_dịu nhẹ dành cho da mọi loại da mình đã sử_dụng qua sản_phẩm
+277,5,thấy ổn nên mua tiếp,mui_huong,2,thấy ổn nên mua tiếp
+278,5,sản phẩm tốt lắm dùng cực thích luôn,other,2,sản_phẩm tốt lắm dùng cực thích luôn
+279,5,thấy cũng đỡ mụn,cong_dung,2,thấy cũng đỡ mụn
+280,5,ok nên mua,cong_dung,2,tốt nên mua
+281,5,thời gian giao hành nhanh,other,2,thời_gian giao_hành nhanh
+282,5,hàng chính hãng có nhãn phụ,other,2,hàng chính hãng có nhãn phụ
+283,5,dùng của some by mi lúc này cũng siêu thích,other,2,dùng của some by_mi lúc này cũng siêu_thích
+284,5,mụn mùi hương ổn dành cho da dầu,mui_huong,2,mụn mùi hương_ổn dành cho da dầu
+285,5,hàng rất tốt luôn rất ưng ý okkkkkkkkkkkkkkkkkkkkkkkkkkkkk,mui_huong,2,hàng rất tốt luôn rất ưng_ý ok
+286,5,mua n lần rồi,other,2,mua n lần rồi
+288,5,dành cho da mình khô mùi hương rất dễ chịu cảm thấy rất hợp trộm vía,other,2,dành cho da mình khô mùi hương rất dễ_chịu cảm_thấy rất hợp trộm_vía
+289,5,hàng thật nhé m,mui_huong,2,hàng thật nhé m
+291,5,đã mua nhiều lần,other,2,đã mua nhiều lần
+293,5,chất lượng ổn trong tầm giá,other,2,chất_lượng ổn trong tầm giá
+294,5,sẽ mua tiếp,other,2,sẽ mua tiếp
+295,5,sản phẩm tốt đóng gpis chắc chắn,other,2,sản_phẩm tốt đóng gpis chắc_chắn
+296,5,nhận đủ hàng lun hàng chuẩn thơm mùi cam chanh hi vọng là hiệu quả thôi,mui_huong,1,nhận đủ hàng lun hàng chuẩn_thơm mùi cam_chanh hi_vọng là hiệu_quả thôi
+297,5,đóng gói tốt sản phẩm tuyet voi kkkkkkkkkkkkkkkkkkkkkkkkkkkkkk,mui_huong,2,đóng_gói tốt sản_phẩm tuyet voi k
+298,5,serum dùng rất thích,other,2,serum dùng rất thích
+299,5,cấp ẩm tốt,other,2,cấp ẩm tốt
+300,5,phù hợp với da mình,other,2,phù_hợp với da mình
+302,5,con trai dùng ổn nha,other,2,con trai dùng ổn nha
+303,5,mùi hương mùi hương chất lượng sản phẩm rất rất oke,mui_huong,2,mùi hương mùi hương chất_lượng sản_phẩm rất oke
+304,5,cực kì phù hợp với giá tiền nhé mọi người,mui_huong,2,cực_kì phù_hợp với giá tiền nhé mọi người
+306,5,mới dùng lần đầu nên kb kết quả ntn,other,1,mới dùng lần đầu nên kb kết_quả ntn
+307,5,lợi ích cũng cũng kinh nghiệm sử dụng hổng nhớ sử dụng bao lâu rồi,other,1,lợi_ích cũng kinh_nghiệm sử_dụng hổng nhớ sử_dụng bao_lâu rồi
+308,5,thấy cũng cũng đó trộm vía,other,2,thấy cũng đó trộm_vía
+309,5,nước hoa hồng dùng cấp ẩm đc bthg,cong_dung,1,nước hoa_hồng dùng cấp ẩm được bthg
+310,5,serum thì ối dồi ôi luôn,other,0,serum thì ối dồi ôi luôn
+311,5,dùng 3 hôm xong bỏ xó,other,0,dùng 3 hôm xong bỏ xó
+312,5,mặt đỏ ửng lốm đốm mình da dầu khoẻ mà kích ứng quá mạnh,other,0,mặt đỏ_ửng lốm_đốm mình da dầu_khỏe mà kích_ứng quá mạnh
+313,5,ai da yếu thì từ bỏ đi nhé tẩy da chết thì hoàn toàn ko,other,0,ai da_yếu thì từ_bỏ đi nhé_tẩy da chết thì hoàn_toàn không
+315,5,nên mua nha,other,2,nên mua nha
+316,5,không có j để chê luôn,other,2,không có j để chê luôn
+317,5,có vẻ hợp với mụn ẩn,other,2,có_vẻ hợp với mụn ẩn
+318,5,đẩy mụn tốt,cong_dung,2,đẩy mụn tốt
+319,5,cập nhật đánh giá sau,cong_dung,1,cập_nhật đánh_giá sau
+320,5,mùi hương của tình dầu cam chanh thì phải thấm không rít dùng lâu dài mới biết hiệu quả,ket_cau,2,mùi hương của tình_dầu cam_chanh thì phải thấm không rít dùng lâu_dài mới biết hiệu_quả
+321,5,hàng đúng với ảnh giao nhanh hơn dự kiến serum mùi dễ chịu chưa dùng nên chưa thể đánh giá về chất lượng,other,1,hàng đúng với ảnh giao nhanh hơn dự_kiến serum mùi dễ_chịu chưa dùng nên chưa_thể đánh_giá về chất_lượng
+324,5,ê giá đã rẻ ròi còn đc tặng mask nx,other,2,ê_giá đã rẻ_ròi còn được tặng mask nx
+326,5,sản phẩm tốt chất lượng tốt,other,2,sản_phẩm tốt chất_lượng tốt
+327,5,trộm vía bớt mụn li ti,cong_dung,2,trộm_vía bớt mụn li_ti
+329,5,sản phẩm tốt nhé mn,other,2,sản_phẩm tốt nhé mọi người
+330,5,hàng real mình check rồi nhé,other,2,hàng real mình check rồi nhé
+331,5,sản phẩm chính hãng dùng rồi thấy thích lắm sẽ ủng hộ,other,2,sản_phẩm chính hãng dùng rồi thấy thích lắm sẽ ủng_hộ
+332,5,thấy tốt rồi đấy,other,2,thấy tốt rồi đấy
+333,5,công dụng dưỡng da khả năng thẩm thấu tốt,ket_cau,2,công_dụng dưỡng_da khả_năng thẩm_thấu tốt
+334,5,nhận được hàng,other,1,nhận được hàng
+335,5,mong là sẽ làm giảm bớt mụn nhưng,other,1,mong là sẽ làm giảm bớt mụn nhưng
+336,5,thấy trị mụn cũng hiệu quả,cong_dung,2,thấy trị mụn cũng hiệu_quả
+337,5,mak không biet chất lượng không,cong_dung,1,mak không biet chất_lượng không
+338,5,dùng loại này nhiều rồi,other,2,dùng loại này nhiều rồi
+339,5,trị mụn khá tốt nha,other,2,trị mụn khá tốt_nha
+340,5,mùi thơm dịu nhẹ chưa biết chất lượng ra sao,cong_dung,2,mùi thơm_dịu nhẹ chưa biết chất_lượng ra sao
+341,5,đóng hàng chắc chắn,mui_huong,2,đóng hàng chắc_chắn
+342,5,rất đáng mua,other,2,rất đáng mua
+343,5,cá nhân mình thì mk không thích mùi cho lắm vì nó hơi bị hắc 1 chút,mui_huong,0,cá_nhân mình thì mình không thích mùi cho lắm vì nó hơi bị hắc 1 chút
+344,5,đóng gói cẩn thận không kịp chụp với quay,mui_huong,2,đóng_gói cẩn_thận không kịp chụp với quay
+345,5,mình xài kh biết bao nhiu lọ này rồi nhiều lắm,other,2,mình xài không biết_bao nhiu lọ này rồi nhiều lắm
+346,5,hàng giống hình nha chưa sd nên kbt dùng tốt khônggg,other,1,hàng giống hình_nha chưa sd nên kbt dùng tốt không
+347,5,dùng thấy da căng bóng hơn,cong_dung,2,dùng thấy da căng bóng hơn
+348,5,mụn chưa giảm để dùng thêm time nữa xem sao,other,1,mụn chưa giảm để dùng thêm time nữa xem sao
+349,5,lần thứ 2 mua đồ skincare ở,other,2,lần thứ 2 mua đồ skincare ở
+350,5,đã dùng nhiều lần,other,2,đã dùng nhiều lần
+352,5,chất lượng sản phẩm tuyệt vời chất lượng sản phẩm tuyệt vời,other,2,chất_lượng sản_phẩm tuyệt_vời chất_lượng sản_phẩm tuyệt_vời
+353,5,mua 10ml nên được chiết,other,1,mua 10 ml nên được chiết
+354,5,dùng thử lần đầu nên không biết real hay sao,other,1,dùng thử lần đầu nên không biết real hay sao
+356,5,mình da dầu sd bị rít,ket_cau,0,mình da dầu_sd bị rít
+357,5,ưng nó mua lại vài lần chỉ tin dùng sản phẩm này oki ạ,other,2,ưng nó mua lại vài lần chỉ tin dùng sản_phẩm này oki ạ
+358,5,sản phẩm rất tốt nhé,other,2,sản_phẩm rất tốt nhé
+359,5,50ml lọ khá to nhaaaaaaaaaaaaaaaaaaaaaaaa,other,2,50 ml lọ khá to_nha
+360,5,có tác dụng đẩy mụn khá nhanh,cong_dung,2,có tác_dụng đẩy mụn khá nhanh
+361,5,chưa thấy hết mụn,cong_dung,0,chưa thấy hết mụn
+362,5,lần trước dùng bộ đỏ lần này dùng bộ xanh hy vọng hiệu quả tốt,cong_dung,1,lần trước dùng bộ đỏ lần này dùng bộ xanh hy_vọng hiệu_quả tốt
+363,5,mới dùng thử đc 1 lần thấy im im,other,1,mới dùng thử được 1 lần thấy im
+364,5,nếu sản phẩm tốt sẽ ủng hộ,other,1,nếu sản_phẩm tốt sẽ ủng_hộ
+365,5,hy vọng sẽ giúp tôi hết mụn,other,1,hy_vọng sẽ giúp tôi hết mụn
+366,5,chưa dùng nên chưa biết sản phẩm như thế nào,other,1,chưa dùng nên chưa biết sản_phẩm như_thế_nào
+367,5,gói hàng cẩn thận chắc chắn,other,2,gói hàng cẩn_thận chắc_chắn
+369,5,không bị kích ứng,other,2,không bị kích_ứng
+370,5,hàng giống hình nhỏ mini nên hơi nhỏ,other,1,hàng giống hình nhỏ_mini nên hơi nhỏ
+372,5,chính hãng nè,other,2,chính hãng nè
+373,5,mùi rất thơm,mui_huong,2,mùi rất thơm
+374,5,hàng chính hãng kem chống nắng thì bình thường không chống nắng được lâu,mui_huong,0,hàng chính hãng kem chống nắng thì bình_thường không chống nắng được lâu
+375,5,xứng đáng với mức giá cao là các thành phần có nguồn gốc thiên nhiên quý hiếm,ket_cau,2,xứng_đáng với mức giá cao là các thành_phần có nguồn_gốc thiên_nhiên quý_hiếm
+376,5,sau 1 tuần sử dụng kèm theo cả mặt nạ bùn non thì thấy hiệu quả rất cao,other,2,sau 1 tuần sử_dụng kèm theo cả mặt_nạ bùn_non thì thấy hiệu_quả rất cao
+377,5,da khô có thể dùng sáng mới dùng đc 5 ngày thấy sau khi dùng thi không thấy mụn lên thêm không biết sau thế nào thấy cũng ổn,other,2,da khô có_thể dùng sáng mới dùng được 5 ngày thấy sau khi dùng thi không thấy mụn lên thêm không biết sau thế_nào thấy cũng ổn
+378,5,mỗi tội bôi xong nó hơi nhơm nhớp mặt,ket_cau,0,mỗi tội bôi xong nó hơi nhơm_nhớp mặt
+379,5,sử dụng rất thích loveeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,other,2,sử_dụng rất thích love
+380,5,dùng quen rồi thanks,other,2,dùng quen rồi thanks
+382,5,mới dùng nên chưa biết công hiệu ra sao,other,1,mới dùng nên chưa biết công_hiệu ra sao
+383,5,mình mua nhiều rồi da nhạy cảm mụn nên không thay đổi nhiều chỉ trung thành với 1 loại,other,2,mình mua nhiều rồi da nhạy_cảm mụn nên không thay_đổi nhiều chỉ trung_thành với 1 loại
+384,5,sản phẩm tốt rất đáng sử dụng sẽ mua lại lần sau,other,2,sản_phẩm tốt rất đáng sử_dụng sẽ mua lại lần sau
+385,5,mình dùng 1 tuần thì thấy serum đẩy mụn ẩn lên khá nhiều,cong_dung,2,mình dùng 1 tuần thì thấy serum đẩy mụn ẩn lên khá nhiều
+386,5,sẽ có 2 lớp nước nên bạn phải lắc đều,cong_dung,1,sẽ có 2 lớp nước nên bạn phải lắc đều
+387,5,da mình dùng không bị khô,other,2,da mình dùng không bị khô
+388,5,mặt sẽ bóng dầu tạo cảm giác da mặt đổ rất nhiều dầu,ket_cau,0,mặt sẽ bóng dầu_tạo cảm_giác da mặt đổ rất nhiều dầu
+389,5,mua lần 2 rồi vẫn ưng như lần đầu nha không bao giờ làm mình thất vọng,other,2,mua lần 2 rồi vẫn ưng như lần đầu_nha không bao_giờ làm mình thất_vọng
+390,5,thẩm thấu hết mụn quá tuỵt vời lun cả nhà ak dưỡng ẩm,ket_cau,2,thẩm_thấu hết mụn quá tuỵt_vời lun cả nhà ak_dưỡng ẩm
+391,5,dành cho da dầu công dụng trị mụn mùi hương mùi quýt mới dùng thấy đẩy mụn ẩn nhiều lên,cong_dung,2,dành cho da dầu công_dụng trị mụn mùi hương mùi quýt mới dùng thấy đẩy mụn_ẩn nhiều lên
+392,5,chắc sẽ giảm mụn,mui_huong,1,chắc sẽ giảm mụn
+393,5,lợi ích đỡ mụn ẩn sản phẩm này cần lắc thật kĩ,cong_dung,2,lợi_ích đỡ mụn_ẩn sản_phẩm này cần lắc thật kĩ
+394,5,ko cân bằng giữa dầu với nước sẽ khiến da có cảm giác khó chịu,other,0,không cân_bằng giữa dầu với nước sẽ khiến da có cảm_giác khó_chịu
+395,5,cảm giác nhờn của dầu dính trên mặt,ket_cau,0,cảm_giác nhờn của dầu_dính trên mặt
+396,5,sản phẩm rất tốt xài thích cực luôn,other,2,sản_phẩm rất tốt_xài thích cực luôn
+397,5,dùng không hợp,other,0,dùng không hợp
+398,5,cái mùi serum mình không thích lắm serum thấm hơi lâu,ket_cau,0,cái mùi serum mình không thích lắm serum thấm_hơi lâu
+399,5,da mình nhạy cảm dùng tốt mong sao hết mụn,other,2,da mình nhạy_cảm dùng tốt mong sao hết mụn
+400,5,vẫn oke như mọi lần mỗi tội niacinamide không xem đc hàng thật hay nhái,other,1,vẫn oke như mọi lần mỗi tội niacinamide không xem được hàng thật hay nhái
+401,5,mụn vẫn nổi,other,0,mụn vẫn nổi
+402,5,vài cục cũ nổi lên thì giảm nhẹ,cong_dung,2,vài cục cũ nổi lên thì giảm nhẹ
+403,5,m dùng loại này lâu lắm rồi,other,2,m dùng loại này lâu lắm rồi
+404,5,hợp da cực,other,2,hợp da cực
+405,5,mình thấy cũng không đc xịn lắm như lời đồn vẫn ra dầu,other,0,mình thấy cũng không được xịn lắm như lời đồn vẫn ra dầu
+406,5,mụn dù đã dùng đc nửa tháng,other,0,mụn dù đã dùng được nửa tháng
+407,5,không hợp da tui,other,0,không hợp da tui
+408,5,tui bị lên mụn hicc,other,0,tui bị lên mụn hicc
+409,5,được cái là sài lên cảm giác da hơi căng,ket_cau,2,được cái_là sài lên cảm_giác da_hơi căng
+413,5,đặt lần này là t5 r,other,2,đặt lần này là t5 rồi
+414,5,sản phẩm không giống lần trc mình mua,other,0,sản_phẩm không giống lần trc mình mua
+415,5,xem trên mạng cũng không giống sản phẩm chính hãng,other,0,xem trên mạng cũng không giống sản_phẩm chính hãng
+416,5,dùng sáng tối nha lợi ích giúp da giảm dầu mụn nhé,cong_dung,2,dùng sáng tối_nha lợi_ích giúp da giảm dầu mụn nhé
+417,5,mới dùng sẽ đẩy mụn,cong_dung,2,mới dùng sẽ đẩy mụn
+418,5,kiên trì dùng là sẽ hết nhé,cong_dung,2,kiên_trì dùng là sẽ hết nhé
+419,5,mặt mình vẫn thế,other,0,mặt mình vẫn thế
+420,5,mà nhiều dầu lắm huhu,other,0,mà nhiều dầu lắm huhu
+421,5,xài thì thấy mụn mủ nổi đầy mặt mà không thấy giảm,other,0,xài thì thấy mụn mủ nổi đầy mặt mà không thấy giảm
+422,5,dùng sản phẩm lên mụn nhiều hơn,cong_dung,0,dùng sản_phẩm lên mụn nhiều hơn
+423,5,sợ không dám dùng tiếp,cong_dung,0,sợ không dám dùng tiếp
+424,5,không mùi chất lỏng không gây kích ứng da,ket_cau,2,không mùi chất lỏng không gây kích_ứng da
+425,5,sản phẩm khá tốt mình xài hết 1 lọ rồi,other,2,sản_phẩm khá tốt mình xài hết 1 lọ rồi
+426,5,"đẹp da, hết mụn, mát da và rất phù hợp với da dầu nhé",cong_dung,2,"đẹp da , hết mụn , mát_da và rất phù_hợp với da dầu nhé"
+427,5,bôi tầm ba đến năm ngày là bắt đầu cái đầu nhân mụn bắt đầu khô,cong_dung,2,bôi tầm ba đến năm ngày là bắt_đầu cái đầu_nhân mụn bắt_đầu khô
+429,5,tình trạng mụn viêm giảm rõ rệt,cong_dung,2,tình_trạng mụn_viêm giảm rõ_rệt
+430,5,ê chất serum thấm nhanh nha,ket_cau,2,ê_chất serum thấm nhanh nha
+431,5,chưa biết là có thu nhỏ lổ chân lông với giảm mụn không,cong_dung,1,chưa biết là có thu nhỏ lổ chân_lông với giảm mụn không
+432,2,thoa lên mặt nó giống như dầu gội vậy nó ra bọt không biết sử dụng có hư mặt không lm j có serum nào ra bọt,other,0,thoa lên mặt nó giống như dầu_gội vậy nó ra bọt không biết sử_dụng có hư mặt không lm j có serum nào ra bọt
+433,2,bôi đc 1 hôm nổi mụn nhiều hơn,cong_dung,0,bôi được 1 hôm nổi mụn nhiều hơn
+434,1,mùi sản phẩm rất kinh,mui_huong,0,mùi sản_phẩm rất kinh
+436,1,sản phẩm chất lượng kém,other,0,sản_phẩm chất_lượng kém
+437,1,sản phẩm không như mô tả,other,0,sản_phẩm không như mô_tả
+438,1,càng dùng càng lên mụn đừng nên mua nhé trải nghiệm tồi tệ nhất tôi từng trải qua,cong_dung,0,càng dùng càng lên mụn đừng nên mua nhé trải_nghiệm tồi_tệ nhất tôi từng_trải qua
+439,1,hàng fake chả thấy hết mụn còn thấy lên mụn nhiều hơn với lúc chưa dùng,cong_dung,0,hàng giả chả thấy hết mụn còn thấy lên mụn nhiều hơn với lúc chưa dùng
+440,1,"hàng kém chất lượng,ai da nhạy cảm dùng càng hỏng da",cong_dung,0,"hàng kém chất_lượng , ai da nhạy_cảm dùng càng hỏng da"
+441,1,Sản phẩm này không tốt đâu nha mn đừng nên mua,other,0,sản_phẩm này không tốt đâu_nha mọi người đừng nên mua
+442,1,"Nó có mùi giống như keo dán ,mà còn hơi hăng",mui_huong,0,"nó có mùi giống như keo_dán , mà_còn hơi hăng"
+443,1,bôi dưỡng này da càng lên mụn,cong_dung,0,bôi_dưỡng này da càng lên mụn
+444,1,đồ bị hư hỏng hết hạn sử dụng,other,0,đồ bị hư_hỏng hết hạn sử_dụng
+445,1,lên mụn đấy,cong_dung,0,lên mụn đấy
+446,1,Gì không biết xài xong lên mụn quá trời,other,0,gì không biết xài xong lên mụn quá trời
+447,1,T sdung 2 ngày thử tnhien da mặt mụn thêm t sợ wó nên ngưng sdung,other,0,t sdung 2 ngày thử tnhien da mặt mụn thêm t sợ wó nên ngưng sdung
+448,1,Mua về dùng đúng 1 lần ko dám dùng tiếp,other,0,mua về dùng đúng 1 lần không dám dùng tiếp
+449,1,làm da tôi có mụn nhiều hơn và đen xì hơn,other,0,làm da tôi có mụn nhiều hơn và đen_xì hơn
+451,1,chả có tác dụng gì,cong_dung,0,chả có tác_dụng gì
+452,1,Ê sài lên mụn nha má,other,0,ê_sài lên mụn nha má
+453,1,dùng xong da rít,ket_cau,0,dùng xong da rít
+454,1,"làm mặt kích ứng, ửng đỏ tùm lum",other,0,"làm mặt kích_ứng , ửng đỏ tùm lum"
+455,1,mùi kiểu như hóa chất,mui_huong,0,mùi kiểu như hóa chất
+456,1,xài nhìu hư da Tui xài hết mà hư da mặt,other,0,xài nhìu hư da tui xài hết mà hư da mặt
+457,1,"Mới sức vào thì mát tầm 15p sau nó ngứa châm chích rất khó chịu, chắt mua nhầm hàng đêu rồi",other,0,"mới sức vào thì mát tầm 15 p sau nó ngứa châm chích rất khó_chịu , chắt mua nhầm hàng đêu rồi"
+458,1,Sản phẩm không tốt như nước lã mùi hắc,mui_huong,0,sản_phẩm không tốt như nước_lã mùi hắc
+459,1,Mới bôi lên da bị đỏ Rồi mấy ngày sau lại mụn rất nhiều. Ko nên mua,other,0,mới bôi lên da bị đỏ rồi mấy ngày sau lại mụn rất nhiều . không nên mua
+460,1,"T chê nha trời ơi xài mà bị rát, đỏ hết cả mặt. ",cong_dung,0,"t chê_nha trời ơi_xài mà bị rát , đỏ hết cả mặt ."
+461,1,"Nó làm da t tệ hơn bh hết, khô ráp đủ kiểu, kích ứng trông ghê lắm ạ",cong_dung,0,"nó làm da t_tệ hơn bh hết , khô_ráp đủ kiểu , kích_ứng trông_ghê lắm ạ"
+462,1,"Da t bh chuẩn da nhạy cảm xài t nghĩ là nó sẽ ổn, làm dịu da các thứ nhm không. ",cong_dung,0,"da t bh chuẩn da nhạy_cảm xài t nghĩ là nó sẽ ổn , làm dịu da các thứ nhm không ."
+463,1,ê sài như hàng giả mùi khó chịu nha,mui_huong,0,ê_sài như hàng giả mùi khó_chịu nha
+464,1,Dùng xong thấy rát mặt vô cùng,cong_dung,0,dùng xong thấy rát_mặt vô_cùng
+465,1,xài lên da thì nóng nóng rát rát,cong_dung,0,xài lên da thì nóng rát
+466,1,thoa lúc da khô sẽ bị hơi rát,cong_dung,0,thoa lúc da khô sẽ bị hơi rát
+467,1,"Mình thuộc da khô, thấy mn review là cấp ẩm tốt nhưng khi mình sử dụng thì da lại có hiện tượng kích ứng, mẩn đỏ, khô hơn rất nhiều sau khi rửa mặt. ",cong_dung,0,"mình thuộc da khô , thấy mọi người review là cấp ẩm tốt nhưng khi mình sử_dụng thì da lại có hiện_tượng kích_ứng , mẩn đỏ , khô hơn rất nhiều sau khi rửa mặt ."
+468,1,"Cá nhân mình thì thấy sp chỉ ẩm ngay khi bôi, còn khi rửa mặt đi thì còn khô hơn lúc chưa bôi. Da bạn nào kích ứng với cồn thì nên cân nhắc!",cong_dung,0,"cá_nhân mình thì thấy sản_phẩm chỉ ẩm ngay khi bôi , còn khi rửa mặt đi thì còn khô hơn lúc chưa bôi . da bạn nào kích_ứng với cồn thì nên cân_nhắc !"
+469,1,tui dùng bị đổ dầu Cảm giác bết rít k thấm,cong_dung,0,tui dùng bị đổ dầu cảm_giác bết_rít không thấm
+470,1," Mình bị nổi mụn sần khi dùng, Quá bí da ",cong_dung,0,"mình bị nổi mụn_sần khi dùng , quá bí_da"
+471,1,có mùi đậm hơn giống mùi của lá cây chứ ko phải trà xanh,mui_huong,0,có mùi đậm hơn giống mùi của lá cây chứ không phải trà xanh
+472,1,"Sau 2 lần sd đã nổi mụn, mụn cục to như dị ứng nhưng cố sài tiếp sau vài ngày thì có mụn đầu trắng như có mủ nha",cong_dung,0,"sau 2 lần sd đã nổi mụn , mụn cục to như dị_ứng nhưng cố sài tiếp sau vài ngày thì có mụn đầu trắng như có mủ nha"
+473,1,"Chất kem loãng, sản phẩm fake",ket_cau,0,"chất kem loãng , sản_phẩm giả"
+474,1,ai da nhạy cảm dùng càng hỏng da,cong_dung,0,ai da nhạy_cảm dùng càng hỏng da
+475,1,Dùng lên nó rất ngứa mặt vs lên mụn nhiều,cong_dung,0,dùng lên nó rất ngứa_mặt với lên mụn nhiều
+476,1,nó có mùi tệ hại,mui_huong,0,nó có mùi tệ_hại
+477,1,"thoa vào sẽ gây bết, lâu thấm",cong_dung,0,"thoa vào sẽ gây bết , lâu thấm"
+478,1,"Trời ơi tệ thật sự luôn , mùi giống như nhựa",mui_huong,0,"trời ơi_tệ thật_sự luôn , mùi giống như nhựa"
+479,1,"tui bị bong da sau sử dụng, bong da liên tục",cong_dung,0,"tui bị bong da sau sử_dụng , bong da liên_tục"
+480,1,tao mới dùng 1 lần mà mấy ngày nay quanh miệng cứ bị rát khô da,cong_dung,0,tao mới dùng 1 lần mà mấy ngày_nay quanh miệng cứ bị rát khô da
+481,1,mình bôi xong mặt rất là sót kiểu bị lột đi lớp da vậy á với Ngứa nửa .,cong_dung,0,mình bôi xong mặt rất là sót kiểu bị lột đi lớp da vậy á với ngứa nửa .
+482,1,Mấy bạn da mỏng mà dùng cái này chắc chắn xây sát hết mặt luôn mình bị xước mấy chỗ.,cong_dung,0,mấy bạn da mỏng mà dùng cái này chắc_chắn xây sát hết mặt luôn mình bị xước mấy chỗ .
+483,1,mình với người giới thiệu sản phẩm sau thời gian sử dụng đều bị lên mụn đỏ nhiều.,cong_dung,0,mình với người giới_thiệu sản_phẩm sau thời_gian sử_dụng đều bị lên mụn đỏ nhiều .
+484,1,chất lỏng le à,ket_cau,0,chất lỏng_le à
+485,1,Kết cấu sản phẩm lỏng . có hạt liti khi thoa lên mặt bị đau á.,ket_cau,0,kết_cấu sản_phẩm lỏng . có hạt liti khi thoa lên mặt bị đau_á .
+486,1,tao xài 1 2 ngày tưởng chưa quen xài típ 5 6 tuần cái mặt như quần què,cong_dung,0,tao xài 1 2 ngày tưởng chưa quen xài típ 5 6 tuần cái mặt như quần_què
+487,2,sữa rửa mặt dùng xong da bị châm chích cho da dầu,gia_ca,0,sữa rửa mặt dùng xong da bị châm chích cho da dầu
+488,3,kem chống nắng phù hợp với người thích dưỡng nhẹ vào buổi tối,ket_cau,1,kem chống nắng phù_hợp với người thích_dưỡng nhẹ vào buổi tối
+489,3,sữa rửa mặt thiết kế bao bì đơn giản với da nhạy cảm,cong_dung,1,sữa rửa mặt thiết_kế bao_bì đơn_giản với da nhạy_cảm
+490,4,sữa rửa mặt giúp lớp makeup bền hơn trong ngày với da nhạy cảm,gia_ca,2,sữa rửa mặt giúp lớp makeup bền hơn trong ngày với da nhạy_cảm
+491,1,kem chống nắng gây kích ứng nhẹ ở vùng má,other,0,kem chống nắng gây kích_ứng nhẹ ở vùng má
+492,2,sữa rửa mặt bao bì dễ bị tràn sản phẩm vào buổi tối,cong_dung,0,sữa rửa mặt bao_bì dễ bị tràn sản_phẩm vào buổi tối
+493,4,sữa rửa mặt cấp ẩm khá ổn cho da hỗn hợp vào mùa hè,mui_huong,2,sữa rửa mặt cấp ẩm khá ổn cho da hỗn_hợp vào mùa hè
+494,2,kem chống nắng dùng xong da bị châm chích khi dùng hằng ngày,ket_cau,0,kem chống nắng dùng xong da bị châm_chích khi dùng hằng ngày
+495,2,sữa rửa mặt làm da xuống tông sau khi dùng vào buổi sáng,gia_ca,0,sữa rửa mặt làm da xuống tông sau khi dùng vào buổi sáng
+496,4,"mình cực kỳ hài lòng với sữa rửa mặt, da sáng hơn rõ vào buổi tối",mui_huong,2,"mình cực_kỳ hài_lòng với sữa rửa mặt , da sáng hơn rõ vào buổi tối"
+497,3,kem chống nắng texture hơi đặc nhưng vẫn chấp nhận được,ket_cau,1,kem chống nắng texture hơi đặc nhưng vẫn chấp_nhận được
+498,5,"sau khi dùng sữa rửa mặt, da mềm và căng hơn khi dùng hằng ngày",ket_cau,2,"sau khi dùng sữa rửa mặt , da_mềm và căng hơn khi dùng hằng ngày"
+499,4,serum hỗ trợ giảm dầu khá tốt sau 1 tuần sử dụng,ket_cau,2,serum hỗ_trợ giảm dầu khá tốt sau 1 tuần sử_dụng
+500,4,serum cấp ẩm khá ổn cho da hỗn hợp vào mùa hè,ket_cau,2,serum cấp ẩm khá ổn cho da hỗn_hợp vào mùa hè
+501,4,sữa rửa mặt có mùi dễ chịu và dùng rất ổn vào buổi tối,other,2,sữa rửa mặt có mùi dễ_chịu và dùng rất ổn vào buổi tối
+502,3,serum dùng được nhưng giá hơi cao,gia_ca,1,serum dùng được nhưng giá hơi cao
+503,5,kem chống nắng giúp lớp makeup bền hơn trong ngày với da nhạy cảm,mui_huong,2,kem chống nắng giúp lớp makeup bền hơn trong ngày với da nhạy_cảm
+504,2,sữa rửa mặt mùi quá nồng nên mình không thích,mui_huong,0,sữa rửa mặt mùi quá nồng nên mình không thích
+505,4,"kem chống nắng dùng rất thích, da mịn hơn sau vài ngày vào buổi tối",ket_cau,2,"kem chống nắng dùng rất thích , da mịn hơn sau vài ngày vào buổi tối"
+506,1,kem chống nắng gây kích ứng nhẹ ở vùng má sau 1 tuần sử dụng,cong_dung,0,kem chống nắng gây kích_ứng nhẹ ở vùng má sau 1 tuần sử_dụng
+507,4,sữa rửa mặt nâng tông nhẹ và tự nhiên khi dùng hằng ngày,cong_dung,2,sữa rửa mặt nâng_tông nhẹ và tự_nhiên khi dùng hằng ngày
+508,5,kem chống nắng hợp với da nhạy cảm của mình vào buổi sáng,ket_cau,2,kem chống nắng_hợp với da nhạy_cảm của mình vào buổi sáng
+509,3,sữa rửa mặt mùi hương khá nhẹ vào mùa hè,ket_cau,1,sữa rửa mặt mùi hương khá nhẹ vào mùa hè
+510,4,sữa rửa mặt có kết cấu nhẹ và dễ tán vào buổi tối,other,2,sữa rửa mặt có kết_cấu nhẹ và dễ tán vào buổi tối
+511,3,serum dùng vài tuần nhưng chưa thấy thay đổi nhiều vào buổi tối,ket_cau,1,serum dùng vài tuần nhưng chưa thấy thay_đổi nhiều vào buổi tối
+512,4,serum có kết cấu nhẹ và dễ tán vào mùa hè,gia_ca,2,serum có kết_cấu nhẹ và dễ_tán vào mùa hè
+513,5,sữa rửa mặt có mùi dễ chịu và dùng rất ổn khi dùng hằng ngày,cong_dung,2,sữa rửa mặt có mùi dễ_chịu và dùng rất ổn khi dùng hằng ngày
+514,1,serum dùng xong da bị châm chích cho da dầu,cong_dung,0,serum dùng xong da bị châm chích cho da dầu
+515,5,kem chống nắng giúp lớp makeup bền hơn trong ngày khi dùng hằng ngày,mui_huong,2,kem chống nắng giúp lớp makeup bền hơn trong ngày khi dùng hằng ngày
+516,2,kem chống nắng giá cao nhưng chất lượng không tương xứng khi dùng hằng ngày,ket_cau,0,kem chống nắng giá cao nhưng chất_lượng không tương_xứng khi dùng hằng ngày
+517,1,serum bao bì dễ bị tràn sản phẩm vào buổi tối,ket_cau,0,serum bao_bì dễ bị tràn sản_phẩm vào buổi tối
+518,5,serum có mùi dễ chịu và dùng rất ổn sau 1 tuần sử dụng,cong_dung,2,serum có mùi dễ_chịu và dùng rất ổn sau 1 tuần sử_dụng
+519,4,sữa rửa mặt có mùi dễ chịu và dùng rất ổn vào mùa hè,ket_cau,2,sữa rửa mặt có mùi dễ_chịu và dùng rất ổn vào mùa hè
+520,5,sữa rửa mặt có kết cấu nhẹ và dễ tán sau 1 tuần sử dụng,mui_huong,2,sữa rửa mặt có kết_cấu nhẹ và dễ tán sau 1 tuần sử_dụng
+521,1,kem chống nắng để lại vệt trắng khá rõ,gia_ca,0,kem chống nắng để lại vệt trắng khá rõ
+522,3,kem chống nắng texture hơi đặc nhưng vẫn chấp nhận được khi dùng hằng ngày,cong_dung,1,kem chống nắng texture hơi đặc nhưng vẫn chấp_nhận được khi dùng hằng ngày
+523,4,kem chống nắng nâng tông nhẹ và tự nhiên khi dùng hằng ngày,mui_huong,2,kem chống nắng nâng tông nhẹ và tự_nhiên khi dùng hằng ngày
+524,5,serum mang lại cảm giác dễ chịu trên da sau 1 tuần sử dụng,other,2,serum mang lại cảm_giác dễ_chịu trên da sau 1 tuần sử_dụng
+525,5,serum không gây kích ứng khi sử dụng sau 1 tuần sử dụng,cong_dung,2,serum không gây kích_ứng khi sử_dụng sau 1 tuần sử_dụng
+526,4,kem chống nắng cấp ẩm khá ổn cho da hỗn hợp cho da dầu,ket_cau,2,kem chống nắng cấp ẩm khá ổn cho da hỗn_hợp cho da dầu
+527,4,serum có kết cấu nhẹ và dễ tán với da nhạy cảm,cong_dung,2,serum có kết_cấu nhẹ và dễ_tán với da nhạy_cảm
+528,3,serum dùng vài tuần nhưng chưa thấy thay đổi nhiều with da nhạy cảm,other,1,serum dùng vài tuần nhưng chưa thấy thay_đổi nhiều with da nhạy_cảm
+529,4,"mình cực kỳ hài lòng với sữa rửa mặt, da sáng hơn rõ cho da dầu",other,2,"mình cực_kỳ hài_lòng với sữa rửa mặt , da sáng hơn rõ cho da dầu"
+530,3,kem chống nắng texture hơi đặc nhưng vẫn chấp nhận được sau 1 tuần sử dụng,cong_dung,1,kem chống nắng texture hơi đặc nhưng vẫn chấp_nhận được sau 1 tuần sử_dụng
+531,3,sữa rửa mặt dùng vài tuần nhưng chưa thấy thay đổi nhiều sau 1 tuần sử dụng,mui_huong,1,sữa rửa mặt dùng vài tuần nhưng chưa thấy thay_đổi nhiều sau 1 tuần sử_dụng
+532,5,serum có kết cấu nhẹ và dễ tán cho da dầu,cong_dung,2,serum có kết_cấu nhẹ và dễ_tán cho da dầu
+533,4,sữa rửa mặt không gây kích ứng khi sử dụng khi dùng hằng ngày,other,2,sữa rửa mặt không gây kích_ứng khi sử_dụng khi dùng hằng ngày
+534,4,sữa rửa mặt cấp ẩm khá ổn cho da hỗn hợp khi dùng hằng ngày,other,2,sữa rửa mặt cấp ẩm khá ổn cho da hỗn_hợp khi dùng hằng ngày
+535,2,sữa rửa mặt thấm chậm và để lại cảm giác nhờn sau 1 tuần sử dụng,other,0,sữa rửa mặt thấm chậm và để lại cảm_giác nhờn sau 1 tuần sử_dụng
+536,2,serum không phù hợp với da dầu sau 1 tuần sử dụng,other,0,serum không phù_hợp với da dầu sau 1 tuần sử_dụng
+537,4,serum cấp ẩm khá ổn cho da hỗn hợp với da nhạy cảm,gia_ca,2,serum cấp ẩm khá ổn cho da hỗn_hợp với da nhạy_cảm
+538,4,"mình cực kỳ hài lòng with serum, da sáng hơn rõ vào buổi tối",ket_cau,2,"mình cực_kỳ hài_lòng with serum , da sáng hơn rõ vào buổi tối"
+539,4,"sau khi dùng kem chống nắng, da mềm và căng hơn",ket_cau,2,"sau khi dùng kem chống nắng , da_mềm và căng hơn"
+540,4,sữa rửa mặt dùng mùa hè rất thích khi dùng hằng ngày,gia_ca,2,sữa rửa mặt dùng mùa hè rất thích khi dùng hằng ngày
+541,2,kem chống nắng làm da xuống tông sau khi dùng vào mùa hè,ket_cau,0,kem chống nắng làm da xuống tông sau khi dùng vào mùa hè
+542,4,"sau khi dùng serum, da mềm and căng hơn vào mùa hè",ket_cau,2,"sau khi dùng serum , da_mềm and_căng hơn vào mùa hè"
+543,3,sữa rửa mặt không gây kích ứng nhưng hiệu quả chậm vào buổi tối,ket_cau,1,sữa rửa mặt không gây kích_ứng nhưng hiệu_quả chậm vào buổi tối
+544,4,sữa rửa mặt giúp lớp makeup bền hơn trong ngày vào mùa hè,mui_huong,2,sữa rửa mặt giúp lớp makeup bền hơn trong ngày vào mùa hè
+545,1,serum hiệu quả không như quảng cáo cho da dầu,gia_ca,0,serum hiệu_quả không như quảng_cáo cho da dầu
+546,3,kem chống nắng chất lượng ở mức bình thường,gia_ca,1,kem chống nắng chất_lượng ở mức bình_thường
+547,2,kem chống nắng giá cao nhưng chất lượng không tương xứng vào mùa hè,cong_dung,0,kem chống nắng giá cao nhưng chất_lượng không tương_xứng vào mùa hè
+548,5,kem chống nắng thấm nhanh và không gây bí da with da nhạy cảm,ket_cau,2,kem chống nắng thấm nhanh và không gây bí_da with da nhạy_cảm
+549,1,kem chống nắng giá cao nhưng chất lượng không tương xứng cho da dầu,mui_huong,0,kem chống nắng giá cao nhưng chất_lượng không tương_xứng cho da dầu
+550,1,kem chống nắng để lại vệt trắng khá rõ with da nhạy cảm,other,0,kem chống nắng để lại vệt trắng khá rõ with da nhạy_cảm
+551,3,kem chống nắng không gây kích ứng nhưng hiệu quả chậm,ket_cau,1,kem chống nắng không gây kích_ứng nhưng hiệu_quả chậm
+552,5,serum thấm nhanh và không gây bí da cho da dầu,gia_ca,2,serum thấm nhanh và không gây bí_da cho da dầu
+553,1,serum không phù hợp with da dầu with da nhạy cảm,gia_ca,0,serum không phù_hợp with da dầu_with da nhạy_cảm
+554,3,serum dùng được nhưng giá hơi cao cho da dầu,gia_ca,1,serum dùng được nhưng giá hơi cao cho da dầu
+555,5,sữa rửa mặt hợp with da nhạy cảm của mình vào buổi sáng,other,2,sữa rửa mặt hợp_with da nhạy_cảm của mình vào buổi sáng
+556,1,kem chống nắng hiệu quả không như quảng cáo vào mùa hè,mui_huong,0,kem chống nắng hiệu_quả không như quảng_cáo vào mùa hè
+557,5,serum không gây kích ứng khi sử dụng vào mùa hè,cong_dung,2,serum không gây kích_ứng khi sử_dụng vào mùa hè
+558,5,sữa rửa mặt có kết cấu nhẹ và dễ tán vào buổi sáng,other,2,sữa rửa mặt có kết_cấu nhẹ và dễ tán vào buổi sáng
+559,2,kem chống nắng mùi quá nồng nên mình không thích with da nhạy cảm,ket_cau,0,kem chống nắng mùi quá nồng nên mình không thích with da nhạy_cảm
+560,4,"serum dùng rất thích, da mịn hơn sau vài ngày with da nhạy cảm",cong_dung,2,"serum dùng rất thích , da mịn hơn sau vài ngày with da nhạy_cảm"
+561,1,kem chống nắng làm da mình bị khô căng khó chịu vào buổi tối,other,0,kem chống nắng làm da mình bị khô căng khó_chịu vào buổi tối
+562,4,"sau khi dùng serum, da mềm và căng hơn with da nhạy cảm",mui_huong,2,"sau khi dùng serum , da_mềm và căng hơn with da nhạy_cảm"
+563,1,kem chống nắng không phù hợp with da dầu khi dùng hằng ngày,other,0,kem chống nắng không phù_hợp with da_dầu khi dùng hằng ngày
+564,2,sữa rửa mặt giá cao nhưng chất lượng không tương xứng sau 1 tuần sử dụng,ket_cau,0,sữa rửa mặt giá cao nhưng chất_lượng không tương_xứng sau 1 tuần sử_dụng
+565,2,serum làm da mình bị khô căng khó chịu vào mùa hè,mui_huong,0,serum làm da mình bị khô căng khó_chịu vào mùa hè
+566,1,serum thấm chậm và để lại cảm giác nhờn cho da dầu,ket_cau,0,serum thấm chậm và để lại cảm_giác nhờn cho da dầu
+567,3,serum dùng vài tuần nhưng chưa thấy thay đổi nhiều khi dùng hằng ngày,ket_cau,1,serum dùng vài tuần nhưng chưa thấy thay_đổi nhiều khi dùng hằng ngày
+568,4,sữa rửa mặt cấp ẩm khá ổn cho da hỗn hợp with da nhạy cảm,other,2,sữa rửa mặt cấp ẩm khá ổn cho da hỗn_hợp with da nhạy_cảm
+569,3,sữa rửa mặt dùng tạm ổn nhưng chưa thấy hiệu quả rõ vào buổi sáng,mui_huong,1,sữa rửa mặt dùng tạm ổn nhưng chưa thấy hiệu_quả rõ vào buổi sáng
+570,3,serum mùi hương khá nhẹ vào buổi sáng,cong_dung,1,serum mùi hương khá nhẹ vào buổi sáng
+571,3,sữa rửa mặt phù hợp with người thích dưỡng nhẹ cho da dầu,gia_ca,1,sữa rửa_mặt phù_hợp with người thích_dưỡng nhẹ cho da dầu
+572,4,serum hỗ trợ giảm dầu khá tốt vào mùa hè,cong_dung,2,serum hỗ_trợ giảm dầu khá tốt vào mùa hè
+573,5,"kem chống nắng dùng rất thích, da mịn hơn sau vài ngày vào buổi sáng",cong_dung,2,"kem chống nắng dùng rất thích , da mịn hơn sau vài ngày vào buổi sáng"
+574,4,"kem chống nắng dùng rất thích, da mịn hơn sau vài ngày",mui_huong,2,"kem chống nắng dùng rất thích , da mịn hơn sau vài ngày"
+575,3,kem chống nắng mùi hương khá nhẹ khi dùng hằng ngày,mui_huong,1,kem chống nắng mùi hương khá nhẹ khi dùng hằng ngày
+576,5,sữa rửa mặt nâng tông nhẹ và tự nhiên vào buổi tối,cong_dung,2,sữa rửa mặt nâng_tông nhẹ và tự_nhiên vào buổi tối
+577,4,sữa rửa mặt thấm nhanh và không gây bí da vào buổi tối,other,2,sữa rửa mặt thấm nhanh và không gây bí_da vào buổi tối
+578,5,sữa rửa mặt giúp lớp makeup bền hơn trong ngày cho da dầu,other,2,sữa rửa mặt giúp lớp makeup bền hơn trong ngày cho da dầu
+579,2,sữa rửa mặt gây kích ứng nhẹ ở vùng má cho da dầu,gia_ca,0,sữa rửa mặt gây kích_ứng nhẹ ở vùng má cho da dầu
+580,3,kem chống nắng texture hơi đặc nhưng vẫn chấp nhận được cho da dầu,ket_cau,1,kem chống nắng texture hơi đặc nhưng vẫn chấp_nhận được cho da dầu
+581,3,serum chất lượng ở mức bình thường vào mùa hè,other,1,serum chất_lượng ở mức bình_thường vào mùa hè
+582,2,kem chống nắng làm da mình bị khô căng khó chịu with da nhạy cảm,gia_ca,0,kem chống nắng làm da mình bị khô căng khó_chịu with da nhạy_cảm
+583,4,serum làm sạch tốt mà không khô da cho da dầu,ket_cau,2,serum làm sạch tốt mà không khô da cho da dầu
+584,2,kem chống nắng giá cao nhưng chất lượng không tương xứng with da nhạy cảm,mui_huong,0,kem chống nắng giá cao nhưng chất_lượng không tương_xứng with da nhạy_cảm
+585,1,kem chống nắng hiệu quả không như quảng cáo vào buổi sáng,gia_ca,0,kem chống nắng hiệu_quả không như quảng_cáo vào buổi sáng
+586,5,serum dùng mùa hè rất thích sau 1 tuần sử dụng,mui_huong,2,serum dùng mùa hè rất thích sau 1 tuần sử_dụng
+587,5,kem chống nắng cấp ẩm khá ổn cho da hỗn hợp vào mùa hè,cong_dung,2,kem chống nắng cấp ẩm khá ổn cho da hỗn_hợp vào mùa hè
+588,5,kem chống nắng giúp lớp makeup bền hơn trong ngày sau 1 tuần sử dụng,gia_ca,2,kem chống nắng giúp lớp makeup bền hơn trong ngày sau 1 tuần sử_dụng
+589,4,sữa rửa mặt mang lại cảm giác dễ chịu trên da khi dùng hằng ngày,other,2,sữa rửa_mặt mang lại cảm_giác dễ_chịu trên da khi dùng hằng ngày
+590,5,"sữa rửa mặt dùng rất thích, da mịn hơn sau vài ngày khi dùng hằng ngày",cong_dung,2,"sữa rửa mặt dùng rất thích , da mịn hơn sau vài ngày khi dùng hằng ngày"
+591,2,kem chống nắng gây bí da và nổi mụn sau vài lần dùng sau 1 tuần sử dụng,cong_dung,0,kem chống nắng gây bí_da và nổi_mụn sau vài lần dùng sau 1 tuần sử_dụng
+592,1,kem chống nắng mùi quá nồng nên mình không thích sau 1 tuần sử dụng,ket_cau,0,kem chống nắng mùi quá nồng nên mình không thích sau 1 tuần sử_dụng
+593,2,serum giá cao nhưng chất lượng không tương xứng vào buổi sáng,mui_huong,0,serum giá cao nhưng chất_lượng không tương_xứng vào buổi sáng
+594,2,kem chống nắng giá cao nhưng chất lượng không tương xứng vào buổi tối,gia_ca,0,kem chống nắng giá cao nhưng chất_lượng không tương_xứng vào buổi tối
+595,4,serum có kết cấu nhẹ và dễ tán sau 1 tuần sử dụng,other,2,serum có kết_cấu nhẹ và dễ tán sau 1 tuần sử_dụng
+596,1,sữa rửa mặt giá cao nhưng chất lượng không tương xứng vào mùa hè,mui_huong,0,sữa rửa mặt giá cao nhưng chất_lượng không tương_xứng vào mùa hè
+597,2,kem chống nắng gây bí da và nổi mụn sau vài lần dùng vào mùa hè,ket_cau,0,kem chống nắng gây bí_da và nổi_mụn sau vài lần dùng vào mùa hè
+598,5,"sau khi dùng kem chống nắng, da mềm và căng hơn vào mùa hè",cong_dung,2,"sau khi dùng kem chống nắng , da_mềm và căng hơn vào mùa hè"
+599,5,kem chống nắng không gây kích ứng khi sử dụng sau 1 tuần sử dụng,gia_ca,2,kem chống nắng không gây kích_ứng khi sử_dụng sau 1 tuần sử_dụng
+600,5,sữa rửa mặt dùng mùa hè rất thích vào buổi tối,ket_cau,2,sữa rửa mặt dùng mùa hè rất thích vào buổi tối
+601,3,sữa rửa mặt dùng được nhưng giá hơi cao vào buổi tối,other,1,sữa rửa mặt dùng được nhưng giá hơi cao vào buổi tối
+602,3,kem chống nắng không quá nổi bật so with các sản phẩm khác vào buổi tối,mui_huong,1,kem chống nắng không quá nổi_bật so_with các sản_phẩm khác vào buổi tối
+603,3,kem chống nắng không gây kích ứng nhưng hiệu quả chậm khi dùng hằng ngày,cong_dung,1,kem chống nắng không gây kích_ứng nhưng hiệu_quả chậm khi dùng hằng ngày
+604,4,sữa rửa mặt không gây kích ứng khi sử dụng with da nhạy cảm,gia_ca,2,sữa rửa mặt không gây kích_ứng khi sử_dụng with da nhạy_cảm
+605,1,serum không phù hợp with da dầu,mui_huong,0,serum không phù_hợp with da dầu
+606,4,kem chống nắng có mùi dễ chịu và dùng rất ổn,mui_huong,2,kem chống nắng có mùi dễ_chịu và dùng rất ổn
+607,4,sữa rửa mặt thấm nhanh và không gây bí da sau 1 tuần sử dụng,gia_ca,2,sữa rửa mặt thấm nhanh và không gây bí_da sau 1 tuần sử_dụng
+608,3,sữa rửa mặt dùng được nhưng giá hơi cao vào mùa hè,mui_huong,1,sữa rửa mặt dùng được nhưng giá hơi cao vào mùa hè
+609,3,sữa rửa mặt texture hơi đặc nhưng vẫn chấp nhận được,other,1,sữa rửa mặt texture_hơi đặc nhưng vẫn chấp_nhận được
+610,2,serum dùng xong da bị châm chích vào mùa hè,ket_cau,0,serum dùng xong da bị châm chích vào mùa hè
+611,5,kem chống nắng có kết cấu nhẹ và dễ tán with da nhạy cảm,cong_dung,2,kem chống nắng có kết_cấu nhẹ và dễ tán with da nhạy_cảm
+612,4,serum giúp lớp makeup bền hơn trong ngày,mui_huong,2,serum giúp lớp makeup bền hơn trong ngày
+613,2,kem chống nắng bao bì dễ bị tràn sản phẩm sau 1 tuần sử dụng,mui_huong,0,kem chống nắng bao_bì dễ bị tràn sản_phẩm sau 1 tuần sử_dụng
+614,1,sữa rửa mặt gây bí da và nổi mụn sau vài lần dùng vào mùa hè,mui_huong,0,sữa rửa mặt gây bí_da và nổi_mụn sau vài lần dùng vào mùa hè
+615,2,sữa rửa mặt gây bí da và nổi mụn sau vài lần dùng vào buổi tối,gia_ca,0,sữa rửa mặt gây bí_da và nổi_mụn sau vài lần dùng vào buổi tối
+616,3,sữa rửa mặt dùng vài tuần nhưng chưa thấy thay đổi nhiều with da nhạy cảm,other,1,sữa rửa mặt dùng vài tuần nhưng chưa thấy thay_đổi nhiều with da nhạy_cảm
+617,2,sữa rửa mặt bao bì dễ bị tràn sản phẩm vào mùa hè,ket_cau,0,sữa rửa mặt bao_bì dễ bị tràn sản_phẩm vào mùa hè
+618,4,kem chống nắng hỗ trợ giảm dầu khá tốt with da nhạy cảm,ket_cau,2,kem chống nắng hỗ_trợ giảm dầu khá tốt_with da nhạy_cảm
+619,4,"serum dùng rất thích, da mịn hơn sau vài ngày",mui_huong,2,"serum dùng rất thích , da mịn hơn sau vài ngày"
+620,2,sữa rửa mặt giá cao nhưng chất lượng không tương xứng with da nhạy cảm,other,0,sữa rửa mặt giá cao nhưng chất_lượng không tương_xứng with da nhạy_cảm
+621,5,kem chống nắng dùng mùa hè rất thích with da nhạy cảm,other,2,kem chống nắng dùng mùa hè rất thích with da nhạy_cảm
+622,1,serum làm da mình bị khô căng khó chịu sau 1 tuần sử dụng,other,0,serum làm da mình bị khô căng khó_chịu sau 1 tuần sử_dụng
+623,4,sữa rửa mặt cấp ẩm khá ổn cho da hỗn hợp vào buổi tối,gia_ca,2,sữa rửa mặt cấp ẩm khá ổn cho da hỗn_hợp vào buổi tối
+624,5,kem chống nắng có mùi dễ chịu và dùng rất ổn khi dùng hằng ngày,other,2,kem chống nắng có mùi dễ_chịu và dùng rất ổn khi dùng hằng ngày
+625,2,serum mùi quá nồng nên mình không thích sau 1 tuần sử dụng,cong_dung,0,serum mùi quá nồng nên mình không thích sau 1 tuần sử_dụng
+626,4,sữa rửa mặt làm sạch tốt mà không khô da cho da dầu,ket_cau,2,sữa rửa mặt làm sạch tốt mà không khô da cho da dầu
+627,5,kem chống nắng không gây kích ứng khi sử dụng vào buổi sáng,mui_huong,2,kem chống nắng không gây kích_ứng khi sử_dụng vào buổi sáng
+628,4,sữa rửa mặt mang lại cảm giác dễ chịu trên da vào mùa hè,gia_ca,2,sữa rửa_mặt mang lại cảm_giác dễ_chịu trên da vào mùa hè
+629,4,serum dùng mùa hè rất thích vào buổi tối,other,2,serum dùng mùa hè rất thích vào buổi tối
+630,1,sữa rửa mặt dùng xong da bị châm chích vào buổi tối,ket_cau,0,sữa rửa mặt dùng xong da bị châm chích vào buổi tối
+631,1,kem chống nắng thấm chậm và để lại cảm giác nhờn,cong_dung,0,kem chống nắng thấm chậm và để lại cảm_giác nhờn
+632,4,"sau khi dùng serum, da mềm và căng hơn",mui_huong,2,"sau khi dùng serum , da_mềm và căng hơn"
+633,5,kem chống nắng hỗ trợ giảm dầu khá tốt,gia_ca,2,kem chống nắng hỗ_trợ giảm dầu khá tốt
+634,1,kem chống nắng mùi quá nồng nên mình không thích khi dùng hằng ngày,mui_huong,0,kem chống nắng mùi quá nồng nên mình không thích khi dùng hằng ngày
+635,2,serum gây bí da và nổi mụn sau vài lần dùng with da nhạy cảm,other,0,serum gây bí_da và nổi_mụn sau vài lần dùng with da nhạy_cảm
+636,5,serum dùng mùa hè rất thích,other,2,serum dùng mùa hè rất thích
+637,4,serum có mùi dễ chịu and dùng rất ổn with da nhạy cảm,cong_dung,2,serum có mùi dễ_chịu and_dùng rất ổn_with da nhạy_cảm
+638,2,sữa rửa mặt gây bí da và nổi mụn sau vài lần dùng with da nhạy cảm,other,0,sữa rửa mặt gây bí_da và nổi_mụn sau vài lần dùng with da nhạy_cảm
+639,4,serum có mùi dễ chịu and dùng rất ổn,mui_huong,2,serum có mùi dễ_chịu and_dùng rất ổn
+640,4,sữa rửa mặt nâng tông nhẹ và tự nhiên,cong_dung,2,sữa rửa mặt nâng_tông nhẹ và tự_nhiên
+641,2,kem chống nắng mùi quá nồng nên mình không thích vào mùa hè,other,0,kem chống nắng mùi quá nồng nên mình không thích vào mùa hè
+642,4,sữa rửa mặt mang lại cảm giác dễ chịu trên da cho da dầu,gia_ca,2,sữa rửa_mặt mang lại cảm_giác dễ_chịu trên da cho da dầu
+643,2,serum bao bì dễ bị tràn sản phẩm vào buổi sáng,mui_huong,0,serum bao_bì dễ bị tràn sản_phẩm vào buổi sáng
+644,4,kem chống nắng thấm nhanh và không gây bí da vào buổi sáng,gia_ca,2,kem chống nắng thấm nhanh và không gây bí_da vào buổi sáng
+645,5,serum giúp lớp makeup bền hơn trong ngày cho da dầu,gia_ca,2,serum giúp lớp makeup bền hơn trong ngày cho da dầu
+646,5,serum làm sạch tốt mà không khô da vào mùa hè,mui_huong,2,serum làm sạch tốt mà không khô da vào mùa hè
+647,2,kem chống nắng mùi quá nồng nên mình không thích vào buổi tối,mui_huong,0,kem chống nắng mùi quá nồng nên mình không thích vào buổi tối
+648,4,kem chống nắng giúp lớp makeup bền hơn trong ngày,gia_ca,2,kem chống nắng giúp lớp makeup bền hơn trong ngày
+649,4,kem chống nắng hợp with da nhạy cảm của mình vào mùa hè,gia_ca,2,kem chống nắng hợp_with da nhạy_cảm của mình vào mùa hè
+650,4,kem chống nắng mang lại cảm giác dễ chịu trên da with da nhạy cảm,gia_ca,2,kem chống nắng mang lại cảm_giác dễ_chịu trên da with da nhạy_cảm
+651,4,serum hợp with da nhạy cảm của mình,gia_ca,2,serum hợp_with da nhạy_cảm của mình
+652,2,sữa rửa mặt không phù hợp with da dầu cho da dầu,ket_cau,0,sữa rửa mặt không phù_hợp with da dầu cho da dầu
+653,1,sữa rửa mặt không phù hợp with da dầu,cong_dung,0,sữa rửa mặt không phù_hợp with da dầu
+654,5,sữa rửa mặt có mùi dễ chịu và dùng rất ổn vào buổi sáng,other,2,sữa rửa mặt có mùi dễ_chịu và dùng rất ổn vào buổi sáng
+655,1,serum dùng xong da bị châm chích,gia_ca,0,serum dùng xong da bị châm chích
+656,2,sữa rửa mặt gây bí da và nổi mụn sau vài lần dùng vào buổi sáng,other,0,sữa rửa mặt gây bí_da và nổi_mụn sau vài lần dùng vào buổi sáng
+657,4,"mình cực kỳ hài lòng with kem chống nắng, da sáng hơn rõ vào buổi tối",other,2,"mình cực_kỳ hài_lòng with kem chống nắng , da sáng hơn rõ vào buổi tối"
+658,4,sữa rửa mặt có kết cấu nhẹ và dễ tán with da nhạy cảm,other,2,sữa rửa mặt có kết_cấu nhẹ và dễ tán with da nhạy_cảm
+659,5,"mình cực kỳ hài lòng with kem chống nắng, da sáng hơn rõ khi dùng hằng ngày",mui_huong,2,"mình cực_kỳ hài_lòng with kem chống nắng , da sáng hơn rõ khi dùng hằng ngày"
+660,5,sữa rửa mặt có mùi dễ chịu và dùng rất ổn cho da dầu,ket_cau,2,sữa rửa mặt có mùi dễ_chịu và dùng rất ổn cho da dầu
+661,1,kem chống nắng bao bì dễ bị tràn sản phẩm vào buổi tối,other,0,kem chống nắng bao_bì dễ bị tràn sản_phẩm vào buổi tối
+662,1,sữa rửa mặt để lại vệt trắng khá rõ khi dùng hằng ngày,mui_huong,0,sữa rửa_mặt để lại vệt trắng khá rõ khi dùng hằng ngày
+663,3,serum dùng tạm ổn nhưng chưa thấy hiệu quả rõ khi dùng hằng ngày,ket_cau,1,serum dùng tạm ổn nhưng chưa thấy hiệu_quả rõ khi dùng hằng ngày
+664,4,serum cấp ẩm khá ổn cho da hỗn hợp vào buổi sáng,mui_huong,2,serum cấp ẩm khá ổn cho da hỗn_hợp vào buổi sáng
+665,3,serum không gây kích ứng nhưng hiệu quả chậm,other,1,serum không gây kích_ứng nhưng hiệu_quả chậm
+666,3,kem chống nắng dùng vài tuần nhưng chưa thấy thay đổi nhiều sau 1 tuần sử dụng,cong_dung,1,kem chống nắng dùng vài tuần nhưng chưa thấy thay_đổi nhiều sau 1 tuần sử_dụng
+667,1,serum mùi quá nồng nên mình không thích cho da dầu,gia_ca,0,serum mùi quá nồng nên mình không thích cho da dầu
+668,5,serum thấm nhanh và không gây bí da sau 1 tuần sử dụng,mui_huong,2,serum thấm nhanh và không gây bí_da sau 1 tuần sử_dụng
+669,4,kem chống nắng không gây kích ứng khi sử dụng vào mùa hè,ket_cau,2,kem chống nắng không gây kích_ứng khi sử_dụng vào mùa hè
+670,1,serum gây bí da và nổi mụn sau vài lần dùng sau 1 tuần sử dụng,gia_ca,0,serum gây bí_da và nổi_mụn sau vài lần dùng sau 1 tuần sử_dụng
+671,4,kem chống nắng dùng mùa hè rất thích vào mùa hè,ket_cau,2,kem chống nắng dùng mùa hè rất thích vào mùa hè
+672,3,sữa rửa mặt texture hơi đặc nhưng vẫn chấp nhận được cho da dầu,cong_dung,1,sữa rửa mặt texture_hơi đặc nhưng vẫn chấp_nhận được cho da dầu
+673,5,sữa rửa mặt dùng mùa hè rất thích cho da dầu,gia_ca,2,sữa rửa mặt dùng mùa hè rất thích cho da dầu
+674,5,serum thấm nhanh và không gây bí da vào buổi tối,gia_ca,2,serum thấm nhanh và không gây bí_da vào buổi tối
+675,4,sữa rửa mặt thấm nhanh và không gây bí da with da nhạy cảm,other,2,sữa rửa mặt thấm nhanh và không gây bí_da with da nhạy_cảm
+676,4,kem chống nắng hỗ trợ giảm dầu khá tốt vào buổi sáng,gia_ca,2,kem chống nắng hỗ_trợ giảm dầu khá tốt vào buổi sáng
+677,3,sữa rửa mặt dùng vài tuần nhưng chưa thấy thay đổi nhiều khi dùng hằng ngày,other,1,sữa rửa mặt dùng vài tuần nhưng chưa thấy thay_đổi nhiều khi dùng hằng ngày
+678,5,kem chống nắng làm sạch tốt mà không khô da vào buổi sáng,cong_dung,2,kem chống nắng làm sạch tốt mà không khô da vào buổi sáng
+679,1,sữa rửa mặt bao bì dễ bị tràn sản phẩm with da nhạy cảm,gia_ca,0,sữa rửa mặt bao_bì dễ bị tràn sản_phẩm with da nhạy_cảm
+680,1,kem chống nắng giá cao nhưng chất lượng không tương xứng sau 1 tuần sử dụng,gia_ca,0,kem chống nắng giá cao nhưng chất_lượng không tương_xứng sau 1 tuần sử_dụng
+681,5,sữa rửa mặt nâng tông nhẹ và tự nhiên with da nhạy cảm,cong_dung,2,sữa rửa mặt nâng_tông nhẹ và tự_nhiên with da nhạy_cảm
+682,1,sữa rửa mặt giá cao nhưng chất lượng không tương xứng vào buổi sáng,gia_ca,0,sữa rửa mặt giá cao nhưng chất_lượng không tương_xứng vào buổi sáng
+683,3,serum không quá nổi bật so with các sản phẩm khác vào buổi sáng,other,1,serum không quá nổi_bật so_with các sản_phẩm khác vào buổi sáng
+684,2,serum thấm chậm và để lại cảm giác nhờn with da nhạy cảm,gia_ca,0,serum thấm chậm và để lại cảm_giác nhờn with da nhạy_cảm
+685,2,sữa rửa mặt gây kích ứng nhẹ ở vùng má khi dùng hằng ngày,ket_cau,0,sữa rửa mặt gây kích_ứng nhẹ ở vùng má khi dùng hằng ngày
+686,2,kem chống nắng làm da mình bị khô căng khó chịu vào mùa hè,ket_cau,0,kem chống nắng làm da mình bị khô căng khó_chịu vào mùa hè
+687,4,serum cấp ẩm khá ổn cho da hỗn hợp sau 1 tuần sử dụng,other,2,serum cấp ẩm khá ổn cho da hỗn_hợp sau 1 tuần sử_dụng
+688,5,kem chống nắng cấp ẩm khá ổn cho da hỗn hợp vào buổi tối,cong_dung,2,kem chống nắng cấp ẩm khá ổn cho da hỗn_hợp vào buổi tối
+689,5,sữa rửa mặt cấp ẩm khá ổn cho da hỗn hợp vào buổi sáng,ket_cau,2,sữa rửa mặt cấp ẩm khá ổn cho da hỗn_hợp vào buổi sáng
+690,5,serum có mùi dễ chịu and dùng rất ổn vào mùa hè,cong_dung,2,serum có mùi dễ_chịu and_dùng rất ổn vào mùa hè
+691,5,"mình cực kỳ hài lòng with serum, da sáng hơn rõ vào buổi sáng",cong_dung,2,"mình cực_kỳ hài_lòng with serum , da sáng hơn rõ vào buổi sáng"
+692,4,kem chống nắng cấp ẩm khá ổn cho da hỗn hợp with da nhạy cảm,ket_cau,2,kem chống nắng cấp ẩm khá ổn cho da hỗn_hợp with da nhạy_cảm
+693,5,sữa rửa mặt dùng mùa hè rất thích vào buổi sáng,gia_ca,2,sữa rửa mặt dùng mùa hè rất thích vào buổi sáng
+694,1,kem chống nắng hiệu quả không như quảng cáo with da nhạy cảm,gia_ca,0,kem chống nắng hiệu_quả không như quảng_cáo with da nhạy_cảm
+695,3,kem chống nắng chất lượng ở mức bình thường with da nhạy cảm,ket_cau,1,kem chống nắng chất_lượng ở mức bình_thường with da nhạy_cảm
+696,3,serum mùi hương khá nhẹ with da nhạy cảm,mui_huong,1,serum mùi hương khá nhẹ_with da nhạy_cảm
+697,4,kem chống nắng dùng mùa hè rất thích vào buổi tối,other,2,kem chống nắng dùng mùa hè rất thích vào buổi tối
+698,1,kem chống nắng hiệu quả không như quảng cáo,other,0,kem chống nắng hiệu_quả không như quảng_cáo
+699,5,"sau khi dùng sữa rửa mặt, da mềm and căng hơn with da nhạy cảm",other,2,"sau khi dùng sữa rửa mặt , da_mềm and_căng hơn with da nhạy_cảm"
+700,4,"mình cực kỳ hài lòng with kem chống nắng, da sáng hơn rõ vào buổi sáng",other,2,"mình cực_kỳ hài_lòng with kem chống nắng , da sáng hơn rõ vào buổi sáng"
+701,3,sữa rửa mặt chất lượng ở mức bình thường vào buổi sáng,mui_huong,1,sữa rửa mặt chất_lượng ở mức bình_thường vào buổi sáng
+702,3,serum không gây kích ứng nhưng hiệu quả chậm vào buổi tối,mui_huong,1,serum không gây kích_ứng nhưng hiệu_quả chậm vào buổi tối
+703,3,kem chống nắng dùng được nhưng giá hơi cao cho da dầu,gia_ca,1,kem chống nắng dùng được nhưng giá hơi cao cho da dầu
+704,5,sữa rửa mặt cấp ẩm khá ổn cho da hỗn hợp sau 1 tuần sử dụng,gia_ca,2,sữa rửa mặt cấp ẩm khá ổn cho da hỗn_hợp sau 1 tuần sử_dụng
+705,5,kem chống nắng nâng tông nhẹ and tự nhiên with da nhạy cảm,other,2,kem chống nắng nâng tông nhẹ_and tự_nhiên with da nhạy_cảm
+706,2,sữa rửa mặt làm da mình bị khô căng khó chịu vào buổi sáng,gia_ca,0,sữa rửa mặt làm da mình bị khô căng khó_chịu vào buổi sáng
+707,5,serum không gây kích ứng khi sử dụng vào buổi tối,other,2,serum không gây kích_ứng khi sử_dụng vào buổi tối
+708,1,kem chống nắng gây kích ứng nhẹ ở vùng má vào buổi tối,gia_ca,0,kem chống nắng gây kích_ứng nhẹ ở vùng má vào buổi tối
+709,5,serum nâng tông nhẹ and tự nhiên khi dùng hằng ngày,ket_cau,2,serum nâng tông nhẹ_and tự_nhiên khi dùng hằng ngày
+710,4,serum nâng tông nhẹ and tự nhiên vào mùa hè,gia_ca,2,serum nâng tông nhẹ_and tự_nhiên vào mùa hè
+711,5,serum thấm nhanh và không gây bí da with da nhạy cảm,other,2,serum thấm nhanh và không gây bí_da with da nhạy_cảm
+712,3,serum thiết kế bao bì đơn giản cho da dầu,ket_cau,1,serum thiết_kế bao_bì đơn_giản cho da dầu
+713,2,kem chống nắng để lại vệt trắng khá rõ cho da dầu,gia_ca,0,kem chống nắng để lại vệt trắng khá rõ cho da dầu
+714,4,sữa rửa mặt giúp lớp makeup bền hơn trong ngày vào buổi sáng,gia_ca,2,sữa rửa mặt giúp lớp makeup bền hơn trong ngày vào buổi sáng
+715,5,kem chống nắng không gây kích ứng khi sử dụng,ket_cau,2,kem chống nắng không gây kích_ứng khi sử_dụng
+716,4,serum giúp lớp makeup bền hơn trong ngày vào mùa hè,mui_huong,2,serum giúp lớp makeup bền hơn trong ngày vào mùa hè
+717,4,sữa rửa mặt dùng mùa hè rất thích sau 1 tuần sử dụng,ket_cau,2,sữa rửa mặt dùng mùa hè rất thích sau 1 tuần sử_dụng
+718,1,serum làm da mình bị khô căng khó chịu cho da dầu,ket_cau,0,serum làm da mình bị khô căng khó_chịu cho da dầu
+719,5,"mình cực kỳ hài lòng with serum, da sáng hơn rõ khi dùng hằng ngày",ket_cau,2,"mình cực_kỳ hài_lòng with serum , da sáng hơn rõ khi dùng hằng ngày"
+720,4,kem chống nắng nâng tông nhẹ and tự nhiên cho da dầu,gia_ca,2,kem chống nắng nâng tông nhẹ_and tự_nhiên cho da dầu
+721,3,kem chống nắng thiết kế bao bì đơn giản with da nhạy cảm,gia_ca,1,kem chống nắng thiết_kế bao_bì đơn_giản with da nhạy_cảm
+722,5,sữa rửa mặt không gây kích ứng khi sử dụng cho da dầu,cong_dung,2,sữa rửa mặt không gây kích_ứng khi sử_dụng cho da dầu
+723,3,serum texture hơi đặc nhưng vẫn chấp nhận được vào buổi sáng,mui_huong,1,serum texture hơi đặc nhưng vẫn chấp_nhận được vào buổi sáng
+724,4,serum nâng tông nhẹ and tự nhiên vào buổi sáng,other,2,serum nâng tông nhẹ_and tự_nhiên vào buổi sáng
+725,4,kem chống nắng làm sạch tốt mà không khô da vào buổi tối,other,2,kem chống nắng làm sạch tốt mà không khô da vào buổi tối
+726,5,serum có kết cấu nhẹ và dễ tán vào buổi sáng,cong_dung,2,serum có kết_cấu nhẹ và dễ tán vào buổi sáng
+727,5,kem chống nắng dùng mùa hè rất thích,cong_dung,2,kem chống nắng dùng mùa hè rất thích
+728,5,"sữa rửa mặt dùng rất thích, da mịn hơn sau vài ngày vào buổi sáng",other,2,"sữa rửa mặt dùng rất thích , da mịn hơn sau vài ngày vào buổi sáng"
+729,4,kem chống nắng thấm nhanh và không gây bí da vào mùa hè,other,2,kem chống nắng thấm nhanh và không gây bí_da vào mùa hè
+730,5,serum nâng tông nhẹ and tự nhiên,cong_dung,2,serum nâng tông nhẹ_and tự_nhiên
+731,3,serum phù hợp with người thích dưỡng nhẹ vào buổi tối,ket_cau,1,serum phù_hợp with người thích_dưỡng nhẹ vào buổi tối
+732,4,serum hỗ trợ giảm dầu khá tốt khi dùng hằng ngày,other,2,serum hỗ_trợ giảm dầu khá tốt khi dùng hằng ngày
+733,2,kem chống nắng làm da xuống tông sau khi dùng,mui_huong,0,kem chống nắng làm da xuống tông sau khi dùng
+734,1,kem chống nắng thấm chậm và để lại cảm giác nhờn vào buổi tối,mui_huong,0,kem chống nắng thấm chậm và để lại cảm_giác nhờn vào buổi tối
+735,3,serum mùi hương khá nhẹ vào mùa hè,other,1,serum mùi hương khá nhẹ vào mùa hè
+736,1,kem chống nắng dùng xong da bị châm chích vào mùa hè,other,0,kem chống nắng dùng xong da bị châm chích vào mùa hè
+737,5,"sau khi dùng serum, da mềm and căng hơn vào buổi tối",ket_cau,2,"sau khi dùng serum , da_mềm and_căng hơn vào buổi tối"
+738,2,sữa rửa mặt bao bì dễ bị tràn sản phẩm sau 1 tuần sử dụng,cong_dung,0,sữa rửa mặt bao_bì dễ bị tràn sản_phẩm sau 1 tuần sử_dụng
+739,2,serum không phù hợp with da dầu vào buổi sáng,other,0,serum không phù_hợp with da dầu vào buổi sáng
+740,4,kem chống nắng giúp lớp makeup bền hơn trong ngày vào buổi tối,gia_ca,2,kem chống nắng giúp lớp makeup bền hơn trong ngày vào buổi tối
+741,5,sữa rửa mặt mang lại cảm giác dễ chịu trên da sau 1 tuần sử dụng,ket_cau,2,sữa rửa_mặt mang lại cảm_giác dễ_chịu trên da sau 1 tuần sử_dụng
+742,5,sữa rửa mặt hợp with da nhạy cảm của mình,ket_cau,2,sữa rửa mặt hợp_with da nhạy_cảm của mình
+743,5,serum có mùi dễ chịu and dùng rất ổn cho da dầu,ket_cau,2,serum có mùi dễ_chịu and_dùng rất ổn cho da dầu
+744,2,kem chống nắng thấm chậm và để lại cảm giác nhờn sau 1 tuần sử dụng,cong_dung,0,kem chống nắng thấm chậm và để lại cảm_giác nhờn sau 1 tuần sử_dụng
+745,2,kem chống nắng thấm chậm và để lại cảm giác nhờn vào mùa hè,other,0,kem chống nắng thấm chậm và để lại cảm_giác nhờn vào mùa hè
+746,5,"sau khi dùng serum, da mềm and căng hơn khi dùng hằng ngày",gia_ca,2,"sau khi dùng serum , da_mềm and_căng hơn khi dùng hằng ngày"
+747,4,kem chống nắng làm sạch tốt mà không khô da sau 1 tuần sử dụng,ket_cau,2,kem chống nắng làm sạch tốt mà không khô da sau 1 tuần sử_dụng
+748,1,sữa rửa mặt thấm chậm và để lại cảm giác nhờn vào buổi sáng,cong_dung,0,sữa rửa mặt thấm chậm và để lại cảm_giác nhờn vào buổi sáng
+749,1,serum dùng xong da bị châm chích khi dùng hằng ngày,mui_huong,0,serum dùng xong da bị châm_chích khi dùng hằng ngày
+750,4,sữa rửa mặt nâng tông nhẹ and tự nhiên vào buổi sáng,gia_ca,2,sữa rửa mặt nâng_tông nhẹ_and tự_nhiên vào buổi sáng
+751,5,kem chống nắng có kết cấu nhẹ và dễ tán vào mùa hè,ket_cau,2,kem chống nắng có kết_cấu nhẹ và dễ_tán vào mùa hè
+752,4,serum nâng tông nhẹ and tự nhiên with da nhạy cảm,ket_cau,2,serum nâng tông nhẹ_and tự_nhiên with da nhạy_cảm
+753,5,serum hỗ trợ giảm dầu khá tốt vào buổi sáng,gia_ca,2,serum hỗ_trợ giảm dầu khá tốt vào buổi sáng
+754,4,serum hỗ trợ giảm dầu khá tốt with da nhạy cảm,ket_cau,2,serum hỗ_trợ giảm dầu khá tốt_with da nhạy_cảm
+755,4,"kem chống nắng dùng rất thích, da mịn hơn sau vài ngày khi dùng hằng ngày",mui_huong,2,"kem chống nắng dùng rất thích , da mịn hơn sau vài ngày khi dùng hằng ngày"
+756,5,serum có kết cấu nhẹ và dễ tán vào buổi tối,mui_huong,2,serum có kết_cấu nhẹ và dễ tán vào buổi tối
+757,2,sữa rửa mặt dùng xong da bị châm chích vào buổi sáng,other,0,sữa rửa mặt dùng xong da bị châm chích vào buổi sáng
+758,4,"sữa rửa mặt dùng rất thích, da mịn hơn sau vài ngày with da nhạy cảm",ket_cau,2,"sữa rửa mặt dùng rất thích , da mịn hơn sau vài ngày with da nhạy_cảm"
+759,5,serum dùng mùa hè rất thích khi dùng hằng ngày,other,2,serum dùng mùa hè rất thích khi dùng hằng ngày
+760,3,kem chống nắng dùng tạm ổn nhưng chưa thấy hiệu quả rõ cho da dầu,mui_huong,1,kem chống nắng dùng tạm ổn nhưng chưa thấy hiệu_quả rõ cho da dầu
+761,2,sữa rửa mặt dùng xong da bị châm chích sau 1 tuần sử dụng,other,0,sữa rửa mặt dùng xong da bị châm chích sau 1 tuần sử_dụng
+762,2,sữa rửa mặt để lại vệt trắng khá rõ vào buổi sáng,mui_huong,0,sữa rửa_mặt để lại vệt trắng khá rõ vào buổi sáng
+763,4,sữa rửa mặt mang lại cảm giác dễ chịu trên da vào buổi sáng,other,2,sữa rửa_mặt mang lại cảm_giác dễ_chịu trên da vào buổi sáng
+764,3,serum không quá nổi bật so with các sản phẩm khác,gia_ca,1,serum không quá nổi_bật so_with các sản_phẩm khác
+765,4,kem chống nắng mang lại cảm giác dễ chịu trên da,other,2,kem chống nắng mang lại cảm_giác dễ_chịu trên da
+766,2,kem chống nắng không phù hợp with da dầu sau 1 tuần sử dụng,cong_dung,0,kem chống nắng không phù_hợp with da dầu sau 1 tuần sử_dụng
+767,2,sữa rửa mặt gây bí da và nổi mụn sau vài lần dùng cho da dầu,mui_huong,0,sữa rửa mặt gây bí_da và nổi_mụn sau vài lần dùng cho da dầu
+768,5,serum dùng mùa hè rất thích vào mùa hè,mui_huong,2,serum dùng mùa hè rất thích vào mùa hè
+769,5,"sau khi dùng kem chống nắng, da mềm and căng hơn sau 1 tuần sử dụng",gia_ca,2,"sau khi dùng kem chống nắng , da_mềm and_căng hơn sau 1 tuần sử_dụng"
+770,3,serum chất lượng ở mức bình thường vào buổi sáng,other,1,serum chất_lượng ở mức bình_thường vào buổi sáng
+771,2,sữa rửa mặt dùng xong da bị châm chích with da nhạy cảm,mui_huong,0,sữa rửa mặt dùng xong da bị châm chích with da nhạy_cảm
+772,3,kem chống nắng không quá nổi bật so with các sản phẩm khác khi dùng hằng ngày,other,1,kem chống nắng không quá nổi_bật so_with các sản_phẩm khác khi dùng hằng ngày
+773,4,sữa rửa mặt hỗ trợ giảm dầu khá tốt vào mùa hè,cong_dung,2,sữa rửa mặt hỗ_trợ giảm dầu khá tốt vào mùa hè
+774,1,serum mùi quá nồng nên mình không thích vào buổi sáng,other,0,serum mùi quá nồng nên mình không thích vào buổi sáng
+775,5,serum cấp ẩm khá ổn cho da hỗn hợp cho da dầu,gia_ca,2,serum cấp ẩm khá ổn cho da hỗn_hợp cho da dầu
+776,4,"mình cực kỳ hài lòng with kem chống nắng, da sáng hơn rõ vào mùa hè",gia_ca,2,"mình cực_kỳ hài_lòng with kem chống nắng , da sáng hơn rõ vào mùa hè"
+777,5,serum thấm nhanh và không gây bí da,ket_cau,2,serum thấm nhanh và không gây bí_da
+778,1,sữa rửa mặt không phù hợp with da dầu with da nhạy cảm,gia_ca,0,sữa rửa mặt không phù_hợp with da dầu_with da nhạy_cảm
+779,5,sữa rửa mặt có kết cấu nhẹ và dễ tán,gia_ca,2,sữa rửa mặt có kết_cấu nhẹ và dễ tán
+780,5,"serum dùng rất thích, da mịn hơn sau vài ngày vào mùa hè",gia_ca,2,"serum dùng rất thích , da mịn hơn sau vài ngày vào mùa hè"
+781,4,"serum dùng rất thích, da mịn hơn sau vài ngày vào buổi tối",ket_cau,2,"serum dùng rất thích , da mịn hơn sau vài ngày vào buổi tối"
+782,2,sữa rửa mặt gây kích ứng nhẹ ở vùng má vào buổi tối,other,0,sữa rửa mặt gây kích_ứng nhẹ ở vùng má vào buổi tối
+783,5,sữa rửa mặt giúp lớp makeup bền hơn trong ngày khi dùng hằng ngày,gia_ca,2,sữa rửa mặt giúp lớp makeup bền hơn trong ngày khi dùng hằng ngày
+784,4,"mình cực kỳ hài lòng with sữa rửa mặt, da sáng hơn rõ",mui_huong,2,"mình cực_kỳ hài_lòng with sữa rửa mặt , da sáng hơn rõ"
+785,5,serum làm sạch tốt mà không khô da sau 1 tuần sử dụng,mui_huong,2,serum làm sạch tốt mà không khô da sau 1 tuần sử_dụng
+786,5,serum giúp lớp makeup bền hơn trong ngày khi dùng hằng ngày,ket_cau,2,serum giúp lớp makeup bền hơn trong ngày khi dùng hằng ngày
+787,5,kem chống nắng mang lại cảm giác dễ chịu trên da khi dùng hằng ngày,gia_ca,2,kem chống nắng mang lại cảm_giác dễ_chịu trên da khi dùng hằng ngày
+788,4,kem chống nắng nâng tông nhẹ and tự nhiên vào buổi sáng,mui_huong,2,kem chống nắng nâng tông nhẹ_and tự_nhiên vào buổi sáng
+789,5,serum giúp lớp makeup bền hơn trong ngày vào buổi sáng,cong_dung,2,serum giúp lớp makeup bền hơn trong ngày vào buổi sáng
+790,3,sữa rửa mặt dùng tạm ổn nhưng chưa thấy hiệu quả rõ khi dùng hằng ngày,other,1,sữa rửa mặt dùng tạm ổn nhưng chưa thấy hiệu_quả rõ khi dùng hằng ngày
+791,5,kem chống nắng hỗ trợ giảm dầu khá tốt vào mùa hè,gia_ca,2,kem chống nắng hỗ_trợ giảm dầu khá tốt vào mùa hè
+792,1,serum làm da xuống tông sau khi dùng with da nhạy cảm,ket_cau,0,serum làm da xuống tông sau khi dùng with da nhạy_cảm
+793,5,kem chống nắng thấm nhanh và không gây bí da khi dùng hằng ngày,gia_ca,2,kem chống nắng thấm nhanh và không gây bí_da khi dùng hằng ngày
+794,3,sữa rửa mặt chất lượng ở mức bình thường with da nhạy cảm,other,1,sữa rửa mặt chất_lượng ở mức bình_thường with da nhạy_cảm
+795,5,sữa rửa mặt làm sạch tốt mà không khô da sau 1 tuần sử dụng,gia_ca,2,sữa rửa mặt làm sạch tốt mà không khô da sau 1 tuần sử_dụng
+796,3,kem chống nắng dùng tạm ổn nhưng chưa thấy hiệu quả rõ vào buổi sáng,mui_huong,1,kem chống nắng dùng tạm ổn nhưng chưa thấy hiệu_quả rõ vào buổi sáng
+797,1,serum để lại vệt trắng khá rõ vào mùa hè,gia_ca,0,serum để lại vệt trắng khá rõ vào mùa hè
+798,5,serum mang lại cảm giác dễ chịu trên da vào buổi sáng,mui_huong,2,serum mang lại cảm_giác dễ_chịu trên da vào buổi sáng
+799,3,kem chống nắng dùng được nhưng giá hơi cao sau 1 tuần sử dụng,other,1,kem chống nắng dùng được nhưng giá hơi cao sau 1 tuần sử_dụng
+800,5,kem chống nắng không gây kích ứng khi sử dụng with da nhạy cảm,other,2,kem chống nắng không gây kích_ứng khi sử_dụng with da nhạy_cảm
+801,2,serum bao bì dễ bị tràn sản phẩm cho da dầu,gia_ca,0,serum bao_bì dễ bị tràn sản_phẩm cho da dầu
+802,4,serum mang lại cảm giác dễ chịu trên da cho da dầu,ket_cau,2,serum mang lại cảm_giác dễ_chịu trên da cho da dầu
+803,5,kem chống nắng cấp ẩm khá ổn cho da hỗn hợp sau 1 tuần sử dụng,cong_dung,2,kem chống nắng cấp ẩm khá ổn cho da hỗn_hợp sau 1 tuần sử_dụng
+804,3,sữa rửa mặt phù hợp with người thích dưỡng nhẹ khi dùng hằng ngày,ket_cau,1,sữa rửa_mặt phù_hợp with người thích_dưỡng nhẹ khi dùng hằng ngày
+805,4,sữa rửa mặt dùng mùa hè rất thích vào mùa hè,gia_ca,2,sữa rửa mặt dùng mùa hè rất thích vào mùa hè
+806,5,sữa rửa mặt nâng tông nhẹ and tự nhiên sau 1 tuần sử dụng,cong_dung,2,sữa rửa mặt nâng_tông nhẹ_and tự_nhiên sau 1 tuần sử_dụng
+807,2,serum làm da mình bị khô căng khó chịu with da nhạy cảm,gia_ca,0,serum làm da mình bị khô căng khó_chịu with da nhạy_cảm
+808,4,kem chống nắng cấp ẩm khá ổn cho da hỗn hợp khi dùng hằng ngày,other,2,kem chống nắng cấp ẩm khá ổn cho da hỗn_hợp khi dùng hằng ngày
+809,3,kem chống nắng texture hơi đặc nhưng vẫn chấp nhận được vào buổi sáng,mui_huong,1,kem chống nắng texture hơi đặc nhưng vẫn chấp_nhận được vào buổi sáng
+810,3,serum dùng tạm ổn nhưng chưa thấy hiệu quả rõ vào buổi tối,other,1,serum dùng tạm ổn nhưng chưa thấy hiệu_quả rõ vào buổi tối
+811,1,serum hiệu quả không như quảng cáo vào buổi sáng,other,0,serum hiệu_quả không như quảng_cáo vào buổi sáng
+812,3,sữa rửa mặt dùng vài tuần nhưng chưa thấy thay đổi nhiều vào buổi tối,mui_huong,1,sữa rửa mặt dùng vài tuần nhưng chưa thấy thay_đổi nhiều vào buổi tối
+813,2,serum gây bí da và nổi mụn sau vài lần dùng vào buổi sáng,other,0,serum gây bí_da và nổi_mụn sau vài lần dùng vào buổi sáng
+814,1,kem chống nắng làm da xuống tông sau khi dùng cho da dầu,ket_cau,0,kem chống nắng làm da xuống tông sau khi dùng cho da dầu
+815,5,kem chống nắng có kết cấu nhẹ và dễ tán vào buổi tối,ket_cau,2,kem chống nắng có kết_cấu nhẹ và dễ tán vào buổi tối
+816,2,kem chống nắng không phù hợp with da dầu vào buổi tối,mui_huong,0,kem chống nắng không phù_hợp with da dầu vào buổi tối
+817,5,"sau khi dùng serum, da mềm and căng hơn sau 1 tuần sử dụng",ket_cau,2,"sau khi dùng serum , da_mềm and_căng hơn sau 1 tuần sử_dụng"
+818,1,sữa rửa mặt để lại vệt trắng khá rõ vào buổi tối,cong_dung,0,sữa rửa_mặt để lại vệt trắng khá rõ vào buổi tối
+819,4,sữa rửa mặt hỗ trợ giảm dầu khá tốt with da nhạy cảm,cong_dung,2,sữa rửa mặt hỗ_trợ giảm dầu khá tốt_with da nhạy_cảm
+820,4,kem chống nắng hỗ trợ giảm dầu khá tốt khi dùng hằng ngày,ket_cau,2,kem chống nắng hỗ_trợ giảm dầu khá tốt khi dùng hằng ngày
+821,4,"kem chống nắng dùng rất thích, da mịn hơn sau vài ngày cho da dầu",mui_huong,2,"kem chống nắng dùng rất thích , da mịn hơn sau vài ngày cho da dầu"
+822,5,serum có mùi dễ chịu and dùng rất ổn vào buổi sáng,mui_huong,2,serum có mùi dễ_chịu and_dùng rất ổn vào buổi sáng
+823,5,serum không gây kích ứng khi sử dụng khi dùng hằng ngày,other,2,serum không gây kích_ứng khi sử_dụng khi dùng hằng ngày
+824,2,sữa rửa mặt mùi quá nồng nên mình không thích khi dùng hằng ngày,ket_cau,0,sữa rửa mặt mùi quá nồng nên mình không thích khi dùng hằng ngày
+825,2,serum gây bí da và nổi mụn sau vài lần dùng vào mùa hè,other,0,serum gây bí_da và nổi_mụn sau vài lần dùng vào mùa hè
+826,3,serum texture hơi đặc nhưng vẫn chấp nhận được with da nhạy cảm,mui_huong,1,serum texture hơi đặc nhưng vẫn chấp_nhận được with da nhạy_cảm
+827,3,serum dùng được nhưng giá hơi cao sau 1 tuần sử dụng,cong_dung,1,serum dùng được nhưng giá hơi cao sau 1 tuần sử_dụng
+828,1,sữa rửa mặt làm da xuống tông sau khi dùng sau 1 tuần sử dụng,cong_dung,0,sữa rửa mặt làm da xuống tông sau khi dùng sau 1 tuần sử_dụng
+829,4,serum làm sạch tốt mà không khô da vào buổi sáng,cong_dung,2,serum làm sạch tốt mà không khô da vào buổi sáng
+830,4,"mình cực kỳ hài lòng with kem chống nắng, da sáng hơn rõ sau 1 tuần sử dụng",gia_ca,2,"mình cực_kỳ hài_lòng with kem chống nắng , da sáng hơn rõ sau 1 tuần sử_dụng"
+831,4,serum hợp with da nhạy cảm của mình khi dùng hằng ngày,mui_huong,2,serum hợp_with da nhạy_cảm của mình khi dùng hằng ngày
+832,1,kem chống nắng không phù hợp with da dầu cho da dầu,gia_ca,0,kem chống nắng không phù_hợp with da dầu cho da dầu
+833,5,kem chống nắng có kết cấu nhẹ và dễ tán,other,2,kem chống nắng có kết_cấu nhẹ và dễ tán
+834,3,kem chống nắng dùng tạm ổn nhưng chưa thấy hiệu quả rõ sau 1 tuần sử dụng,cong_dung,1,kem chống nắng dùng tạm ổn nhưng chưa thấy hiệu_quả rõ sau 1 tuần sử_dụng
+835,4,serum làm sạch tốt mà không khô da,other,2,serum làm sạch tốt mà không khô da
+836,5,"sau khi dùng kem chống nắng, da mềm and căng hơn vào buổi sáng",ket_cau,2,"sau khi dùng kem chống nắng , da_mềm and_căng hơn vào buổi sáng"
+837,4,serum không gây kích ứng khi sử dụng with da nhạy cảm,gia_ca,2,serum không gây kích_ứng khi sử_dụng with da nhạy_cảm
+838,4,serum có kết cấu nhẹ và dễ tán khi dùng hằng ngày,gia_ca,2,serum có kết_cấu nhẹ và dễ_tán khi dùng hằng ngày
+839,5,kem chống nắng có mùi dễ chịu and dùng rất ổn vào buổi tối,gia_ca,2,kem chống nắng có mùi dễ_chịu and_dùng rất ổn vào buổi tối
+840,2,serum thấm chậm và để lại cảm giác nhờn vào buổi sáng,ket_cau,0,serum thấm chậm và để lại cảm_giác nhờn vào buổi sáng
+841,4,kem chống nắng mang lại cảm giác dễ chịu trên da vào buổi sáng,mui_huong,2,kem chống nắng mang lại cảm_giác dễ_chịu trên da vào buổi sáng
+842,1,kem chống nắng dùng xong da bị châm chích cho da dầu,mui_huong,0,kem chống nắng dùng xong da bị châm chích cho da dầu
+843,4,serum hợp with da nhạy cảm của mình vào buổi tối,gia_ca,2,serum hợp_with da nhạy_cảm của mình vào buổi tối
+844,5,"mình cực kỳ hài lòng with serum, da sáng hơn rõ sau 1 tuần sử dụng",other,2,"mình cực_kỳ hài_lòng with serum , da sáng hơn rõ sau 1 tuần sử_dụng"
+845,3,serum dùng được nhưng giá hơi cao vào buổi tối,gia_ca,1,serum dùng được nhưng giá hơi cao vào buổi tối
+846,2,sữa rửa mặt không phù hợp with da dầu vào mùa hè,cong_dung,0,sữa rửa mặt không phù_hợp with da dầu vào mùa hè
+847,1,serum hiệu quả không như quảng cáo,mui_huong,0,serum hiệu_quả không như quảng_cáo
+848,2,serum giá cao nhưng chất lượng không tương xứng vào mùa hè,ket_cau,0,serum giá cao nhưng chất_lượng không tương_xứng vào mùa hè
+849,2,sữa rửa mặt để lại vệt trắng khá rõ sau 1 tuần sử dụng,ket_cau,0,sữa rửa_mặt để lại vệt trắng khá rõ sau 1 tuần sử_dụng
+850,4,sữa rửa mặt hỗ trợ giảm dầu khá tốt,gia_ca,2,sữa rửa mặt hỗ_trợ giảm dầu khá tốt
+851,4,"sau khi dùng kem chống nắng, da mềm and căng hơn cho da dầu",mui_huong,2,"sau khi dùng kem chống nắng , da_mềm and_căng hơn cho da dầu"
+852,2,kem chống nắng để lại vệt trắng khá rõ vào buổi tối,mui_huong,0,kem chống nắng để lại vệt trắng khá rõ vào buổi tối
+853,5,serum làm sạch tốt mà không khô da with da nhạy cảm,other,2,serum làm sạch tốt mà không khô da with da nhạy_cảm
+854,2,serum giá cao nhưng chất lượng không tương xứng khi dùng hằng ngày,gia_ca,0,serum giá cao nhưng chất_lượng không tương_xứng khi dùng hằng ngày
+855,2,serum gây kích ứng nhẹ ở vùng má sau 1 tuần sử dụng,ket_cau,0,serum gây kích_ứng nhẹ ở vùng má sau 1 tuần sử_dụng
+856,2,serum làm da xuống tông sau khi dùng vào buổi sáng,cong_dung,0,serum làm da xuống tông sau khi dùng vào buổi sáng
+857,5,serum làm sạch tốt mà không khô da vào buổi tối,cong_dung,2,serum làm sạch tốt mà không khô da vào buổi tối
+858,5,serum giúp lớp makeup bền hơn trong ngày with da nhạy cảm,ket_cau,2,serum giúp lớp makeup bền hơn trong ngày with da nhạy_cảm
+859,4,sữa rửa mặt cấp ẩm khá ổn cho da hỗn hợp,gia_ca,2,sữa rửa mặt cấp ẩm khá ổn cho da hỗn_hợp
+860,1,serum gây kích ứng nhẹ ở vùng má with da nhạy cảm,gia_ca,0,serum gây kích_ứng nhẹ ở vùng má with da nhạy_cảm
+861,5,kem chống nắng nâng tông nhẹ and tự nhiên sau 1 tuần sử dụng,gia_ca,2,kem chống nắng nâng tông nhẹ_and tự_nhiên sau 1 tuần sử_dụng
+862,4,sữa rửa mặt hỗ trợ giảm dầu khá tốt khi dùng hằng ngày,ket_cau,2,sữa rửa mặt hỗ_trợ giảm dầu khá tốt khi dùng hằng ngày
+863,1,sữa rửa mặt giá cao nhưng chất lượng không tương xứng khi dùng hằng ngày,ket_cau,0,sữa rửa mặt giá cao nhưng chất_lượng không tương_xứng khi dùng hằng ngày
+864,4,sữa rửa mặt hợp with da nhạy cảm của mình cho da dầu,gia_ca,2,sữa rửa mặt hợp_with da nhạy_cảm của mình cho da dầu
+865,5,"serum dùng rất thích, da mịn hơn sau vài ngày cho da dầu",ket_cau,2,"serum dùng rất thích , da mịn hơn sau vài ngày cho da dầu"
+866,5,kem chống nắng làm sạch tốt mà không khô da,cong_dung,2,kem chống nắng làm sạch tốt mà không khô da
+867,5,sữa rửa mặt hỗ trợ giảm dầu khá tốt vào buổi tối,ket_cau,2,sữa rửa mặt hỗ_trợ giảm dầu khá tốt vào buổi tối
+868,4,sữa rửa mặt giúp lớp makeup bền hơn trong ngày vào buổi tối,cong_dung,2,sữa rửa mặt giúp lớp makeup bền hơn trong ngày vào buổi tối
+869,3,kem chống nắng dùng được nhưng giá hơi cao,mui_huong,1,kem chống nắng dùng được nhưng giá hơi cao
+870,4,kem chống nắng hợp with da nhạy cảm của mình khi dùng hằng ngày,cong_dung,2,kem chống nắng hợp_with da nhạy_cảm của mình khi dùng hằng ngày
+871,5,serum không gây kích ứng khi sử dụng cho da dầu,mui_huong,2,serum không gây kích_ứng khi sử_dụng cho da dầu
+872,2,sữa rửa mặt mùi quá nồng nên mình không thích vào buổi sáng,other,0,sữa rửa mặt mùi quá nồng nên mình không thích vào buổi sáng
+873,1,sữa rửa mặt gây kích ứng nhẹ ở vùng má vào mùa hè,gia_ca,0,sữa rửa mặt gây kích_ứng nhẹ ở vùng má vào mùa hè
+874,5,kem chống nắng có mùi dễ chịu and dùng rất ổn vào mùa hè,cong_dung,2,kem chống nắng có mùi dễ_chịu and_dùng rất ổn vào mùa hè
+875,5,kem chống nắng hợp with da nhạy cảm của mình cho da dầu,ket_cau,2,kem chống nắng hợp_with da nhạy_cảm của mình cho da dầu
+876,5,sữa rửa mặt hỗ trợ giảm dầu khá tốt cho da dầu,cong_dung,2,sữa rửa mặt hỗ_trợ giảm dầu khá tốt cho da dầu
+877,1,serum mùi quá nồng nên mình không thích vào mùa hè,other,0,serum mùi quá nồng nên mình không thích vào mùa hè
+878,2,kem chống nắng gây bí da và nổi mụn sau vài lần dùng,mui_huong,0,kem chống nắng gây bí_da và nổi_mụn sau vài lần dùng
+879,2,serum dùng xong da bị châm chích vào buổi tối,gia_ca,0,serum dùng xong da bị châm chích vào buổi tối
+880,1,kem chống nắng giá cao nhưng chất lượng không tương xứng vào buổi sáng,cong_dung,0,kem chống nắng giá cao nhưng chất_lượng không tương_xứng vào buổi sáng
+881,4,serum mang lại cảm giác dễ chịu trên da vào buổi tối,cong_dung,2,serum mang lại cảm_giác dễ_chịu trên da vào buổi tối
+882,4,kem chống nắng hợp with da nhạy cảm của mình vào buổi tối,gia_ca,2,kem chống nắng hợp_with da nhạy_cảm của mình vào buổi tối
+883,1,sữa rửa mặt dùng xong da bị châm chích vào mùa hè,gia_ca,0,sữa rửa mặt dùng xong da bị châm chích vào mùa hè
+884,2,serum dùng xong da bị châm chích vào buổi sáng,other,0,serum dùng xong da bị châm chích vào buổi sáng
+885,5,kem chống nắng làm sạch tốt mà không khô da vào mùa hè,ket_cau,2,kem chống nắng làm sạch tốt mà không khô da vào mùa hè
+886,3,sữa rửa mặt không gây kích ứng nhưng hiệu quả chậm vào buổi sáng,mui_huong,1,sữa rửa mặt không gây kích_ứng nhưng hiệu_quả chậm vào buổi sáng
+887,5,serum giúp lớp makeup bền hơn trong ngày vào buổi tối,ket_cau,2,serum giúp lớp makeup bền hơn trong ngày vào buổi tối
+888,4,serum mang lại cảm giác dễ chịu trên da khi dùng hằng ngày,cong_dung,2,serum mang lại cảm_giác dễ_chịu trên da khi dùng hằng ngày
+889,3,serum texture hơi đặc nhưng vẫn chấp nhận được cho da dầu,cong_dung,1,serum texture hơi đặc nhưng vẫn chấp_nhận được cho da dầu
+890,3,kem chống nắng phù hợp with người thích dưỡng nhẹ,other,1,kem chống nắng phù_hợp with người thích_dưỡng nhẹ
+891,4,kem chống nắng hỗ trợ giảm dầu khá tốt sau 1 tuần sử dụng,cong_dung,2,kem chống nắng hỗ_trợ giảm dầu khá tốt sau 1 tuần sử_dụng
+892,4,"mình cực kỳ hài lòng with sữa rửa mặt, da sáng hơn rõ vào buổi sáng",cong_dung,2,"mình cực_kỳ hài_lòng with sữa rửa mặt , da sáng hơn rõ vào buổi sáng"
+893,3,serum không quá nổi bật so with các sản phẩm khác vào mùa hè,gia_ca,1,serum không quá nổi_bật so_with các sản_phẩm khác vào mùa hè
+894,4,kem chống nắng không gây kích ứng khi sử dụng khi dùng hằng ngày,cong_dung,2,kem chống nắng không gây kích_ứng khi sử_dụng khi dùng hằng ngày
+895,5,kem chống nắng có mùi dễ chịu and dùng rất ổn cho da dầu,cong_dung,2,kem chống nắng có mùi dễ_chịu and_dùng rất ổn cho da dầu
+896,4,serum dùng mùa hè rất thích cho da dầu,other,2,serum dùng mùa hè rất thích cho da dầu
+897,3,serum mùi hương khá nhẹ cho da dầu,other,1,serum mùi hương khá nhẹ cho da dầu
+898,4,serum hỗ trợ giảm dầu khá tốt cho da dầu,gia_ca,2,serum hỗ_trợ giảm dầu khá tốt cho da dầu
+899,1,kem chống nắng để lại vệt trắng khá rõ vào buổi sáng,cong_dung,0,kem chống nắng để lại vệt trắng khá rõ vào buổi sáng
+900,5,kem chống nắng không gây kích ứng khi sử dụng vào buổi tối,other,2,kem chống nắng không gây kích_ứng khi sử_dụng vào buổi tối
+901,1,sữa rửa mặt bao bì dễ bị tràn sản phẩm,cong_dung,0,sữa rửa mặt bao_bì dễ bị tràn sản_phẩm
+902,2,sữa rửa mặt không phù hợp with da dầu sau 1 tuần sử dụng,cong_dung,0,sữa rửa mặt không phù_hợp with da dầu sau 1 tuần sử_dụng
+903,4,sữa rửa mặt thấm nhanh và không gây bí da cho da dầu,gia_ca,2,sữa rửa mặt thấm nhanh và không gây bí_da cho da dầu
+904,5,kem chống nắng làm sạch tốt mà không khô da khi dùng hằng ngày,mui_huong,2,kem chống nắng làm sạch tốt mà không khô da khi dùng hằng ngày
+905,4,serum nâng tông nhẹ and tự nhiên cho da dầu,gia_ca,2,serum nâng tông nhẹ_and tự_nhiên cho da dầu
+906,4,sữa rửa mặt làm sạch tốt mà không khô da vào buổi tối,cong_dung,2,sữa rửa mặt làm sạch tốt mà không khô da vào buổi tối
+907,5,sữa rửa mặt hợp with da nhạy cảm của mình vào mùa hè,gia_ca,2,sữa rửa mặt hợp_with da nhạy_cảm của mình vào mùa hè
+908,4,"mình cực kỳ hài lòng with sữa rửa mặt, da sáng hơn rõ khi dùng hằng ngày",mui_huong,2,"mình cực_kỳ hài_lòng with sữa rửa mặt , da sáng hơn rõ khi dùng hằng ngày"
+909,1,kem chống nắng thấm chậm và để lại cảm giác nhờn vào buổi sáng,other,0,kem chống nắng thấm chậm và để lại cảm_giác nhờn vào buổi sáng
+910,4,"kem chống nắng dùng rất thích, da mịn hơn sau vài ngày with da nhạy cảm",gia_ca,2,"kem chống nắng dùng rất thích , da mịn hơn sau vài ngày with da nhạy_cảm"
+911,4,"sau khi dùng kem chống nắng, da mềm and căng hơn vào buổi tối",cong_dung,2,"sau khi dùng kem chống nắng , da_mềm and_căng hơn vào buổi tối"
+912,5,serum mang lại cảm giác dễ chịu trên da,cong_dung,2,serum mang lại cảm_giác dễ_chịu trên da
+913,4,sữa rửa mặt giúp lớp makeup bền hơn trong ngày sau 1 tuần sử dụng,gia_ca,2,sữa rửa mặt giúp lớp makeup bền hơn trong ngày sau 1 tuần sử_dụng
+914,5,sữa rửa mặt giúp lớp makeup bền hơn trong ngày,other,2,sữa rửa mặt giúp lớp makeup bền hơn trong ngày
+915,4,kem chống nắng làm sạch tốt mà không khô da cho da dầu,other,2,kem chống nắng làm sạch tốt mà không khô da cho da dầu
+916,4,sữa rửa mặt hỗ trợ giảm dầu khá tốt vào buổi sáng,mui_huong,2,sữa rửa mặt hỗ_trợ giảm dầu khá tốt vào buổi sáng
+917,4,sữa rửa mặt có mùi dễ chịu and dùng rất ổn sau 1 tuần sử dụng,other,2,sữa rửa mặt có mùi dễ_chịu and_dùng rất ổn sau 1 tuần sử_dụng
+918,5,"sau khi dùng serum, da mềm and căng hơn cho da dầu",other,2,"sau khi dùng serum , da_mềm and_căng hơn cho da dầu"
+919,2,sữa rửa mặt gây kích ứng nhẹ ở vùng má with da nhạy cảm,gia_ca,0,sữa rửa mặt gây kích_ứng nhẹ ở vùng má with da nhạy_cảm
+920,1,kem chống nắng thấm chậm và để lại cảm giác nhờn cho da dầu,cong_dung,0,kem chống nắng thấm chậm và để lại cảm_giác nhờn cho da dầu
+921,1,serum để lại vệt trắng khá rõ cho da dầu,mui_huong,0,serum để lại vệt trắng khá rõ cho da dầu
+922,4,kem chống nắng hợp with da nhạy cảm của mình with da nhạy cảm,mui_huong,2,kem chống nắng hợp_with da nhạy_cảm của mình with da nhạy_cảm
+923,3,sữa rửa mặt dùng vài tuần nhưng chưa thấy thay đổi nhiều vào buổi sáng,other,1,sữa rửa mặt dùng vài tuần nhưng chưa thấy thay_đổi nhiều vào buổi sáng
+924,1,serum hiệu quả không như quảng cáo vào buổi tối,cong_dung,0,serum hiệu_quả không như quảng_cáo vào buổi tối
+925,5,kem chống nắng thấm nhanh và không gây bí da,mui_huong,2,kem chống nắng thấm nhanh và không gây bí_da
+926,5,"sau khi dùng sữa rửa mặt, da mềm and căng hơn vào buổi tối",gia_ca,2,"sau khi dùng sữa rửa mặt , da_mềm and_căng hơn vào buổi tối"
+927,2,sữa rửa mặt mùi quá nồng nên mình không thích sau 1 tuần sử dụng,cong_dung,0,sữa rửa mặt mùi quá nồng nên mình không thích sau 1 tuần sử_dụng
+928,2,serum hiệu quả không như quảng cáo vào mùa hè,mui_huong,0,serum hiệu_quả không như quảng_cáo vào mùa hè
+929,2,serum làm da mình bị khô căng khó chịu khi dùng hằng ngày,cong_dung,0,serum làm da mình bị khô căng khó_chịu khi dùng hằng ngày
+930,3,kem chống nắng thiết kế bao bì đơn giản vào buổi sáng,cong_dung,1,kem chống nắng thiết_kế bao_bì đơn_giản vào buổi sáng
+931,4,kem chống nắng nâng tông nhẹ and tự nhiên vào mùa hè,mui_huong,2,kem chống nắng nâng tông nhẹ_and tự_nhiên vào mùa hè
+932,3,serum chất lượng ở mức bình thường with da nhạy cảm,ket_cau,1,serum chất_lượng ở mức bình_thường with da nhạy_cảm
+933,4,kem chống nắng có mùi dễ chịu and dùng rất ổn with da nhạy cảm,other,2,kem chống nắng có mùi dễ_chịu and_dùng rất ổn_with da nhạy_cảm
+934,5,sữa rửa mặt có kết cấu nhẹ và dễ tán cho da dầu,ket_cau,2,sữa rửa mặt có kết_cấu nhẹ và dễ_tán cho da dầu
+935,5,sữa rửa mặt hợp with da nhạy cảm của mình with da nhạy cảm,gia_ca,2,sữa rửa mặt hợp_with da nhạy_cảm của mình with da nhạy_cảm
+936,4,sữa rửa mặt làm sạch tốt mà không khô da,other,2,sữa rửa mặt làm sạch tốt mà không khô da
+937,5,kem chống nắng có kết cấu nhẹ và dễ tán sau 1 tuần sử dụng,mui_huong,2,kem chống nắng có kết_cấu nhẹ và dễ tán sau 1 tuần sử_dụng
+938,5,serum thấm nhanh và không gây bí da vào buổi sáng,gia_ca,2,serum thấm nhanh và không gây bí_da vào buổi sáng
+939,2,sữa rửa mặt không phù hợp with da dầu vào buổi sáng,cong_dung,0,sữa rửa mặt không phù_hợp with da dầu vào buổi sáng
+940,2,kem chống nắng mùi quá nồng nên mình không thích cho da dầu,gia_ca,0,kem chống nắng mùi quá nồng nên mình không thích cho da dầu
+941,3,sữa rửa mặt chất lượng ở mức bình thường cho da dầu,ket_cau,1,sữa rửa mặt chất_lượng ở mức bình_thường cho da dầu
+942,1,serum mùi quá nồng nên mình không thích,cong_dung,0,serum mùi quá nồng nên mình không thích
+943,5,kem chống nắng làm sạch tốt mà không khô da with da nhạy cảm,other,2,kem chống nắng làm sạch tốt mà không khô da with da nhạy_cảm
+944,2,kem chống nắng làm da xuống tông sau khi dùng vào buổi sáng,cong_dung,0,kem chống nắng làm da xuống tông sau khi dùng vào buổi sáng
+945,2,kem chống nắng bao bì dễ bị tràn sản phẩm cho da dầu,cong_dung,0,kem chống nắng bao_bì dễ bị tràn sản_phẩm cho da dầu
+946,5,serum hỗ trợ giảm dầu khá tốt,cong_dung,2,serum hỗ_trợ giảm dầu khá tốt
+947,3,sữa rửa mặt thiết kế bao bì đơn giản sau 1 tuần sử dụng,other,1,sữa rửa mặt thiết_kế bao_bì đơn_giản sau 1 tuần sử_dụng
+948,1,kem chống nắng làm da mình bị khô căng khó chịu,gia_ca,0,kem chống nắng làm da mình bị khô căng khó_chịu
+949,5,"sau khi dùng sữa rửa mặt, da mềm and căng hơn cho da dầu",gia_ca,2,"sau khi dùng sữa rửa mặt , da_mềm and_căng hơn cho da dầu"
+950,5,"sau khi dùng sữa rửa mặt, da mềm and căng hơn vào buổi sáng",cong_dung,2,"sau khi dùng sữa rửa mặt , da_mềm and_căng hơn vào buổi sáng"
+951,3,sữa rửa mặt dùng vài tuần nhưng chưa thấy thay đổi nhiều,gia_ca,1,sữa rửa mặt dùng vài tuần nhưng chưa thấy thay_đổi nhiều
+952,2,sữa rửa mặt giá cao nhưng chất lượng không tương xứng vào buổi tối,cong_dung,0,sữa rửa mặt giá cao nhưng chất_lượng không tương_xứng vào buổi tối
+953,5,"sau khi dùng serum, da mềm and căng hơn vào buổi sáng",ket_cau,2,"sau khi dùng serum , da_mềm and_căng hơn vào buổi sáng"
+954,2,sữa rửa mặt hiệu quả không như quảng cáo vào mùa hè,ket_cau,0,sữa rửa mặt hiệu_quả không như quảng_cáo vào mùa hè
+955,3,serum dùng tạm ổn nhưng chưa thấy hiệu quả rõ sau 1 tuần sử dụng,other,1,serum dùng tạm ổn nhưng chưa thấy hiệu_quả rõ sau 1 tuần sử_dụng
+956,4,sữa rửa mặt thấm nhanh và không gây bí da,ket_cau,2,sữa rửa mặt thấm nhanh và không gây bí_da
+957,5,sữa rửa mặt có kết cấu nhẹ và dễ tán khi dùng hằng ngày,mui_huong,2,sữa rửa mặt có kết_cấu nhẹ và dễ_tán khi dùng hằng ngày
+958,5,sữa rửa mặt dùng mùa hè rất thích with da nhạy cảm,mui_huong,2,sữa rửa mặt dùng mùa hè rất thích with da nhạy_cảm
+959,5,serum hỗ trợ giảm dầu khá tốt vào buổi tối,cong_dung,2,serum hỗ_trợ giảm dầu khá tốt vào buổi tối
+960,5,sữa rửa mặt thấm nhanh và không gây bí da vào mùa hè,mui_huong,2,sữa rửa mặt thấm nhanh và không gây bí_da vào mùa hè
+961,3,serum dùng tạm ổn nhưng chưa thấy hiệu quả rõ cho da dầu,other,1,serum dùng tạm ổn nhưng chưa thấy hiệu_quả rõ cho da dầu
+962,5,serum hợp with da nhạy cảm của mình vào buổi sáng,cong_dung,2,serum hợp_with da nhạy_cảm của mình vào buổi sáng
+963,5,serum có kết cấu nhẹ và dễ tán,ket_cau,2,serum có kết_cấu nhẹ và dễ tán
+964,5,sữa rửa mặt làm sạch tốt mà không khô da with da nhạy cảm,gia_ca,2,sữa rửa mặt làm sạch tốt mà không khô da with da nhạy_cảm
+965,2,serum làm da mình bị khô căng khó chịu vào buổi tối,ket_cau,0,serum làm da mình bị khô căng khó_chịu vào buổi tối
+966,1,sữa rửa mặt hiệu quả không như quảng cáo sau 1 tuần sử dụng,ket_cau,0,sữa rửa mặt hiệu_quả không như quảng_cáo sau 1 tuần sử_dụng
+967,4,sữa rửa mặt làm sạch tốt mà không khô da vào buổi sáng,other,2,sữa rửa mặt làm sạch tốt mà không khô da vào buổi sáng
+968,2,kem chống nắng mùi quá nồng nên mình không thích vào buổi sáng,mui_huong,0,kem chống nắng mùi quá nồng nên mình không thích vào buổi sáng
+969,5,sữa rửa mặt nâng tông nhẹ and tự nhiên cho da dầu,gia_ca,2,sữa rửa mặt nâng_tông nhẹ_and tự_nhiên cho da dầu
+970,1,serum thấm chậm và để lại cảm giác nhờn khi dùng hằng ngày,gia_ca,0,serum thấm chậm và để lại cảm_giác nhờn khi dùng hằng ngày
+971,5,kem chống nắng dùng mùa hè rất thích sau 1 tuần sử dụng,gia_ca,2,kem chống nắng dùng mùa hè rất thích sau 1 tuần sử_dụng
+972,4,serum cấp ẩm khá ổn cho da hỗn hợp vào buổi tối,cong_dung,2,serum cấp ẩm khá ổn cho da hỗn_hợp vào buổi tối
+973,5,"mình cực kỳ hài lòng with sữa rửa mặt, da sáng hơn rõ vào mùa hè",other,2,"mình cực_kỳ hài_lòng with sữa rửa mặt , da sáng hơn rõ vào mùa hè"
+974,5,sữa rửa mặt không gây kích ứng khi sử dụng vào mùa hè,cong_dung,2,sữa rửa mặt không gây kích_ứng khi sử_dụng vào mùa hè
+975,2,serum hiệu quả không như quảng cáo khi dùng hằng ngày,cong_dung,0,serum hiệu_quả không như quảng_cáo khi dùng hằng ngày
+976,5,serum dùng mùa hè rất thích vào buổi sáng,gia_ca,2,serum dùng mùa hè rất thích vào buổi sáng
+977,4,kem chống nắng có mùi dễ chịu and dùng rất ổn vào buổi sáng,ket_cau,2,kem chống nắng có mùi dễ_chịu and_dùng rất ổn vào buổi sáng
+978,4,serum dùng mùa hè rất thích with da nhạy cảm,ket_cau,2,serum dùng mùa hè rất thích with da nhạy_cảm
+979,2,kem chống nắng để lại vệt trắng khá rõ khi dùng hằng ngày,gia_ca,0,kem chống nắng để lại vệt trắng khá rõ khi dùng hằng ngày
+980,3,serum dùng vài tuần nhưng chưa thấy thay đổi nhiều vào buổi sáng,mui_huong,1,serum dùng vài tuần nhưng chưa thấy thay_đổi nhiều vào buổi sáng
+981,4,"sau khi dùng kem chống nắng, da mềm and căng hơn khi dùng hằng ngày",ket_cau,2,"sau khi dùng kem chống nắng , da_mềm and_căng hơn khi dùng hằng ngày"
+982,4,"sữa rửa mặt dùng rất thích, da mịn hơn sau vài ngày vào buổi tối",cong_dung,2,"sữa rửa mặt dùng rất thích , da mịn hơn sau vài ngày vào buổi tối"
+983,5,"mình cực kỳ hài lòng with sữa rửa mặt, da sáng hơn rõ sau 1 tuần sử dụng",other,2,"mình cực_kỳ hài_lòng with sữa rửa mặt , da sáng hơn rõ sau 1 tuần sử_dụng"
+984,3,sữa rửa mặt texture hơi đặc nhưng vẫn chấp nhận được vào buổi sáng,cong_dung,1,sữa rửa mặt texture_hơi đặc nhưng vẫn chấp_nhận được vào buổi sáng
+985,4,kem chống nắng nâng tông nhẹ and tự nhiên,cong_dung,2,kem chống nắng nâng tông nhẹ_and tự_nhiên
+986,1,kem chống nắng bao bì dễ bị tràn sản phẩm vào buổi sáng,ket_cau,0,kem chống nắng bao_bì dễ bị tràn sản_phẩm vào buổi sáng
+987,5,"serum thấm cực nhanh, không hề gây bết dính vãi",ket_cau,2,"serum thấm_cực nhanh , không hề gây bết dính vãi"
+988,5,da mình mướt mịn hơn hẳn sau một tuần sử dụng nhé,cong_dung,2,da mình mướt mịn hơn hẳn sau một tuần sử_dụng nhé
+989,5,"mùi hương tràm trà dịu nhẹ, rất dễ chịu nhé",mui_huong,2,"mùi hương tràm trà dịu nhẹ , rất dễ_chịu nhé"
+990,5,giá thành rất phải chăng so với chất lượng thật sự,gia_ca,2,giá_thành rất phải_chăng so với chất_lượng thật_sự
+991,5,giảm mụn sưng viêm cực kỳ hiệu quả nhé,cong_dung,2,giảm mụn sưng viêm cực_kỳ hiệu_quả nhé
+992,5,"kết cấu lỏng nhẹ, dễ tán trên da hoàn toàn",ket_cau,2,"kết_cấu lỏng nhẹ , dễ_tán trên da hoàn_toàn"
+993,5,"bao bì chắc chắn, thiết kế rất đẹp luôn",other,2,"bao_bì chắc_chắn , thiết_kế rất đẹp luôn"
+994,5,không gây kích ứng cho da nhạy cảm cực kỳ,cong_dung,2,không gây kích_ứng cho da nhạy_cảm cực_kỳ
+995,5,da sáng và đều màu hơn thấy rõ,cong_dung,2,da sáng và đều màu hơn thấy rõ
+996,5,kiềm dầu cực tốt cho mùa hè luôn,ket_cau,2,kiềm dầu cực tốt cho mùa hè luôn
+997,5,dùng xong da căng bóng như gái Hàn luôn,cong_dung,2,dùng xong da căng bóng như gái hàn luôn
+998,5,"chất serum lỏng như nước, thấm nhanh thật sự",ket_cau,2,"chất serum_lỏng như nước , thấm nhanh thật_sự"
+999,5,giảm thâm mụn rất nhanh thật sự,cong_dung,2,giảm thâm_mụn rất nhanh thật_sự
+1000,5,mùi thơm tự nhiên không hắc ấy,mui_huong,2,mùi thơm tự_nhiên không hắc ấy
+1001,5,"hàng chính hãng, đóng gói cẩn thận nhé",other,2,"hàng chính hãng , đóng_gói cẩn_thận nhé"
+1002,5,phù hợp với túi tiền sinh viên cực kỳ,gia_ca,2,phù_hợp với túi_tiền sinh_viên cực_kỳ
+1003,5,se khít lỗ chân lông đáng kể luôn,cong_dung,2,se khít lỗ chân_lông đáng_kể luôn
+1004,5,không bị nặng mặt khi bôi nhiều lớp,ket_cau,2,không bị nặng_mặt khi bôi nhiều lớp
+1005,5,tốc độ thẩm thấu rất ấn tượng thật sự,ket_cau,2,tốc_độ thẩm_thấu rất ấn_tượng thật_sự
+1006,5,làm dịu da mụn rất tốt cực kỳ,cong_dung,2,làm dịu da mụn rất tốt cực_kỳ
+1007,5,"serum thấm cực nhanh, không hề gây bết dính nhé",ket_cau,2,"serum thấm_cực nhanh , không hề gây bết dính nhé"
+1008,5,da mình mướt mịn hơn hẳn sau một tuần sử dụng lắm,cong_dung,2,da mình mướt mịn hơn hẳn sau một tuần sử_dụng lắm
+1009,5,"mùi hương tràm trà dịu nhẹ, rất dễ chịu",mui_huong,2,"mùi hương tràm trà dịu nhẹ , rất dễ_chịu"
+1010,5,giảm mụn sưng viêm cực kỳ hiệu quả luôn,cong_dung,2,giảm mụn sưng viêm cực_kỳ hiệu_quả luôn
+1011,5,"kết cấu lỏng nhẹ, dễ tán trên da cực kỳ",ket_cau,2,"kết_cấu lỏng nhẹ , dễ_tán trên da cực_kỳ"
+1012,5,"bao bì chắc chắn, thiết kế rất đẹp",other,2,"bao_bì chắc_chắn , thiết_kế rất đẹp"
+1013,5,không gây kích ứng cho da nhạy cảm hoàn toàn,cong_dung,2,không gây kích_ứng cho da nhạy_cảm hoàn_toàn
+1014,5,da sáng và đều màu hơn thấy rõ hoàn toàn,cong_dung,2,da sáng và đều màu hơn thấy rõ hoàn_toàn
+1015,5,kiềm dầu cực tốt cho mùa hè nhé,ket_cau,2,kiềm dầu cực tốt cho mùa hè nhé
+1016,5,"chất serum lỏng như nước, thấm nhanh ấy",ket_cau,2,"chất serum_lỏng như nước , thấm nhanh ấy"
+1017,5,giảm thâm mụn rất nhanh vãi,cong_dung,2,giảm thâm_mụn rất nhanh vãi
+1018,5,mùi thơm tự nhiên không hắc vãi,mui_huong,2,mùi thơm tự_nhiên không hắc vãi
+1019,5,"hàng chính hãng, đóng gói cẩn thận vãi",other,2,"hàng chính hãng , đóng_gói cẩn_thận vãi"
+1020,5,phù hợp with túi tiền sinh viên vãi,gia_ca,2,phù_hợp with túi_tiền sinh_viên vãi
+1021,5,không bị nặng mặt khi bôi nhiều lớp hoàn toàn,ket_cau,2,không bị nặng_mặt khi bôi nhiều lớp hoàn_toàn
+1022,5,làm dịu da mụn rất tốt vãi,cong_dung,2,làm dịu da mụn rất tốt vãi
+1023,5,"serum thấm cực nhanh, không hề gây bết dính cực kỳ",ket_cau,2,"serum thấm_cực nhanh , không hề gây bết dính cực_kỳ"
+1024,5,da mình mướt mịn hơn hẳn sau một tuần sử dụng hoàn toàn,cong_dung,2,da mình mướt mịn hơn hẳn sau một tuần sử_dụng hoàn_toàn
+1025,5,"mùi hương tràm trà dịu nhẹ, rất dễ chịu cực kỳ",mui_huong,2,"mùi hương tràm trà dịu nhẹ , rất dễ_chịu cực_kỳ"
+1026,5,giá thành rất phải chăng so with chất lượng luôn,gia_ca,2,giá_thành rất phải_chăng so with chất_lượng luôn
+1027,5,giảm mụn sưng viêm cực kỳ hiệu quả cực kỳ,cong_dung,2,giảm mụn sưng viêm cực_kỳ hiệu_quả cực_kỳ
+1028,5,"kết cấu lỏng nhẹ, dễ tán trên da vãi",ket_cau,2,"kết_cấu lỏng nhẹ , dễ_tán trên da vãi"
+1029,5,"bao bì chắc chắn, thiết kế rất đẹp nhé",other,2,"bao_bì chắc_chắn , thiết_kế rất đẹp nhé"
+1030,5,da sáng và đều màu hơn thấy rõ nhé,cong_dung,2,da sáng và đều màu hơn thấy rõ nhé
+1031,5,dùng xong da căng bóng như gái Hàn lắm,cong_dung,2,dùng xong da căng bóng như gái hàn lắm
+1032,5,giảm thâm mụn rất nhanh lắm,cong_dung,2,giảm thâm_mụn rất nhanh lắm
+1033,5,mùi thơm tự nhiên không hắc lắm,mui_huong,2,mùi thơm tự_nhiên không hắc lắm
+1034,5,phù hợp with túi tiền sinh viên nhé,gia_ca,2,phù_hợp with túi_tiền sinh_viên nhé
+1035,5,se khít lỗ chân lông đáng kể vãi,cong_dung,2,se khít lỗ chân_lông đáng_kể vãi
+1036,5,không bị nặng mặt khi bôi nhiều lớp thật sự,ket_cau,2,không bị nặng_mặt khi bôi nhiều lớp thật_sự
+1037,5,tốc độ thẩm thấu rất ấn tượng luôn,ket_cau,2,tốc_độ thẩm_thấu rất ấn_tượng luôn
+1038,5,làm dịu da mụn rất tốt lắm,cong_dung,2,làm dịu da mụn rất tốt lắm
+1039,5,"mùi hương tràm trà dịu nhẹ, rất dễ chịu ấy",mui_huong,2,"mùi hương tràm trà dịu nhẹ , rất dễ_chịu ấy"
+1040,5,"kết cấu lỏng nhẹ, dễ tán trên da luôn",ket_cau,2,"kết_cấu lỏng nhẹ , dễ_tán trên da luôn"
+1041,5,"bao bì chắc chắn, thiết kế rất đẹp cực kỳ",other,2,"bao_bì chắc_chắn , thiết_kế rất đẹp cực_kỳ"
+1042,5,không gây kích ứng cho da nhạy cảm thật sự,cong_dung,2,không gây kích_ứng cho da nhạy_cảm thật_sự
+1043,5,da sáng và đều màu hơn thấy rõ luôn,cong_dung,2,da sáng và đều màu hơn thấy rõ luôn
+1044,5,kiềm dầu cực tốt cho mùa hè,ket_cau,2,kiềm dầu cực tốt cho mùa hè
+1045,5,dùng xong da căng bóng như gái Hàn,cong_dung,2,dùng xong da căng bóng như gái hàn
+1046,5,"chất serum lỏng như nước, thấm nhanh cực kỳ",ket_cau,2,"chất serum_lỏng như nước , thấm nhanh cực_kỳ"
+1047,5,giảm thâm mụn rất nhanh luôn,cong_dung,2,giảm thâm_mụn rất nhanh luôn
+1048,5,mùi thơm tự nhiên không hắc luôn,mui_huong,2,mùi thơm tự_nhiên không hắc luôn
+1049,5,"hàng chính hãng, đóng gói cẩn thận hoàn toàn",other,2,"hàng chính hãng , đóng_gói cẩn_thận hoàn_toàn"
+1050,1,"mùi hương quá nồng, như mùi hóa học lắm",mui_huong,0,"mùi hương quá nồng , như mùi hóa_học lắm"
+1051,1,bôi lên bị châm chích và đỏ ửng hoàn toàn,cong_dung,0,bôi lên bị châm_chích và đỏ_ửng hoàn_toàn
+1052,1,gây nổi mụn ẩn nhiều hơn sau khi dùng nhé,cong_dung,0,gây nổi mụn_ẩn nhiều hơn sau khi dùng nhé
+1053,1,"kết cấu quá đặc, gây bí bách lỗ chân lông ấy",ket_cau,0,"kết_cấu quá đặc , gây bí_bách_lỗ chân_lông ấy"
+1054,1,giá quá đắt so with hiệu quả mang lại ấy,gia_ca,0,giá quá đắt so with hiệu_quả mang lại ấy
+1055,1,dùng xong da bị khô căng khó chịu ấy,cong_dung,0,dùng xong da bị khô căng khó_chịu ấy
+1056,1,"thấm rất chậm, để lại lớp màng bóng nhờn lắm",ket_cau,0,"thấm rất chậm , để lại lớp màng bóng nhờn lắm"
+1057,1,"bao bì lỏng lẻo, serum bị rò rỉ hoàn toàn",other,0,"bao bì lỏng_lẻo , serum bị rò_rỉ hoàn_toàn"
+1058,1,không thấy bất kỳ tác dụng nào trên da cực kỳ,cong_dung,0,không thấy bất_kỳ tác_dụng nào trên da cực_kỳ
+1059,1,"mùi như nhựa cháy, rất khó ngửi vãi",mui_huong,0,"mùi như nhựa cháy , rất khó ngửi vãi"
+1060,1,gây đổ dầu nhiều hơn bình thường cực kỳ,ket_cau,0,gây đổ dầu nhiều hơn bình_thường cực_kỳ
+1061,1,da bị bong tróc sau vài lần sử dụng ấy,cong_dung,0,da bị bong tróc sau vài lần sử_dụng ấy
+1062,1,chất serum bị vón cục khi bôi ấy,ket_cau,0,chất serum bị vón_cục khi bôi ấy
+1063,1,"phí tiền, không bao giờ mua lại hoàn toàn",other,0,"phí tiền , không bao_giờ mua lại hoàn_toàn"
+1064,1,làm da bị sạm đi sau khi dùng cực kỳ,cong_dung,0,làm da bị sạm đi sau khi dùng cực_kỳ
+1065,1,"mùi hương quá nồng, như mùi hóa học nhé",mui_huong,0,"mùi hương quá nồng , như mùi hóa học nhé"
+1066,1,bôi lên bị châm chích và đỏ ửng,cong_dung,0,bôi lên bị châm_chích và đỏ ửng
+1067,1,gây nổi mụn ẩn nhiều hơn sau khi dùng ấy,cong_dung,0,gây nổi mụn_ẩn nhiều hơn sau khi dùng ấy
+1068,1,"kết cấu quá đặc, gây bí bách lỗ chân lông cực kỳ",ket_cau,0,"kết_cấu quá đặc , gây bí_bách_lỗ chân_lông cực_kỳ"
+1069,1,giá quá đắt so with hiệu quả mang lại cực kỳ,gia_ca,0,giá quá đắt so with hiệu_quả mang lại cực_kỳ
+1070,1,dùng xong da bị khô căng khó chịu cực kỳ,cong_dung,0,dùng xong da bị khô căng khó_chịu cực_kỳ
+1071,1,"thấm rất chậm, để lại lớp màng bóng nhờn ấy",ket_cau,0,"thấm rất chậm , để lại lớp màng bóng_nhờn ấy"
+1072,1,"bao bì lỏng lẻo, serum bị rò rỉ cực kỳ",other,0,"bao bì lỏng_lẻo , serum bị rò_rỉ cực_kỳ"
+1073,1,không thấy bất kỳ tác dụng nào trên da,cong_dung,0,không thấy bất_kỳ tác_dụng nào trên da
+1074,1,"mùi như nhựa cháy, rất khó ngửi nhé",mui_huong,0,"mùi như nhựa cháy , rất khó ngửi nhé"
+1075,1,gây đổ dầu nhiều hơn bình thường nhé,ket_cau,0,gây đổ dầu nhiều hơn bình_thường nhé
+1076,1,da bị bong tróc sau vài lần sử dụng nhé,cong_dung,0,da bị bong tróc sau vài lần sử_dụng nhé
+1077,1,chất serum bị vón cục khi bôi vãi,ket_cau,0,chất serum bị vón_cục khi bôi vãi
+1078,1,"phí tiền, không bao giờ mua lại lắm",other,0,"phí tiền , không bao_giờ mua lại lắm"
+1079,1,làm da bị sạm đi sau khi dùng ấy,cong_dung,0,làm da bị sạm đi sau khi dùng ấy
+1080,1,bôi lên bị châm chích và đỏ ửng cực kỳ,cong_dung,0,bôi lên bị châm_chích và đỏ_ửng cực_kỳ
+1081,1,"kết cấu quá đặc, gây bí bách lỗ chân lông nhé",ket_cau,0,"kết_cấu quá đặc , gây bí_bách_lỗ chân lông nhé"
+1082,1,giá quá đắt so with hiệu quả mang lại vãi,gia_ca,0,giá quá đắt so with hiệu_quả mang lại vãi
+1083,1,dùng xong da bị khô căng khó chịu hoàn toàn,cong_dung,0,dùng xong da bị khô căng khó_chịu hoàn_toàn
+1084,3,"mùi hương bình thường, không quá đặc sắc ấy",mui_huong,1,"mùi hương bình_thường , không quá đặc_sắc ấy"
+1085,3,"kết cấu dạng nước, lỏng và trong suốt cực kỳ",ket_cau,1,"kết_cấu dạng nước , lỏng và trong suốt cực_kỳ"
+1086,3,mới dùng vài lần nên chưa thấy hiệu quả rõ rệt,cong_dung,1,mới dùng vài lần nên chưa thấy hiệu_quả rõ_rệt
+1087,3,"giá cả ổn, đóng gói bình thường",other,1,"giá_cả ổn , đóng_gói bình_thường"
+1088,3,"thấm ở mức trung bình, không nhanh không chậm cực kỳ",ket_cau,1,"thấm ở mức trung_bình , không nhanh không chậm cực_kỳ"
+1089,3,"bao bì đơn giản, dễ sử dụng ấy",other,1,"bao_bì đơn_giản , dễ sử_dụng ấy"
+1090,3,dùng ổn nhưng không thần thánh như quảng cáo cực kỳ,other,1,dùng ổn nhưng không thần_thánh như quảng_cáo cực_kỳ
+1091,3,"mùi hơi nhẹ, bay nhanh sau khi bôi lắm",mui_huong,1,"mùi hơi nhẹ , bay nhanh sau khi bôi lắm"
+1092,3,da không bị kích ứng nhưng cũng chưa đẹp lên cực kỳ,cong_dung,1,da không bị kích_ứng nhưng cũng chưa đẹp lên cực_kỳ
+1093,3,"sản phẩm lỏng như nước, dễ đổ vãi",ket_cau,1,"sản_phẩm lỏng như nước , dễ đổ vãi"
+1094,3,"mùi hương bình thường, không quá đặc sắc lắm",mui_huong,1,"mùi hương bình_thường , không quá đặc_sắc lắm"
+1095,3,"kết cấu dạng nước, lỏng và trong suốt",ket_cau,1,"kết_cấu dạng nước , lỏng và trong suốt"
+1096,3,"giá cả ổn, đóng gói bình thường nhé",other,1,"giá_cả ổn , đóng_gói bình_thường nhé"
+1097,3,"thấm ở mức trung bình, không nhanh không chậm thật sự",ket_cau,1,"thấm ở mức trung_bình , không nhanh không chậm thật_sự"
+1098,3,"bao bì đơn giản, dễ sử dụng cực kỳ",other,1,"bao_bì đơn_giản , dễ sử_dụng cực_kỳ"
+1099,3,dùng ổn nhưng không thần thánh như quảng cáo ấy,other,1,dùng ổn nhưng không thần_thánh như quảng_cáo ấy
+1100,3,"mùi hơi nhẹ, bay nhanh sau khi bôi",mui_huong,1,"mùi hơi nhẹ , bay nhanh sau khi bôi"

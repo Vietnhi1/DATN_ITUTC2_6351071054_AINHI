@@ -1,0 +1,1101 @@
+STT,rating,sentence,aspect,label
+1,5,mùi hương thơm dành cho da dầu mụn,mui_huong,2
+2,5,bao bì đẹp,other,2
+3,5,chắc chắn lợi ích cấp ẩm,other,2
+4,5,làm mới da serum dưỡng ẩm,cong_dung,2
+5,5,rất tốt,other,2
+6,5,có aha bha pha làm mới da,other,2
+7,5,sản phẩm có 1 lớp dầu,other,1
+8,5,1 lớp nước,other,1
+9,5,khi dùng phải lắc đều sản phẩm,other,1
+10,5,kinh nghiệm sử dụng giảm mụn mẹo dùng chung với toner,cong_dung,1
+11,5,hành siêu siêu xịn xò,other,2
+12,5,mình mình mới dùng srm thì thấy da không bị khô,other,2
+13,5,mướt vch lunnnn,other,2
+14,5,làm sạch da tốt đó nhe,other,2
+15,5,còn serum cx bổ không kém,other,2
+16,5,thoa lên da là thấm liền,ket_cau,2
+17,5,mùi serum giống giống mùi quýt á,mui_huong,2
+18,5,mùi hương vo cam dành cho da da mun,mui_huong,2
+19,5,da dau công dụng tri mun,other,1
+20,5,giam mun,cong_dung,2
+21,5,kiem soat dau serum của some by mi thì tốt rồi,cong_dung,2
+22,5,chất lượng sản phẩm tuyệt vời,other,2
+23,5,làm đẹp lua tuoi hoc sinh,other,1
+24,5,sinh viên kinh nghiệm sử dụng thoa deu lên mặt để tầm 10 mẹo dùng de dang sạch sâu,other,1
+25,5,trắng da,other,2
+26,5,công dụng giảm thâm mụn,cong_dung,2
+27,5,làm sáng da khả năng thẩm thấu nhanh thành phần aha,cong_dung,2
+28,5,bha tốt cho da chúc,other,1
+29,5,lần đầu mua hàng bên,other,1
+30,5,công dụng trị mụn khả năng thẩm thấu nhanh m dùng loại này rồi,cong_dung,2
+31,5,thấy hợp,other,1
+32,5,lần đầu mua của,other,1
+33,5,xuanhoangly,other,1
+34,5,lợi ích hết mụn ẩn mịn da bao bì ổn,cong_dung,2
+35,5,mùi hương ổn trc đây mình cũng dùng qua serum của hãng này rồi khá là ổn trị,mui_huong,2
+36,5,phải dùng lâu mới sạch hết,other,1
+37,5,hàng chính hãng,other,2
+38,5,giao nhanh,other,2
+39,5,sẽ quay lại ủng hộ,other,2
+40,5,công dụng dưỡng ẩm,cong_dung,2
+41,5,trị mụn khả năng thẩm thấu nhanh lọ cũ của mình chưa dùng hết,cong_dung,2
+42,5,thấy giá ở đây tốt nên mua luôn,other,2
+43,5,thấy cũng không khác gì lọ cũ nên khi dùng sẽ đánh giá thêm,other,1
+44,5,kinh nghiệm sử dụng thương đủ dùng làm đẹp mềm da bao bì đẹp đầy đủ hàng,other,2
+45,5,có phần hướng dẫn tiếng việt kèm theo,other,1
+46,5,serum thấm cực nhanh luôn,other,2
+47,5,không bị nhờn rít,ket_cau,2
+48,5,còn có mùi thơm nhẹ cực dễ chịu nữa,mui_huong,2
+49,5,công dụng skincare dành cho da các loại da ai còn đang băn khoăn thì nên mua đi ạ,other,2
+50,5,mình dùng được 7 chai rồi,other,2
+51,5,da rất ổn áp,cong_dung,2
+52,5,dùng lâu dài để có thể cải thiện da nha,other,2
+53,5,mới đặt thử,other,1
+54,5,trị mụn mùi hương tràm chúc,mui_huong,1
+55,5,công dụng trị mụn khả năng thẩm thấu ổn,ket_cau,2
+56,5,có nhiều người kích ứng khi dùng đồ hãng này,other,0
+57,5,trộm vía da mình lại rất hợp,other,2
+58,5,đây là lọ thứ 2 mình dùng serum này rồi,other,2
+59,5,da ai hợp thì dùng thích lắm ạ,other,2
+60,5,chưa sử dụng,other,1
+61,5,dưỡng da mùi hương không mùi dành cho da mọi loại thời gian,mui_huong,2
+62,5,chất lượng sản phẩm tuyệt vời,other,2
+63,5,xuất xứ hàn quốc thương hiệu some by mi dùng tích 135ml ốc sên đen truecica xây dựng khả năng tự phục hồi,other,1
+64,5,tái tạo của da,other,1
+65,5,cải thiện vết thâm,cong_dung,2
+66,5,sẹo do mụn để lại,cong_dung,1
+67,5,là dẫn chất để tinh chất dùng sau thẩm thấu vào da tốt hơn,other,1
+68,5,sức mạnh tự phục hồi,other,1
+69,5,sản phẩm không có tem,other,0
+70,5,xác nhận đơn hàng nhanh,other,2
+71,5,công dụng trị mụn viên hiệu quả mùi hương dễ chịu dành cho da mọi loại da mình sử dụng rất hiệu quả nha mọi người,mui_huong,2
+72,5,sản phẩm đónh gói rất chắc chắn,other,2
+73,5,okiela lắm ạ cầm chắc tay,other,2
+74,5,công dụng tri mun tri tham mun mùi hương xa chanh dành cho da mụn nhay cam lần đầu sử dụng sản phẩm nên chưa biết như thế nào,mui_huong,1
+75,5,lam đẹp da dành cho da mọi loại da hàng dùng ok,other,2
+76,5,hàng em thích lắm check code được nhé hehe tuần sau lại đặt thêm hàng nửa nhé,other,2
+77,5,hàng chuẩn,other,2
+78,5,check được hidden tag,other,2
+79,5,mùi hương tốt dành cho da tốt công dụng tốt theo khoa học phong thủy,mui_huong,2
+80,5,cây thần tài,other,1
+81,5,cây tài lộc mang đến cát khí may mắn mạnh mẽ cho ngôi nhà,other,1
+82,5,văn phòng làm việc,other,1
+83,5,cửa hàng kinh doanh buôn bán,other,1
+84,5,sử dụng cây đá phong thủy giúp cho gia chủ làm ăn phát tài,other,1
+85,5,phát lộc,other,1
+86,5,của cải dồi dào,other,1
+87,5,kinh nghiệm sử dụng oke mẹo oke hình ảnh chỉ mang tính chất nhận xu,other,2
+88,5,tôi đã mua nhiều lần chất lượng ổn,other,2
+89,5,mọi người nên mua ạ,other,2
+90,5,mọi người ghé qua fb nha,other,1
+91,5,em chuyen order đồ us uk spain ạ,other,1
+92,5,mới đặt ngày 10 10 mà bữa nay đã nhận được hàng rồi,other,2
+93,5,hộp bên ngoài nhìn cẩn thận,other,2
+94,5,chỉn chu,other,2
+95,5,bên trong có bao bọc,other,2
+96,5,không hiểu sao có nước gì nhớt nhớt chảy ra,other,0
+97,5,làm ướt hết hộp sữa rửa mặt,other,0
+98,5,hên là bên trong sữa rửa mặt không sao,other,1
+99,5,đã kiểm tra hidden tag,other,2
+100,5,hàng chính hãng nha mọi người,other,2
+101,5,dưỡng da mụn khả năng thẩm thấu trung bình thành phần bha,ket_cau,1
+102,5,aha dùng cũng được,other,1
+103,5,chưa dùng nhiều nên chưa biết công dụng giá cũng ổn phù hợp với sinh viên,other,1
+104,5,hàng auth,other,2
+105,5,trị mụn mùi hương thơm dành cho da mụn hình ảnh,mui_huong,2
+106,5,video chỉ mang tính chất nhận xu thui ạ,other,1
+107,5,hàng có phụ đề rõ ràng,other,2
+108,5,sản phẩm tốt,other,2
+109,5,vừa mới mua lần đầu nma thấy dùng cũng tốt,other,2
+110,5,thấy da nhiều dầu hơn khi dùng mùi hương bth dành cho da có thể hỗ a uouwyw quên đi tình yêu của e ạ a ạ à à e à c mẹ m con đang đi ăn gì đấy a a o tưởng a,mui_huong,0
+111,5,gói hàng cẩn thận,other,2
+112,5,sản phẩm giống miêu tả,other,2
+113,5,kinh nghiệm sử dụng serum dưỡng ẩm bao bì date 2025 sản phẩm chính hãng có tem mac đầy đủ nha,cong_dung,2
+114,5,sản phẩm ưng ý,other,2
+115,5,mùi thơm thơm dễ chịu,mui_huong,2
+116,5,đáng giá lắm nha,other,2
+117,5,đã nhận được hàng,other,1
+118,5,serum dạng lỏng,ket_cau,1
+119,5,thấm nhanh,ket_cau,2
+120,5,mùi thơm nhẹ,mui_huong,2
+121,5,kiềm dầu tốt,cong_dung,2
+122,5,mụn có giảm,cong_dung,2
+123,5,lần thứ 2 mua serum,other,2
+124,5,sản phẩm dùng tốt ạ,other,2
+125,5,hết sạch mụn viêm nè mọi người,cong_dung,2
+126,5,dùng 2 tuần or 1 tháng sẽ thấh kquar nha hạn sử dụng lâu,other,2
+127,5,pải lắc trc khi sd nha mn,other,1
+128,5,mà dùng 1 thời gian nó bị lủng xong chảy hết serum ra hic tiếc v,ket_cau,0
+129,5,zyngdy,other,0
+130,5,mới dùng đến lọ thứ 2,other,2
+131,5,có thể do mình hợp nên dùng khá thích,other,2
+132,5,có tác dụng nha,other,2
+133,5,likeee,other,2
+134,5,bộ dưỡng thần thánh dành cho da mụn,cong_dung,2
+135,5,rẻ là đây,other,2
+136,5,nên mua nha mọi người,other,2
+137,5,sản phẩm auth ạ,other,2
+138,5,mình mua chai nhỏ,other,1
+139,5,dùng cx ổn va da dầu,other,2
+140,5,mọi người ủng hộ,other,2
+141,5,okeee mẹo tốt,other,2
+142,5,hàng auth nha,other,2
+143,5,dùng đk 2 tuần,other,1
+144,5,đã thấy dấu hiệu mụn giảm rõ rệt,cong_dung,2
+145,5,cần mua cả combo dùng thì sẽ tốt hơn nhiều nha,other,2
+146,5,sản phẩm được giao nhanh,other,2
+147,5,mình đặt từ tối qua mà chiều nay đã có,other,2
+148,5,check tem chống giả không ra,other,0
+149,5,hàng được,other,2
+150,5,hàng chất lượng cao dùng đến lọ thứ 2 rồi nên mặt m rất mịn đỡ mụn nhiều lắmmmmm,cong_dung,2
+151,5,sản phẩm check được mã vạch,other,2
+152,5,mình săn được flash sale,other,1
+153,5,có xu nữa nên giá thật iu thương hihi,other,2
+154,5,nhỏ hơn so với em nghĩ,other,0
+155,5,nghe review nhiều nên sẽ dùng thử,other,1
+156,5,bao bì ổn sản phẩm không rõ mùi hoa hồng không biết có phải hàng fake hay không,mui_huong,0
+157,5,okk quá luônnn hàng auth nhee gói cẩn thận giao nhanhh,other,2
+158,5,chất lượng thì ph xem 1 tgian nx ms biết đcc,other,1
+159,5,giao đầy đủ,other,2
+160,5,sản phẩm sài rất tốt nhé mọi người,other,2
+161,5,da mình dầu nhiều sài hơi bết bết tí,ket_cau,0
+162,5,nói chung sài khá là ổn,other,2
+163,5,do da kiểu dầu,other,1
+164,5,mụn nhiều,cong_dung,0
+165,5,sài giảm mụn,cong_dung,2
+166,5,đỡ thâm hơn nhiều,cong_dung,2
+167,5,công dụng trị mụn viên hiệu quả mùi hương thơm nhẹ riêng mình thấy có có hiệu quả sử dụng vài hôm những cục mụn nổi lên từ từ hết lun,mui_huong,2
+168,5,dùng được nha mùi thơm nhẹ thẩm thấu nhanh còn tác dụng thì dùng lâu mới rõ được,mui_huong,2
+169,5,serum rất hiệu quả,other,2
+170,5,giá cả của,other,1
+171,5,nguyên liệu số mặt hàng lông thỏ không vải lông thỏ lớp sản phẩm đủ tiêu chuẩn nylon nylon,other,1
+172,5,học sinh lớp,other,1
+173,5,dùng sản phẩm thấy sạch nhẹ nhàng,other,2
+174,5,mụn ẩn trồi lên dễ lấy đi,cong_dung,2
+175,5,da ẩm mượt hơn có điều da mặt vẫn bóng,ket_cau,1
+176,5,hi vọng sớm sạch mụn,cong_dung,1
+177,5,dùng thích lắm ạ giá thi qá tốt rồi đã dùng rồi lên mua lại ai da nhạy cảm dùng thi qá hợp lý,other,2
+178,5,sản phẩm mình dùng có hiệu quả,other,2
+179,5,đến nay da mình đỡ hơn rất nhiều rồi,other,2
+180,5,có mùi như mùi chanh,mui_huong,2
+181,5,khi sử dụng thì thấm nhanh,ket_cau,2
+182,5,lần đầu mua,other,1
+183,5,rất ưng ý,other,2
+184,5,đã mua lần t2,other,2
+185,5,hàng chuẩn nha các b,other,2
+186,5,mình ngày dùng 2l,other,1
+187,5,1 lọ dùng đc 6t nhé,other,1
+188,5,tính ra ngày có 5k thui,other,2
+189,5,mùi hương tram dành cho da mun công dụng tốt trước mua chính hãng của some by mi,mui_huong,2
+190,5,dùng thấy tốt làn này mua full size của,other,2
+191,5,check mã đc,other,2
+192,5,đã sử dụng rất thích,other,2
+193,5,mùi dịu nhẹ,mui_huong,2
+194,5,đang tìm sản phẩm phù hợp cho da mụn,cong_dung,1
+195,5,có bạn giới thiệu loại này dùng rất tốt,other,2
+196,5,nên mua dùng thử,other,2
+197,5,được sẽ dùng luôn,other,1
+198,5,đúng hàng,other,2
+199,5,dùng ổn,other,2
+200,5,mới mấy ngày đầu chưa rõ kết quả,other,1
+201,5,khi dùng sản phẩm mình không bị kích ứng,other,2
+202,5,khả năng thẩm thấu kém hàng thì chuẩn mua rất nhiều lần vẫn rất chim ưng,ket_cau,0
+203,5,đợt này trừ 1 sao,other,0
+204,5,có hưỡng dẫn bằng tiếng việt,other,1
+205,5,hiệu quả thì phải có thời gian,other,1
+206,5,video chỉ mang tính chất nhận xu mình có mua nước hoa hồng,other,1
+207,5,trị mụn nhanh tốt,cong_dung,2
+208,5,khuyên nên mua,other,2
+209,5,hàng giao siêu nhanh,other,2
+210,5,dùng xong da mềm mịn,cong_dung,2
+211,5,mùi thơm tự nhiên,mui_huong,2
+212,5,ha ng đo ng go i câ n thâ n,other,2
+213,5,check ma va ch đu ng ha ng chi nh ha ng va date co n mơ i,other,2
+214,5,hết mụn trứng cá mùi hương thơm dành cho da mụn mình dùng 1 thời gian sẽ quay lại đánh giá sau nhé,mui_huong,1
+215,5,leehayu năm ngoái mình dùng bộ đôi nước hoa hồng,other,1
+216,5,serum đã trị mụn thành công,cong_dung,2
+217,5,năm nay lại lên hi vọng là tốt như năm ngoái,other,1
+218,5,chai này mình cảm thấy thơm hơn chai năm ngoái,mui_huong,2
+219,5,mùi thơm dễ chịu,mui_huong,2
+220,5,dùng mềm da sau 1 thời gian thấy giảm mụn hẳn,cong_dung,2
+221,5,thấy đứa em mình đang dùng thử loại này thấy khá được,other,2
+222,5,da mịn hơn,other,2
+223,5,hết mụn hơn trước,cong_dung,2
+224,5,mình chưa dùng bao giờ nên quyết định mua em này về dùng thử do vùng da trên mặt có khá nhiều mụn,other,1
+225,5,sau khi dùng sản phẩm nếu cảm thấy tốt thì mình sẽ ủng hộ,other,1
+226,5,khi apply lên mặt có mùi khá thơm dễ chịu,mui_huong,2
+227,5,thấm từ từ,ket_cau,0
+228,5,sau khi thoa đều đợi thấm từ từ thì sẽ có mùi hơi kì m không biết phải miêu tả ntn,mui_huong,0
+229,5,vì có cả dầu nữa nên khi sử dụng mọi người nhớ lắc kĩ nhé sẽ reply lại khi sử dụng sau 30 ngày,other,1
+230,5,toner thơm cực kì,mui_huong,2
+231,5,ủng hộ,other,2
+232,5,chất lượng dùng khá ok,other,2
+233,5,làm đẹp yes kinh nghiệm sử dụng dùng chưa lâu không biết có kết quả j không,ket_cau,1
+234,5,cảm giác serum nhiều dầu,ket_cau,0
+235,5,dùng sáng ra mặt rất bóng dầu,other,0
+236,5,check đc mã,other,2
+237,5,mùi rất thơm mình trước đã dùng toner r,mui_huong,2
+238,5,dịu nhẹ,other,2
+239,5,chất lượng sản phẩm tốt,other,2
+240,5,đang dùng quen 1 lọ của hãng khác hơi đặc,ket_cau,1
+241,5,chuyển sang lọ này hơi loãng 1 chút,ket_cau,0
+242,5,chất luọng tốt,other,2
+243,5,thơ i gian giao ha ng nhanh,other,2
+244,5,vừa nhận được hàng,other,1
+245,5,mình check bằng hidden tag thì ra hàng chính hãng nên cũng vui vui,other,2
+246,5,trộm vía mong xài sẽ mau khỏi mụn,cong_dung,2
+247,5,cảm ơn,other,1
+248,5,nay mới dùng không biết hiệu quả thế nào sản phẩm tem mác oki tặng trc 5 sao,other,1
+249,5,còn đk tặng thêm nhiều quà,other,2
+250,5,m chưa dùng nên không biết có hiệu quả ko,other,1
+251,5,hy vọng là hợp,other,1
+252,5,hàng không mới,other,0
+253,5,cũng không cũ,other,1
+254,5,khá thích,other,2
+255,5,serum không hề bết dính,ket_cau,2
+256,5,chưa sử nhiều nên chưa biết hiệu quả ntn,other,1
+257,5,nếu hiệu quả sẽ mua tiếp,other,1
+258,5,hàng chắc chẵn,other,2
+259,5,trij munj sản phẩm tốt,other,2
+260,5,lần đầu sử dụng nên chưa biết hiệu quả ạ,other,1
+261,5,m thấy bôi lượng có tý,other,1
+262,5,rất lâu thấm,ket_cau,0
+263,5,hi vọng có hiệu quả,other,1
+264,5,sẽ ủng hộ nếu có dịp,other,1
+265,5,serum xài rất tốt nên mình mua thêm lần nữa,other,2
+266,5,dùng hiệu quả,other,2
+267,5,đã mua lần 2,other,2
+268,5,rất ok,other,2
+269,5,mua hàng lần 2 tại,other,2
+270,5,điều trị mụn rất tốt mình đã mua lại rất nhiều lần,other,2
+271,5,mình chưa dùng kbiet chất lượng sao rất đáng tiền,cong_dung,1
+272,5,đã mua lần t3,mui_huong,2
+273,5,rất an tâm về sản phẩm của,other,2
+274,5,hàng thật,other,2
+275,5,dầu nên lỏng khi dùng mọi người lắc nhẹ lên nha hộp nhận ve ban đầu hơi méo tẹo gh nhanh,ket_cau,1
+276,5,mùi hương dịu nhẹ dành cho da mọi loại da mình đã sử dụng qua sản phẩm,ket_cau,1
+277,5,thấy ổn nên mua tiếp,mui_huong,2
+278,5,sản phẩm tốt lắm dùng cực thích luôn,other,2
+279,5,thấy cũng đỡ mụn,cong_dung,2
+280,5,ok nên mua,cong_dung,2
+281,5,thời gian giao hành nhanh,other,2
+282,5,hàng chính hãng có nhãn phụ,other,2
+283,5,dùng của some by mi lúc này cũng siêu thích,other,2
+284,5,mụn mùi hương ổn dành cho da dầu,mui_huong,2
+285,5,hàng rất tốt luôn rất ưng ý okkkkkkkkkkkkkkkkkkkkkkkkkkkkk,mui_huong,2
+286,5,mua n lần rồi,other,2
+287,5,giá tốt,other,2
+288,5,dành cho da mình khô mùi hương rất dễ chịu cảm thấy rất hợp trộm vía,other,2
+289,5,hàng thật nhé m,mui_huong,2
+290,5,nên mua,other,2
+291,5,đã mua nhiều lần,other,2
+292,5,hàng đẹp,other,2
+293,5,chất lượng ổn trong tầm giá,other,2
+294,5,sẽ mua tiếp,other,2
+295,5,sản phẩm tốt đóng gpis chắc chắn,other,2
+296,5,nhận đủ hàng lun hàng chuẩn thơm mùi cam chanh hi vọng là hiệu quả thôi,mui_huong,1
+297,5,đóng gói tốt sản phẩm tuyet voi kkkkkkkkkkkkkkkkkkkkkkkkkkkkkk,mui_huong,2
+298,5,serum dùng rất thích,other,2
+299,5,cấp ẩm tốt,other,2
+300,5,phù hợp với da mình,other,2
+301,5,khá ok,other,2
+302,5,con trai dùng ổn nha,other,2
+303,5,mùi hương mùi hương chất lượng sản phẩm rất rất oke,mui_huong,2
+304,5,cực kì phù hợp với giá tiền nhé mọi người,mui_huong,2
+305,5,không khó chịu,cong_dung,1
+306,5,mới dùng lần đầu nên kb kết quả ntn,other,1
+307,5,lợi ích cũng cũng kinh nghiệm sử dụng hổng nhớ sử dụng bao lâu rồi,other,1
+308,5,thấy cũng cũng đó trộm vía,other,2
+309,5,nước hoa hồng dùng cấp ẩm đc bthg,cong_dung,1
+310,5,serum thì ối dồi ôi luôn,other,0
+311,5,dùng 3 hôm xong bỏ xó,other,0
+312,5,mặt đỏ ửng lốm đốm mình da dầu khoẻ mà kích ứng quá mạnh,other,0
+313,5,ai da yếu thì từ bỏ đi nhé tẩy da chết thì hoàn toàn ko,other,0
+314,5,sản phẩm chất lượng,other,2
+315,5,nên mua nha,other,2
+316,5,không có j để chê luôn,other,2
+317,5,có vẻ hợp với mụn ẩn,other,2
+318,5,đẩy mụn tốt,cong_dung,2
+319,5,cập nhật đánh giá sau,cong_dung,1
+320,5,mùi hương của tình dầu cam chanh thì phải thấm không rít dùng lâu dài mới biết hiệu quả,ket_cau,2
+321,5,hàng đúng với ảnh giao nhanh hơn dự kiến serum mùi dễ chịu chưa dùng nên chưa thể đánh giá về chất lượng,other,1
+322,5,rất yên tâmm,other,2
+323,5,tuyệtt vời,other,2
+324,5,ê giá đã rẻ ròi còn đc tặng mask nx,other,2
+325,5,tinh tế ghê,other,2
+326,5,sản phẩm tốt chất lượng tốt,other,2
+327,5,trộm vía bớt mụn li ti,cong_dung,2
+328,5,sẽ ủng hộ,cong_dung,2
+329,5,sản phẩm tốt nhé mn,other,2
+330,5,hàng real mình check rồi nhé,other,2
+331,5,sản phẩm chính hãng dùng rồi thấy thích lắm sẽ ủng hộ,other,2
+332,5,thấy tốt rồi đấy,other,2
+333,5,công dụng dưỡng da khả năng thẩm thấu tốt,ket_cau,2
+334,5,nhận được hàng,other,1
+335,5,mong là sẽ làm giảm bớt mụn nhưng,other,1
+336,5,thấy trị mụn cũng hiệu quả,cong_dung,2
+337,5,mak không biet chất lượng không,cong_dung,1
+338,5,dùng loại này nhiều rồi,other,2
+339,5,trị mụn khá tốt nha,other,2
+340,5,mùi thơm dịu nhẹ chưa biết chất lượng ra sao,cong_dung,2
+341,5,đóng hàng chắc chắn,mui_huong,2
+342,5,rất đáng mua,other,2
+343,5,cá nhân mình thì mk không thích mùi cho lắm vì nó hơi bị hắc 1 chút,mui_huong,0
+344,5,đóng gói cẩn thận không kịp chụp với quay,mui_huong,2
+345,5,mình xài kh biết bao nhiu lọ này rồi nhiều lắm,other,2
+346,5,hàng giống hình nha chưa sd nên kbt dùng tốt khônggg,other,1
+347,5,dùng thấy da căng bóng hơn,cong_dung,2
+348,5,mụn chưa giảm để dùng thêm time nữa xem sao,other,1
+349,5,lần thứ 2 mua đồ skincare ở,other,2
+350,5,đã dùng nhiều lần,other,2
+351,5,oke oke oke oke oke,other,2
+352,5,chất lượng sản phẩm tuyệt vời chất lượng sản phẩm tuyệt vời,other,2
+353,5,mua 10ml nên được chiết,other,1
+354,5,dùng thử lần đầu nên không biết real hay sao,other,1
+355,5,kén da,other,0
+356,5,mình da dầu sd bị rít,ket_cau,0
+357,5,ưng nó mua lại vài lần chỉ tin dùng sản phẩm này oki ạ,other,2
+358,5,sản phẩm rất tốt nhé,other,2
+359,5,50ml lọ khá to nhaaaaaaaaaaaaaaaaaaaaaaaa,other,2
+360,5,có tác dụng đẩy mụn khá nhanh,cong_dung,2
+361,5,chưa thấy hết mụn,cong_dung,0
+362,5,lần trước dùng bộ đỏ lần này dùng bộ xanh hy vọng hiệu quả tốt,cong_dung,1
+363,5,mới dùng thử đc 1 lần thấy im im,other,1
+364,5,nếu sản phẩm tốt sẽ ủng hộ,other,1
+365,5,hy vọng sẽ giúp tôi hết mụn,other,1
+366,5,chưa dùng nên chưa biết sản phẩm như thế nào,other,1
+367,5,gói hàng cẩn thận chắc chắn,other,2
+368,5,xài ổn,other,2
+369,5,không bị kích ứng,other,2
+370,5,hàng giống hình nhỏ mini nên hơi nhỏ,other,1
+371,5,hàng tốt,other,2
+372,5,chính hãng nè,other,2
+373,5,mùi rất thơm,mui_huong,2
+374,5,hàng chính hãng kem chống nắng thì bình thường không chống nắng được lâu,mui_huong,0
+375,5,xứng đáng với mức giá cao là các thành phần có nguồn gốc thiên nhiên quý hiếm,ket_cau,2
+376,5,sau 1 tuần sử dụng kèm theo cả mặt nạ bùn non thì thấy hiệu quả rất cao,other,2
+377,5,da khô có thể dùng sáng mới dùng đc 5 ngày thấy sau khi dùng thi không thấy mụn lên thêm không biết sau thế nào thấy cũng ổn,other,2
+378,5,mỗi tội bôi xong nó hơi nhơm nhớp mặt,ket_cau,0
+379,5,sử dụng rất thích loveeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,other,2
+380,5,dùng quen rồi thanks,other,2
+381,5,cấp ẩm,cong_dung,2
+382,5,mới dùng nên chưa biết công hiệu ra sao,other,1
+383,5,mình mua nhiều rồi da nhạy cảm mụn nên không thay đổi nhiều chỉ trung thành với 1 loại,other,2
+384,5,sản phẩm tốt rất đáng sử dụng sẽ mua lại lần sau,other,2
+385,5,mình dùng 1 tuần thì thấy serum đẩy mụn ẩn lên khá nhiều,cong_dung,2
+386,5,sẽ có 2 lớp nước nên bạn phải lắc đều,cong_dung,1
+387,5,da mình dùng không bị khô,other,2
+388,5,mặt sẽ bóng dầu tạo cảm giác da mặt đổ rất nhiều dầu,ket_cau,0
+389,5,mua lần 2 rồi vẫn ưng như lần đầu nha không bao giờ làm mình thất vọng,other,2
+390,5,thẩm thấu hết mụn quá tuỵt vời lun cả nhà ak dưỡng ẩm,ket_cau,2
+391,5,dành cho da dầu công dụng trị mụn mùi hương mùi quýt mới dùng thấy đẩy mụn ẩn nhiều lên,cong_dung,2
+392,5,chắc sẽ giảm mụn,mui_huong,1
+393,5,lợi ích đỡ mụn ẩn sản phẩm này cần lắc thật kĩ,cong_dung,2
+394,5,ko cân bằng giữa dầu với nước sẽ khiến da có cảm giác khó chịu,other,0
+395,5,cảm giác nhờn của dầu dính trên mặt,ket_cau,0
+396,5,sản phẩm rất tốt xài thích cực luôn,other,2
+397,5,dùng không hợp,other,0
+398,5,cái mùi serum mình không thích lắm serum thấm hơi lâu,ket_cau,0
+399,5,da mình nhạy cảm dùng tốt mong sao hết mụn,other,2
+400,5,vẫn oke như mọi lần mỗi tội niacinamide không xem đc hàng thật hay nhái,other,1
+401,5,mụn vẫn nổi,other,0
+402,5,vài cục cũ nổi lên thì giảm nhẹ,cong_dung,2
+403,5,m dùng loại này lâu lắm rồi,other,2
+404,5,hợp da cực,other,2
+405,5,mình thấy cũng không đc xịn lắm như lời đồn vẫn ra dầu,other,0
+406,5,mụn dù đã dùng đc nửa tháng,other,0
+407,5,không hợp da tui,other,0
+408,5,tui bị lên mụn hicc,other,0
+409,5,được cái là sài lên cảm giác da hơi căng,ket_cau,2
+410,5,kh xuất sắc,other,1
+411,5,bình thường thôi,other,1
+412,5,sản phẩm ok,other,2
+413,5,đặt lần này là t5 r,other,2
+414,5,sản phẩm không giống lần trc mình mua,other,0
+415,5,xem trên mạng cũng không giống sản phẩm chính hãng,other,0
+416,5,dùng sáng tối nha lợi ích giúp da giảm dầu mụn nhé,cong_dung,2
+417,5,mới dùng sẽ đẩy mụn,cong_dung,2
+418,5,kiên trì dùng là sẽ hết nhé,cong_dung,2
+419,5,mặt mình vẫn thế,other,0
+420,5,mà nhiều dầu lắm huhu,other,0
+421,5,xài thì thấy mụn mủ nổi đầy mặt mà không thấy giảm,other,0
+422,5,dùng sản phẩm lên mụn nhiều hơn,cong_dung,0
+423,5,sợ không dám dùng tiếp,cong_dung,0
+424,5,không mùi chất lỏng không gây kích ứng da,ket_cau,2
+425,5,sản phẩm khá tốt mình xài hết 1 lọ rồi,other,2
+426,5,"đẹp da, hết mụn, mát da và rất phù hợp với da dầu nhé",cong_dung,2
+427,5,bôi tầm ba đến năm ngày là bắt đầu cái đầu nhân mụn bắt đầu khô,cong_dung,2
+428,5,khô rát,other,0
+429,5,tình trạng mụn viêm giảm rõ rệt,cong_dung,2
+430,5,ê chất serum thấm nhanh nha,ket_cau,2
+431,5,chưa biết là có thu nhỏ lổ chân lông với giảm mụn không,cong_dung,1
+432,2,thoa lên mặt nó giống như dầu gội vậy nó ra bọt không biết sử dụng có hư mặt không lm j có serum nào ra bọt,other,0
+433,2,bôi đc 1 hôm nổi mụn nhiều hơn,cong_dung,0
+434,1,mùi sản phẩm rất kinh,mui_huong,0
+435,1,sản phẩm giả mạo,other,0
+436,1,sản phẩm chất lượng kém,other,0
+437,1,sản phẩm không như mô tả,other,0
+438,1,càng dùng càng lên mụn đừng nên mua nhé trải nghiệm tồi tệ nhất tôi từng trải qua,cong_dung,0
+439,1,hàng fake chả thấy hết mụn còn thấy lên mụn nhiều hơn với lúc chưa dùng,cong_dung,0
+440,1,"hàng kém chất lượng,ai da nhạy cảm dùng càng hỏng da",cong_dung,0
+441,1,Sản phẩm này không tốt đâu nha mn đừng nên mua,other,0
+442,1,"Nó có mùi giống như keo dán ,mà còn hơi hăng",mui_huong,0
+443,1,bôi dưỡng này da càng lên mụn,cong_dung,0
+444,1,đồ bị hư hỏng hết hạn sử dụng,other,0
+445,1,lên mụn đấy,cong_dung,0
+446,1,Gì không biết xài xong lên mụn quá trời,other,0
+447,1,T sdung 2 ngày thử tnhien da mặt mụn thêm t sợ wó nên ngưng sdung,other,0
+448,1,Mua về dùng đúng 1 lần ko dám dùng tiếp,other,0
+449,1,làm da tôi có mụn nhiều hơn và đen xì hơn,other,0
+450,1,Rất hôi,mui_huong,0
+451,1,chả có tác dụng gì,cong_dung,0
+452,1,Ê sài lên mụn nha má,other,0
+453,1,dùng xong da rít,ket_cau,0
+454,1,"làm mặt kích ứng, ửng đỏ tùm lum",other,0
+455,1,mùi kiểu như hóa chất,mui_huong,0
+456,1,xài nhìu hư da Tui xài hết mà hư da mặt,other,0
+457,1,"Mới sức vào thì mát tầm 15p sau nó ngứa châm chích rất khó chịu, chắt mua nhầm hàng đêu rồi",other,0
+458,1,Sản phẩm không tốt như nước lã mùi hắc,mui_huong,0
+459,1,Mới bôi lên da bị đỏ Rồi mấy ngày sau lại mụn rất nhiều. Ko nên mua,other,0
+460,1,"T chê nha trời ơi xài mà bị rát, đỏ hết cả mặt. ",cong_dung,0
+461,1,"Nó làm da t tệ hơn bh hết, khô ráp đủ kiểu, kích ứng trông ghê lắm ạ",cong_dung,0
+462,1,"Da t bh chuẩn da nhạy cảm xài t nghĩ là nó sẽ ổn, làm dịu da các thứ nhm không. ",cong_dung,0
+463,1,ê sài như hàng giả mùi khó chịu nha,mui_huong,0
+464,1,Dùng xong thấy rát mặt vô cùng,cong_dung,0
+465,1,xài lên da thì nóng nóng rát rát,cong_dung,0
+466,1,thoa lúc da khô sẽ bị hơi rát,cong_dung,0
+467,1,"Mình thuộc da khô, thấy mn review là cấp ẩm tốt nhưng khi mình sử dụng thì da lại có hiện tượng kích ứng, mẩn đỏ, khô hơn rất nhiều sau khi rửa mặt. ",cong_dung,0
+468,1,"Cá nhân mình thì thấy sp chỉ ẩm ngay khi bôi, còn khi rửa mặt đi thì còn khô hơn lúc chưa bôi. Da bạn nào kích ứng với cồn thì nên cân nhắc!",cong_dung,0
+469,1,tui dùng bị đổ dầu Cảm giác bết rít k thấm,cong_dung,0
+470,1," Mình bị nổi mụn sần khi dùng, Quá bí da ",cong_dung,0
+471,1,có mùi đậm hơn giống mùi của lá cây chứ ko phải trà xanh,mui_huong,0
+472,1,"Sau 2 lần sd đã nổi mụn, mụn cục to như dị ứng nhưng cố sài tiếp sau vài ngày thì có mụn đầu trắng như có mủ nha",cong_dung,0
+473,1,"Chất kem loãng, sản phẩm fake",ket_cau,0
+474,1,ai da nhạy cảm dùng càng hỏng da,cong_dung,0
+475,1,Dùng lên nó rất ngứa mặt vs lên mụn nhiều,cong_dung,0
+476,1,nó có mùi tệ hại,mui_huong,0
+477,1,"thoa vào sẽ gây bết, lâu thấm",cong_dung,0
+478,1,"Trời ơi tệ thật sự luôn , mùi giống như nhựa",mui_huong,0
+479,1,"tui bị bong da sau sử dụng, bong da liên tục",cong_dung,0
+480,1,tao mới dùng 1 lần mà mấy ngày nay quanh miệng cứ bị rát khô da,cong_dung,0
+481,1,mình bôi xong mặt rất là sót kiểu bị lột đi lớp da vậy á với Ngứa nửa .,cong_dung,0
+482,1,Mấy bạn da mỏng mà dùng cái này chắc chắn xây sát hết mặt luôn mình bị xước mấy chỗ.,cong_dung,0
+483,1,mình với người giới thiệu sản phẩm sau thời gian sử dụng đều bị lên mụn đỏ nhiều.,cong_dung,0
+484,1,chất lỏng le à,ket_cau,0
+485,1,Kết cấu sản phẩm lỏng . có hạt liti khi thoa lên mặt bị đau á.,ket_cau,0
+486,1,tao xài 1 2 ngày tưởng chưa quen xài típ 5 6 tuần cái mặt như quần què,cong_dung,0
+487,2,sữa rửa mặt dùng xong da bị châm chích cho da dầu,gia_ca,0
+488,3,kem chống nắng phù hợp với người thích dưỡng nhẹ vào buổi tối,ket_cau,1
+489,3,sữa rửa mặt thiết kế bao bì đơn giản với da nhạy cảm,cong_dung,1
+490,4,sữa rửa mặt giúp lớp makeup bền hơn trong ngày với da nhạy cảm,gia_ca,2
+491,1,kem chống nắng gây kích ứng nhẹ ở vùng má,other,0
+492,2,sữa rửa mặt bao bì dễ bị tràn sản phẩm vào buổi tối,cong_dung,0
+493,4,sữa rửa mặt cấp ẩm khá ổn cho da hỗn hợp vào mùa hè,mui_huong,2
+494,2,kem chống nắng dùng xong da bị châm chích khi dùng hằng ngày,ket_cau,0
+495,2,sữa rửa mặt làm da xuống tông sau khi dùng vào buổi sáng,gia_ca,0
+496,4,"mình cực kỳ hài lòng với sữa rửa mặt, da sáng hơn rõ vào buổi tối",mui_huong,2
+497,3,kem chống nắng texture hơi đặc nhưng vẫn chấp nhận được,ket_cau,1
+498,5,"sau khi dùng sữa rửa mặt, da mềm và căng hơn khi dùng hằng ngày",ket_cau,2
+499,4,serum hỗ trợ giảm dầu khá tốt sau 1 tuần sử dụng,ket_cau,2
+500,4,serum cấp ẩm khá ổn cho da hỗn hợp vào mùa hè,ket_cau,2
+501,4,sữa rửa mặt có mùi dễ chịu và dùng rất ổn vào buổi tối,other,2
+502,3,serum dùng được nhưng giá hơi cao,gia_ca,1
+503,5,kem chống nắng giúp lớp makeup bền hơn trong ngày với da nhạy cảm,mui_huong,2
+504,2,sữa rửa mặt mùi quá nồng nên mình không thích,mui_huong,0
+505,4,"kem chống nắng dùng rất thích, da mịn hơn sau vài ngày vào buổi tối",ket_cau,2
+506,1,kem chống nắng gây kích ứng nhẹ ở vùng má sau 1 tuần sử dụng,cong_dung,0
+507,4,sữa rửa mặt nâng tông nhẹ và tự nhiên khi dùng hằng ngày,cong_dung,2
+508,5,kem chống nắng hợp với da nhạy cảm của mình vào buổi sáng,ket_cau,2
+509,3,sữa rửa mặt mùi hương khá nhẹ vào mùa hè,ket_cau,1
+510,4,sữa rửa mặt có kết cấu nhẹ và dễ tán vào buổi tối,other,2
+511,3,serum dùng vài tuần nhưng chưa thấy thay đổi nhiều vào buổi tối,ket_cau,1
+512,4,serum có kết cấu nhẹ và dễ tán vào mùa hè,gia_ca,2
+513,5,sữa rửa mặt có mùi dễ chịu và dùng rất ổn khi dùng hằng ngày,cong_dung,2
+514,1,serum dùng xong da bị châm chích cho da dầu,cong_dung,0
+515,5,kem chống nắng giúp lớp makeup bền hơn trong ngày khi dùng hằng ngày,mui_huong,2
+516,2,kem chống nắng giá cao nhưng chất lượng không tương xứng khi dùng hằng ngày,ket_cau,0
+517,1,serum bao bì dễ bị tràn sản phẩm vào buổi tối,ket_cau,0
+518,5,serum có mùi dễ chịu và dùng rất ổn sau 1 tuần sử dụng,cong_dung,2
+519,4,sữa rửa mặt có mùi dễ chịu và dùng rất ổn vào mùa hè,ket_cau,2
+520,5,sữa rửa mặt có kết cấu nhẹ và dễ tán sau 1 tuần sử dụng,mui_huong,2
+521,1,kem chống nắng để lại vệt trắng khá rõ,gia_ca,0
+522,3,kem chống nắng texture hơi đặc nhưng vẫn chấp nhận được khi dùng hằng ngày,cong_dung,1
+523,4,kem chống nắng nâng tông nhẹ và tự nhiên khi dùng hằng ngày,mui_huong,2
+524,5,serum mang lại cảm giác dễ chịu trên da sau 1 tuần sử dụng,other,2
+525,5,serum không gây kích ứng khi sử dụng sau 1 tuần sử dụng,cong_dung,2
+526,4,kem chống nắng cấp ẩm khá ổn cho da hỗn hợp cho da dầu,ket_cau,2
+527,4,serum có kết cấu nhẹ và dễ tán với da nhạy cảm,cong_dung,2
+528,3,serum dùng vài tuần nhưng chưa thấy thay đổi nhiều with da nhạy cảm,other,1
+529,4,"mình cực kỳ hài lòng với sữa rửa mặt, da sáng hơn rõ cho da dầu",other,2
+530,3,kem chống nắng texture hơi đặc nhưng vẫn chấp nhận được sau 1 tuần sử dụng,cong_dung,1
+531,3,sữa rửa mặt dùng vài tuần nhưng chưa thấy thay đổi nhiều sau 1 tuần sử dụng,mui_huong,1
+532,5,serum có kết cấu nhẹ và dễ tán cho da dầu,cong_dung,2
+533,4,sữa rửa mặt không gây kích ứng khi sử dụng khi dùng hằng ngày,other,2
+534,4,sữa rửa mặt cấp ẩm khá ổn cho da hỗn hợp khi dùng hằng ngày,other,2
+535,2,sữa rửa mặt thấm chậm và để lại cảm giác nhờn sau 1 tuần sử dụng,other,0
+536,2,serum không phù hợp với da dầu sau 1 tuần sử dụng,other,0
+537,4,serum cấp ẩm khá ổn cho da hỗn hợp với da nhạy cảm,gia_ca,2
+538,4,"mình cực kỳ hài lòng with serum, da sáng hơn rõ vào buổi tối",ket_cau,2
+539,4,"sau khi dùng kem chống nắng, da mềm và căng hơn",ket_cau,2
+540,4,sữa rửa mặt dùng mùa hè rất thích khi dùng hằng ngày,gia_ca,2
+541,2,kem chống nắng làm da xuống tông sau khi dùng vào mùa hè,ket_cau,0
+542,4,"sau khi dùng serum, da mềm and căng hơn vào mùa hè",ket_cau,2
+543,3,sữa rửa mặt không gây kích ứng nhưng hiệu quả chậm vào buổi tối,ket_cau,1
+544,4,sữa rửa mặt giúp lớp makeup bền hơn trong ngày vào mùa hè,mui_huong,2
+545,1,serum hiệu quả không như quảng cáo cho da dầu,gia_ca,0
+546,3,kem chống nắng chất lượng ở mức bình thường,gia_ca,1
+547,2,kem chống nắng giá cao nhưng chất lượng không tương xứng vào mùa hè,cong_dung,0
+548,5,kem chống nắng thấm nhanh và không gây bí da with da nhạy cảm,ket_cau,2
+549,1,kem chống nắng giá cao nhưng chất lượng không tương xứng cho da dầu,mui_huong,0
+550,1,kem chống nắng để lại vệt trắng khá rõ with da nhạy cảm,other,0
+551,3,kem chống nắng không gây kích ứng nhưng hiệu quả chậm,ket_cau,1
+552,5,serum thấm nhanh và không gây bí da cho da dầu,gia_ca,2
+553,1,serum không phù hợp with da dầu with da nhạy cảm,gia_ca,0
+554,3,serum dùng được nhưng giá hơi cao cho da dầu,gia_ca,1
+555,5,sữa rửa mặt hợp with da nhạy cảm của mình vào buổi sáng,other,2
+556,1,kem chống nắng hiệu quả không như quảng cáo vào mùa hè,mui_huong,0
+557,5,serum không gây kích ứng khi sử dụng vào mùa hè,cong_dung,2
+558,5,sữa rửa mặt có kết cấu nhẹ và dễ tán vào buổi sáng,other,2
+559,2,kem chống nắng mùi quá nồng nên mình không thích with da nhạy cảm,ket_cau,0
+560,4,"serum dùng rất thích, da mịn hơn sau vài ngày with da nhạy cảm",cong_dung,2
+561,1,kem chống nắng làm da mình bị khô căng khó chịu vào buổi tối,other,0
+562,4,"sau khi dùng serum, da mềm và căng hơn with da nhạy cảm",mui_huong,2
+563,1,kem chống nắng không phù hợp with da dầu khi dùng hằng ngày,other,0
+564,2,sữa rửa mặt giá cao nhưng chất lượng không tương xứng sau 1 tuần sử dụng,ket_cau,0
+565,2,serum làm da mình bị khô căng khó chịu vào mùa hè,mui_huong,0
+566,1,serum thấm chậm và để lại cảm giác nhờn cho da dầu,ket_cau,0
+567,3,serum dùng vài tuần nhưng chưa thấy thay đổi nhiều khi dùng hằng ngày,ket_cau,1
+568,4,sữa rửa mặt cấp ẩm khá ổn cho da hỗn hợp with da nhạy cảm,other,2
+569,3,sữa rửa mặt dùng tạm ổn nhưng chưa thấy hiệu quả rõ vào buổi sáng,mui_huong,1
+570,3,serum mùi hương khá nhẹ vào buổi sáng,cong_dung,1
+571,3,sữa rửa mặt phù hợp with người thích dưỡng nhẹ cho da dầu,gia_ca,1
+572,4,serum hỗ trợ giảm dầu khá tốt vào mùa hè,cong_dung,2
+573,5,"kem chống nắng dùng rất thích, da mịn hơn sau vài ngày vào buổi sáng",cong_dung,2
+574,4,"kem chống nắng dùng rất thích, da mịn hơn sau vài ngày",mui_huong,2
+575,3,kem chống nắng mùi hương khá nhẹ khi dùng hằng ngày,mui_huong,1
+576,5,sữa rửa mặt nâng tông nhẹ và tự nhiên vào buổi tối,cong_dung,2
+577,4,sữa rửa mặt thấm nhanh và không gây bí da vào buổi tối,other,2
+578,5,sữa rửa mặt giúp lớp makeup bền hơn trong ngày cho da dầu,other,2
+579,2,sữa rửa mặt gây kích ứng nhẹ ở vùng má cho da dầu,gia_ca,0
+580,3,kem chống nắng texture hơi đặc nhưng vẫn chấp nhận được cho da dầu,ket_cau,1
+581,3,serum chất lượng ở mức bình thường vào mùa hè,other,1
+582,2,kem chống nắng làm da mình bị khô căng khó chịu with da nhạy cảm,gia_ca,0
+583,4,serum làm sạch tốt mà không khô da cho da dầu,ket_cau,2
+584,2,kem chống nắng giá cao nhưng chất lượng không tương xứng with da nhạy cảm,mui_huong,0
+585,1,kem chống nắng hiệu quả không như quảng cáo vào buổi sáng,gia_ca,0
+586,5,serum dùng mùa hè rất thích sau 1 tuần sử dụng,mui_huong,2
+587,5,kem chống nắng cấp ẩm khá ổn cho da hỗn hợp vào mùa hè,cong_dung,2
+588,5,kem chống nắng giúp lớp makeup bền hơn trong ngày sau 1 tuần sử dụng,gia_ca,2
+589,4,sữa rửa mặt mang lại cảm giác dễ chịu trên da khi dùng hằng ngày,other,2
+590,5,"sữa rửa mặt dùng rất thích, da mịn hơn sau vài ngày khi dùng hằng ngày",cong_dung,2
+591,2,kem chống nắng gây bí da và nổi mụn sau vài lần dùng sau 1 tuần sử dụng,cong_dung,0
+592,1,kem chống nắng mùi quá nồng nên mình không thích sau 1 tuần sử dụng,ket_cau,0
+593,2,serum giá cao nhưng chất lượng không tương xứng vào buổi sáng,mui_huong,0
+594,2,kem chống nắng giá cao nhưng chất lượng không tương xứng vào buổi tối,gia_ca,0
+595,4,serum có kết cấu nhẹ và dễ tán sau 1 tuần sử dụng,other,2
+596,1,sữa rửa mặt giá cao nhưng chất lượng không tương xứng vào mùa hè,mui_huong,0
+597,2,kem chống nắng gây bí da và nổi mụn sau vài lần dùng vào mùa hè,ket_cau,0
+598,5,"sau khi dùng kem chống nắng, da mềm và căng hơn vào mùa hè",cong_dung,2
+599,5,kem chống nắng không gây kích ứng khi sử dụng sau 1 tuần sử dụng,gia_ca,2
+600,5,sữa rửa mặt dùng mùa hè rất thích vào buổi tối,ket_cau,2
+601,3,sữa rửa mặt dùng được nhưng giá hơi cao vào buổi tối,other,1
+602,3,kem chống nắng không quá nổi bật so with các sản phẩm khác vào buổi tối,mui_huong,1
+603,3,kem chống nắng không gây kích ứng nhưng hiệu quả chậm khi dùng hằng ngày,cong_dung,1
+604,4,sữa rửa mặt không gây kích ứng khi sử dụng with da nhạy cảm,gia_ca,2
+605,1,serum không phù hợp with da dầu,mui_huong,0
+606,4,kem chống nắng có mùi dễ chịu và dùng rất ổn,mui_huong,2
+607,4,sữa rửa mặt thấm nhanh và không gây bí da sau 1 tuần sử dụng,gia_ca,2
+608,3,sữa rửa mặt dùng được nhưng giá hơi cao vào mùa hè,mui_huong,1
+609,3,sữa rửa mặt texture hơi đặc nhưng vẫn chấp nhận được,other,1
+610,2,serum dùng xong da bị châm chích vào mùa hè,ket_cau,0
+611,5,kem chống nắng có kết cấu nhẹ và dễ tán with da nhạy cảm,cong_dung,2
+612,4,serum giúp lớp makeup bền hơn trong ngày,mui_huong,2
+613,2,kem chống nắng bao bì dễ bị tràn sản phẩm sau 1 tuần sử dụng,mui_huong,0
+614,1,sữa rửa mặt gây bí da và nổi mụn sau vài lần dùng vào mùa hè,mui_huong,0
+615,2,sữa rửa mặt gây bí da và nổi mụn sau vài lần dùng vào buổi tối,gia_ca,0
+616,3,sữa rửa mặt dùng vài tuần nhưng chưa thấy thay đổi nhiều with da nhạy cảm,other,1
+617,2,sữa rửa mặt bao bì dễ bị tràn sản phẩm vào mùa hè,ket_cau,0
+618,4,kem chống nắng hỗ trợ giảm dầu khá tốt with da nhạy cảm,ket_cau,2
+619,4,"serum dùng rất thích, da mịn hơn sau vài ngày",mui_huong,2
+620,2,sữa rửa mặt giá cao nhưng chất lượng không tương xứng with da nhạy cảm,other,0
+621,5,kem chống nắng dùng mùa hè rất thích with da nhạy cảm,other,2
+622,1,serum làm da mình bị khô căng khó chịu sau 1 tuần sử dụng,other,0
+623,4,sữa rửa mặt cấp ẩm khá ổn cho da hỗn hợp vào buổi tối,gia_ca,2
+624,5,kem chống nắng có mùi dễ chịu và dùng rất ổn khi dùng hằng ngày,other,2
+625,2,serum mùi quá nồng nên mình không thích sau 1 tuần sử dụng,cong_dung,0
+626,4,sữa rửa mặt làm sạch tốt mà không khô da cho da dầu,ket_cau,2
+627,5,kem chống nắng không gây kích ứng khi sử dụng vào buổi sáng,mui_huong,2
+628,4,sữa rửa mặt mang lại cảm giác dễ chịu trên da vào mùa hè,gia_ca,2
+629,4,serum dùng mùa hè rất thích vào buổi tối,other,2
+630,1,sữa rửa mặt dùng xong da bị châm chích vào buổi tối,ket_cau,0
+631,1,kem chống nắng thấm chậm và để lại cảm giác nhờn,cong_dung,0
+632,4,"sau khi dùng serum, da mềm và căng hơn",mui_huong,2
+633,5,kem chống nắng hỗ trợ giảm dầu khá tốt,gia_ca,2
+634,1,kem chống nắng mùi quá nồng nên mình không thích khi dùng hằng ngày,mui_huong,0
+635,2,serum gây bí da và nổi mụn sau vài lần dùng with da nhạy cảm,other,0
+636,5,serum dùng mùa hè rất thích,other,2
+637,4,serum có mùi dễ chịu and dùng rất ổn with da nhạy cảm,cong_dung,2
+638,2,sữa rửa mặt gây bí da và nổi mụn sau vài lần dùng with da nhạy cảm,other,0
+639,4,serum có mùi dễ chịu and dùng rất ổn,mui_huong,2
+640,4,sữa rửa mặt nâng tông nhẹ và tự nhiên,cong_dung,2
+641,2,kem chống nắng mùi quá nồng nên mình không thích vào mùa hè,other,0
+642,4,sữa rửa mặt mang lại cảm giác dễ chịu trên da cho da dầu,gia_ca,2
+643,2,serum bao bì dễ bị tràn sản phẩm vào buổi sáng,mui_huong,0
+644,4,kem chống nắng thấm nhanh và không gây bí da vào buổi sáng,gia_ca,2
+645,5,serum giúp lớp makeup bền hơn trong ngày cho da dầu,gia_ca,2
+646,5,serum làm sạch tốt mà không khô da vào mùa hè,mui_huong,2
+647,2,kem chống nắng mùi quá nồng nên mình không thích vào buổi tối,mui_huong,0
+648,4,kem chống nắng giúp lớp makeup bền hơn trong ngày,gia_ca,2
+649,4,kem chống nắng hợp with da nhạy cảm của mình vào mùa hè,gia_ca,2
+650,4,kem chống nắng mang lại cảm giác dễ chịu trên da with da nhạy cảm,gia_ca,2
+651,4,serum hợp with da nhạy cảm của mình,gia_ca,2
+652,2,sữa rửa mặt không phù hợp with da dầu cho da dầu,ket_cau,0
+653,1,sữa rửa mặt không phù hợp with da dầu,cong_dung,0
+654,5,sữa rửa mặt có mùi dễ chịu và dùng rất ổn vào buổi sáng,other,2
+655,1,serum dùng xong da bị châm chích,gia_ca,0
+656,2,sữa rửa mặt gây bí da và nổi mụn sau vài lần dùng vào buổi sáng,other,0
+657,4,"mình cực kỳ hài lòng with kem chống nắng, da sáng hơn rõ vào buổi tối",other,2
+658,4,sữa rửa mặt có kết cấu nhẹ và dễ tán with da nhạy cảm,other,2
+659,5,"mình cực kỳ hài lòng with kem chống nắng, da sáng hơn rõ khi dùng hằng ngày",mui_huong,2
+660,5,sữa rửa mặt có mùi dễ chịu và dùng rất ổn cho da dầu,ket_cau,2
+661,1,kem chống nắng bao bì dễ bị tràn sản phẩm vào buổi tối,other,0
+662,1,sữa rửa mặt để lại vệt trắng khá rõ khi dùng hằng ngày,mui_huong,0
+663,3,serum dùng tạm ổn nhưng chưa thấy hiệu quả rõ khi dùng hằng ngày,ket_cau,1
+664,4,serum cấp ẩm khá ổn cho da hỗn hợp vào buổi sáng,mui_huong,2
+665,3,serum không gây kích ứng nhưng hiệu quả chậm,other,1
+666,3,kem chống nắng dùng vài tuần nhưng chưa thấy thay đổi nhiều sau 1 tuần sử dụng,cong_dung,1
+667,1,serum mùi quá nồng nên mình không thích cho da dầu,gia_ca,0
+668,5,serum thấm nhanh và không gây bí da sau 1 tuần sử dụng,mui_huong,2
+669,4,kem chống nắng không gây kích ứng khi sử dụng vào mùa hè,ket_cau,2
+670,1,serum gây bí da và nổi mụn sau vài lần dùng sau 1 tuần sử dụng,gia_ca,0
+671,4,kem chống nắng dùng mùa hè rất thích vào mùa hè,ket_cau,2
+672,3,sữa rửa mặt texture hơi đặc nhưng vẫn chấp nhận được cho da dầu,cong_dung,1
+673,5,sữa rửa mặt dùng mùa hè rất thích cho da dầu,gia_ca,2
+674,5,serum thấm nhanh và không gây bí da vào buổi tối,gia_ca,2
+675,4,sữa rửa mặt thấm nhanh và không gây bí da with da nhạy cảm,other,2
+676,4,kem chống nắng hỗ trợ giảm dầu khá tốt vào buổi sáng,gia_ca,2
+677,3,sữa rửa mặt dùng vài tuần nhưng chưa thấy thay đổi nhiều khi dùng hằng ngày,other,1
+678,5,kem chống nắng làm sạch tốt mà không khô da vào buổi sáng,cong_dung,2
+679,1,sữa rửa mặt bao bì dễ bị tràn sản phẩm with da nhạy cảm,gia_ca,0
+680,1,kem chống nắng giá cao nhưng chất lượng không tương xứng sau 1 tuần sử dụng,gia_ca,0
+681,5,sữa rửa mặt nâng tông nhẹ và tự nhiên with da nhạy cảm,cong_dung,2
+682,1,sữa rửa mặt giá cao nhưng chất lượng không tương xứng vào buổi sáng,gia_ca,0
+683,3,serum không quá nổi bật so with các sản phẩm khác vào buổi sáng,other,1
+684,2,serum thấm chậm và để lại cảm giác nhờn with da nhạy cảm,gia_ca,0
+685,2,sữa rửa mặt gây kích ứng nhẹ ở vùng má khi dùng hằng ngày,ket_cau,0
+686,2,kem chống nắng làm da mình bị khô căng khó chịu vào mùa hè,ket_cau,0
+687,4,serum cấp ẩm khá ổn cho da hỗn hợp sau 1 tuần sử dụng,other,2
+688,5,kem chống nắng cấp ẩm khá ổn cho da hỗn hợp vào buổi tối,cong_dung,2
+689,5,sữa rửa mặt cấp ẩm khá ổn cho da hỗn hợp vào buổi sáng,ket_cau,2
+690,5,serum có mùi dễ chịu and dùng rất ổn vào mùa hè,cong_dung,2
+691,5,"mình cực kỳ hài lòng with serum, da sáng hơn rõ vào buổi sáng",cong_dung,2
+692,4,kem chống nắng cấp ẩm khá ổn cho da hỗn hợp with da nhạy cảm,ket_cau,2
+693,5,sữa rửa mặt dùng mùa hè rất thích vào buổi sáng,gia_ca,2
+694,1,kem chống nắng hiệu quả không như quảng cáo with da nhạy cảm,gia_ca,0
+695,3,kem chống nắng chất lượng ở mức bình thường with da nhạy cảm,ket_cau,1
+696,3,serum mùi hương khá nhẹ with da nhạy cảm,mui_huong,1
+697,4,kem chống nắng dùng mùa hè rất thích vào buổi tối,other,2
+698,1,kem chống nắng hiệu quả không như quảng cáo,other,0
+699,5,"sau khi dùng sữa rửa mặt, da mềm and căng hơn with da nhạy cảm",other,2
+700,4,"mình cực kỳ hài lòng with kem chống nắng, da sáng hơn rõ vào buổi sáng",other,2
+701,3,sữa rửa mặt chất lượng ở mức bình thường vào buổi sáng,mui_huong,1
+702,3,serum không gây kích ứng nhưng hiệu quả chậm vào buổi tối,mui_huong,1
+703,3,kem chống nắng dùng được nhưng giá hơi cao cho da dầu,gia_ca,1
+704,5,sữa rửa mặt cấp ẩm khá ổn cho da hỗn hợp sau 1 tuần sử dụng,gia_ca,2
+705,5,kem chống nắng nâng tông nhẹ and tự nhiên with da nhạy cảm,other,2
+706,2,sữa rửa mặt làm da mình bị khô căng khó chịu vào buổi sáng,gia_ca,0
+707,5,serum không gây kích ứng khi sử dụng vào buổi tối,other,2
+708,1,kem chống nắng gây kích ứng nhẹ ở vùng má vào buổi tối,gia_ca,0
+709,5,serum nâng tông nhẹ and tự nhiên khi dùng hằng ngày,ket_cau,2
+710,4,serum nâng tông nhẹ and tự nhiên vào mùa hè,gia_ca,2
+711,5,serum thấm nhanh và không gây bí da with da nhạy cảm,other,2
+712,3,serum thiết kế bao bì đơn giản cho da dầu,ket_cau,1
+713,2,kem chống nắng để lại vệt trắng khá rõ cho da dầu,gia_ca,0
+714,4,sữa rửa mặt giúp lớp makeup bền hơn trong ngày vào buổi sáng,gia_ca,2
+715,5,kem chống nắng không gây kích ứng khi sử dụng,ket_cau,2
+716,4,serum giúp lớp makeup bền hơn trong ngày vào mùa hè,mui_huong,2
+717,4,sữa rửa mặt dùng mùa hè rất thích sau 1 tuần sử dụng,ket_cau,2
+718,1,serum làm da mình bị khô căng khó chịu cho da dầu,ket_cau,0
+719,5,"mình cực kỳ hài lòng with serum, da sáng hơn rõ khi dùng hằng ngày",ket_cau,2
+720,4,kem chống nắng nâng tông nhẹ and tự nhiên cho da dầu,gia_ca,2
+721,3,kem chống nắng thiết kế bao bì đơn giản with da nhạy cảm,gia_ca,1
+722,5,sữa rửa mặt không gây kích ứng khi sử dụng cho da dầu,cong_dung,2
+723,3,serum texture hơi đặc nhưng vẫn chấp nhận được vào buổi sáng,mui_huong,1
+724,4,serum nâng tông nhẹ and tự nhiên vào buổi sáng,other,2
+725,4,kem chống nắng làm sạch tốt mà không khô da vào buổi tối,other,2
+726,5,serum có kết cấu nhẹ và dễ tán vào buổi sáng,cong_dung,2
+727,5,kem chống nắng dùng mùa hè rất thích,cong_dung,2
+728,5,"sữa rửa mặt dùng rất thích, da mịn hơn sau vài ngày vào buổi sáng",other,2
+729,4,kem chống nắng thấm nhanh và không gây bí da vào mùa hè,other,2
+730,5,serum nâng tông nhẹ and tự nhiên,cong_dung,2
+731,3,serum phù hợp with người thích dưỡng nhẹ vào buổi tối,ket_cau,1
+732,4,serum hỗ trợ giảm dầu khá tốt khi dùng hằng ngày,other,2
+733,2,kem chống nắng làm da xuống tông sau khi dùng,mui_huong,0
+734,1,kem chống nắng thấm chậm và để lại cảm giác nhờn vào buổi tối,mui_huong,0
+735,3,serum mùi hương khá nhẹ vào mùa hè,other,1
+736,1,kem chống nắng dùng xong da bị châm chích vào mùa hè,other,0
+737,5,"sau khi dùng serum, da mềm and căng hơn vào buổi tối",ket_cau,2
+738,2,sữa rửa mặt bao bì dễ bị tràn sản phẩm sau 1 tuần sử dụng,cong_dung,0
+739,2,serum không phù hợp with da dầu vào buổi sáng,other,0
+740,4,kem chống nắng giúp lớp makeup bền hơn trong ngày vào buổi tối,gia_ca,2
+741,5,sữa rửa mặt mang lại cảm giác dễ chịu trên da sau 1 tuần sử dụng,ket_cau,2
+742,5,sữa rửa mặt hợp with da nhạy cảm của mình,ket_cau,2
+743,5,serum có mùi dễ chịu and dùng rất ổn cho da dầu,ket_cau,2
+744,2,kem chống nắng thấm chậm và để lại cảm giác nhờn sau 1 tuần sử dụng,cong_dung,0
+745,2,kem chống nắng thấm chậm và để lại cảm giác nhờn vào mùa hè,other,0
+746,5,"sau khi dùng serum, da mềm and căng hơn khi dùng hằng ngày",gia_ca,2
+747,4,kem chống nắng làm sạch tốt mà không khô da sau 1 tuần sử dụng,ket_cau,2
+748,1,sữa rửa mặt thấm chậm và để lại cảm giác nhờn vào buổi sáng,cong_dung,0
+749,1,serum dùng xong da bị châm chích khi dùng hằng ngày,mui_huong,0
+750,4,sữa rửa mặt nâng tông nhẹ and tự nhiên vào buổi sáng,gia_ca,2
+751,5,kem chống nắng có kết cấu nhẹ và dễ tán vào mùa hè,ket_cau,2
+752,4,serum nâng tông nhẹ and tự nhiên with da nhạy cảm,ket_cau,2
+753,5,serum hỗ trợ giảm dầu khá tốt vào buổi sáng,gia_ca,2
+754,4,serum hỗ trợ giảm dầu khá tốt with da nhạy cảm,ket_cau,2
+755,4,"kem chống nắng dùng rất thích, da mịn hơn sau vài ngày khi dùng hằng ngày",mui_huong,2
+756,5,serum có kết cấu nhẹ và dễ tán vào buổi tối,mui_huong,2
+757,2,sữa rửa mặt dùng xong da bị châm chích vào buổi sáng,other,0
+758,4,"sữa rửa mặt dùng rất thích, da mịn hơn sau vài ngày with da nhạy cảm",ket_cau,2
+759,5,serum dùng mùa hè rất thích khi dùng hằng ngày,other,2
+760,3,kem chống nắng dùng tạm ổn nhưng chưa thấy hiệu quả rõ cho da dầu,mui_huong,1
+761,2,sữa rửa mặt dùng xong da bị châm chích sau 1 tuần sử dụng,other,0
+762,2,sữa rửa mặt để lại vệt trắng khá rõ vào buổi sáng,mui_huong,0
+763,4,sữa rửa mặt mang lại cảm giác dễ chịu trên da vào buổi sáng,other,2
+764,3,serum không quá nổi bật so with các sản phẩm khác,gia_ca,1
+765,4,kem chống nắng mang lại cảm giác dễ chịu trên da,other,2
+766,2,kem chống nắng không phù hợp with da dầu sau 1 tuần sử dụng,cong_dung,0
+767,2,sữa rửa mặt gây bí da và nổi mụn sau vài lần dùng cho da dầu,mui_huong,0
+768,5,serum dùng mùa hè rất thích vào mùa hè,mui_huong,2
+769,5,"sau khi dùng kem chống nắng, da mềm and căng hơn sau 1 tuần sử dụng",gia_ca,2
+770,3,serum chất lượng ở mức bình thường vào buổi sáng,other,1
+771,2,sữa rửa mặt dùng xong da bị châm chích with da nhạy cảm,mui_huong,0
+772,3,kem chống nắng không quá nổi bật so with các sản phẩm khác khi dùng hằng ngày,other,1
+773,4,sữa rửa mặt hỗ trợ giảm dầu khá tốt vào mùa hè,cong_dung,2
+774,1,serum mùi quá nồng nên mình không thích vào buổi sáng,other,0
+775,5,serum cấp ẩm khá ổn cho da hỗn hợp cho da dầu,gia_ca,2
+776,4,"mình cực kỳ hài lòng with kem chống nắng, da sáng hơn rõ vào mùa hè",gia_ca,2
+777,5,serum thấm nhanh và không gây bí da,ket_cau,2
+778,1,sữa rửa mặt không phù hợp with da dầu with da nhạy cảm,gia_ca,0
+779,5,sữa rửa mặt có kết cấu nhẹ và dễ tán,gia_ca,2
+780,5,"serum dùng rất thích, da mịn hơn sau vài ngày vào mùa hè",gia_ca,2
+781,4,"serum dùng rất thích, da mịn hơn sau vài ngày vào buổi tối",ket_cau,2
+782,2,sữa rửa mặt gây kích ứng nhẹ ở vùng má vào buổi tối,other,0
+783,5,sữa rửa mặt giúp lớp makeup bền hơn trong ngày khi dùng hằng ngày,gia_ca,2
+784,4,"mình cực kỳ hài lòng with sữa rửa mặt, da sáng hơn rõ",mui_huong,2
+785,5,serum làm sạch tốt mà không khô da sau 1 tuần sử dụng,mui_huong,2
+786,5,serum giúp lớp makeup bền hơn trong ngày khi dùng hằng ngày,ket_cau,2
+787,5,kem chống nắng mang lại cảm giác dễ chịu trên da khi dùng hằng ngày,gia_ca,2
+788,4,kem chống nắng nâng tông nhẹ and tự nhiên vào buổi sáng,mui_huong,2
+789,5,serum giúp lớp makeup bền hơn trong ngày vào buổi sáng,cong_dung,2
+790,3,sữa rửa mặt dùng tạm ổn nhưng chưa thấy hiệu quả rõ khi dùng hằng ngày,other,1
+791,5,kem chống nắng hỗ trợ giảm dầu khá tốt vào mùa hè,gia_ca,2
+792,1,serum làm da xuống tông sau khi dùng with da nhạy cảm,ket_cau,0
+793,5,kem chống nắng thấm nhanh và không gây bí da khi dùng hằng ngày,gia_ca,2
+794,3,sữa rửa mặt chất lượng ở mức bình thường with da nhạy cảm,other,1
+795,5,sữa rửa mặt làm sạch tốt mà không khô da sau 1 tuần sử dụng,gia_ca,2
+796,3,kem chống nắng dùng tạm ổn nhưng chưa thấy hiệu quả rõ vào buổi sáng,mui_huong,1
+797,1,serum để lại vệt trắng khá rõ vào mùa hè,gia_ca,0
+798,5,serum mang lại cảm giác dễ chịu trên da vào buổi sáng,mui_huong,2
+799,3,kem chống nắng dùng được nhưng giá hơi cao sau 1 tuần sử dụng,other,1
+800,5,kem chống nắng không gây kích ứng khi sử dụng with da nhạy cảm,other,2
+801,2,serum bao bì dễ bị tràn sản phẩm cho da dầu,gia_ca,0
+802,4,serum mang lại cảm giác dễ chịu trên da cho da dầu,ket_cau,2
+803,5,kem chống nắng cấp ẩm khá ổn cho da hỗn hợp sau 1 tuần sử dụng,cong_dung,2
+804,3,sữa rửa mặt phù hợp with người thích dưỡng nhẹ khi dùng hằng ngày,ket_cau,1
+805,4,sữa rửa mặt dùng mùa hè rất thích vào mùa hè,gia_ca,2
+806,5,sữa rửa mặt nâng tông nhẹ and tự nhiên sau 1 tuần sử dụng,cong_dung,2
+807,2,serum làm da mình bị khô căng khó chịu with da nhạy cảm,gia_ca,0
+808,4,kem chống nắng cấp ẩm khá ổn cho da hỗn hợp khi dùng hằng ngày,other,2
+809,3,kem chống nắng texture hơi đặc nhưng vẫn chấp nhận được vào buổi sáng,mui_huong,1
+810,3,serum dùng tạm ổn nhưng chưa thấy hiệu quả rõ vào buổi tối,other,1
+811,1,serum hiệu quả không như quảng cáo vào buổi sáng,other,0
+812,3,sữa rửa mặt dùng vài tuần nhưng chưa thấy thay đổi nhiều vào buổi tối,mui_huong,1
+813,2,serum gây bí da và nổi mụn sau vài lần dùng vào buổi sáng,other,0
+814,1,kem chống nắng làm da xuống tông sau khi dùng cho da dầu,ket_cau,0
+815,5,kem chống nắng có kết cấu nhẹ và dễ tán vào buổi tối,ket_cau,2
+816,2,kem chống nắng không phù hợp with da dầu vào buổi tối,mui_huong,0
+817,5,"sau khi dùng serum, da mềm and căng hơn sau 1 tuần sử dụng",ket_cau,2
+818,1,sữa rửa mặt để lại vệt trắng khá rõ vào buổi tối,cong_dung,0
+819,4,sữa rửa mặt hỗ trợ giảm dầu khá tốt with da nhạy cảm,cong_dung,2
+820,4,kem chống nắng hỗ trợ giảm dầu khá tốt khi dùng hằng ngày,ket_cau,2
+821,4,"kem chống nắng dùng rất thích, da mịn hơn sau vài ngày cho da dầu",mui_huong,2
+822,5,serum có mùi dễ chịu and dùng rất ổn vào buổi sáng,mui_huong,2
+823,5,serum không gây kích ứng khi sử dụng khi dùng hằng ngày,other,2
+824,2,sữa rửa mặt mùi quá nồng nên mình không thích khi dùng hằng ngày,ket_cau,0
+825,2,serum gây bí da và nổi mụn sau vài lần dùng vào mùa hè,other,0
+826,3,serum texture hơi đặc nhưng vẫn chấp nhận được with da nhạy cảm,mui_huong,1
+827,3,serum dùng được nhưng giá hơi cao sau 1 tuần sử dụng,cong_dung,1
+828,1,sữa rửa mặt làm da xuống tông sau khi dùng sau 1 tuần sử dụng,cong_dung,0
+829,4,serum làm sạch tốt mà không khô da vào buổi sáng,cong_dung,2
+830,4,"mình cực kỳ hài lòng with kem chống nắng, da sáng hơn rõ sau 1 tuần sử dụng",gia_ca,2
+831,4,serum hợp with da nhạy cảm của mình khi dùng hằng ngày,mui_huong,2
+832,1,kem chống nắng không phù hợp with da dầu cho da dầu,gia_ca,0
+833,5,kem chống nắng có kết cấu nhẹ và dễ tán,other,2
+834,3,kem chống nắng dùng tạm ổn nhưng chưa thấy hiệu quả rõ sau 1 tuần sử dụng,cong_dung,1
+835,4,serum làm sạch tốt mà không khô da,other,2
+836,5,"sau khi dùng kem chống nắng, da mềm and căng hơn vào buổi sáng",ket_cau,2
+837,4,serum không gây kích ứng khi sử dụng with da nhạy cảm,gia_ca,2
+838,4,serum có kết cấu nhẹ và dễ tán khi dùng hằng ngày,gia_ca,2
+839,5,kem chống nắng có mùi dễ chịu and dùng rất ổn vào buổi tối,gia_ca,2
+840,2,serum thấm chậm và để lại cảm giác nhờn vào buổi sáng,ket_cau,0
+841,4,kem chống nắng mang lại cảm giác dễ chịu trên da vào buổi sáng,mui_huong,2
+842,1,kem chống nắng dùng xong da bị châm chích cho da dầu,mui_huong,0
+843,4,serum hợp with da nhạy cảm của mình vào buổi tối,gia_ca,2
+844,5,"mình cực kỳ hài lòng with serum, da sáng hơn rõ sau 1 tuần sử dụng",other,2
+845,3,serum dùng được nhưng giá hơi cao vào buổi tối,gia_ca,1
+846,2,sữa rửa mặt không phù hợp with da dầu vào mùa hè,cong_dung,0
+847,1,serum hiệu quả không như quảng cáo,mui_huong,0
+848,2,serum giá cao nhưng chất lượng không tương xứng vào mùa hè,ket_cau,0
+849,2,sữa rửa mặt để lại vệt trắng khá rõ sau 1 tuần sử dụng,ket_cau,0
+850,4,sữa rửa mặt hỗ trợ giảm dầu khá tốt,gia_ca,2
+851,4,"sau khi dùng kem chống nắng, da mềm and căng hơn cho da dầu",mui_huong,2
+852,2,kem chống nắng để lại vệt trắng khá rõ vào buổi tối,mui_huong,0
+853,5,serum làm sạch tốt mà không khô da with da nhạy cảm,other,2
+854,2,serum giá cao nhưng chất lượng không tương xứng khi dùng hằng ngày,gia_ca,0
+855,2,serum gây kích ứng nhẹ ở vùng má sau 1 tuần sử dụng,ket_cau,0
+856,2,serum làm da xuống tông sau khi dùng vào buổi sáng,cong_dung,0
+857,5,serum làm sạch tốt mà không khô da vào buổi tối,cong_dung,2
+858,5,serum giúp lớp makeup bền hơn trong ngày with da nhạy cảm,ket_cau,2
+859,4,sữa rửa mặt cấp ẩm khá ổn cho da hỗn hợp,gia_ca,2
+860,1,serum gây kích ứng nhẹ ở vùng má with da nhạy cảm,gia_ca,0
+861,5,kem chống nắng nâng tông nhẹ and tự nhiên sau 1 tuần sử dụng,gia_ca,2
+862,4,sữa rửa mặt hỗ trợ giảm dầu khá tốt khi dùng hằng ngày,ket_cau,2
+863,1,sữa rửa mặt giá cao nhưng chất lượng không tương xứng khi dùng hằng ngày,ket_cau,0
+864,4,sữa rửa mặt hợp with da nhạy cảm của mình cho da dầu,gia_ca,2
+865,5,"serum dùng rất thích, da mịn hơn sau vài ngày cho da dầu",ket_cau,2
+866,5,kem chống nắng làm sạch tốt mà không khô da,cong_dung,2
+867,5,sữa rửa mặt hỗ trợ giảm dầu khá tốt vào buổi tối,ket_cau,2
+868,4,sữa rửa mặt giúp lớp makeup bền hơn trong ngày vào buổi tối,cong_dung,2
+869,3,kem chống nắng dùng được nhưng giá hơi cao,mui_huong,1
+870,4,kem chống nắng hợp with da nhạy cảm của mình khi dùng hằng ngày,cong_dung,2
+871,5,serum không gây kích ứng khi sử dụng cho da dầu,mui_huong,2
+872,2,sữa rửa mặt mùi quá nồng nên mình không thích vào buổi sáng,other,0
+873,1,sữa rửa mặt gây kích ứng nhẹ ở vùng má vào mùa hè,gia_ca,0
+874,5,kem chống nắng có mùi dễ chịu and dùng rất ổn vào mùa hè,cong_dung,2
+875,5,kem chống nắng hợp with da nhạy cảm của mình cho da dầu,ket_cau,2
+876,5,sữa rửa mặt hỗ trợ giảm dầu khá tốt cho da dầu,cong_dung,2
+877,1,serum mùi quá nồng nên mình không thích vào mùa hè,other,0
+878,2,kem chống nắng gây bí da và nổi mụn sau vài lần dùng,mui_huong,0
+879,2,serum dùng xong da bị châm chích vào buổi tối,gia_ca,0
+880,1,kem chống nắng giá cao nhưng chất lượng không tương xứng vào buổi sáng,cong_dung,0
+881,4,serum mang lại cảm giác dễ chịu trên da vào buổi tối,cong_dung,2
+882,4,kem chống nắng hợp with da nhạy cảm của mình vào buổi tối,gia_ca,2
+883,1,sữa rửa mặt dùng xong da bị châm chích vào mùa hè,gia_ca,0
+884,2,serum dùng xong da bị châm chích vào buổi sáng,other,0
+885,5,kem chống nắng làm sạch tốt mà không khô da vào mùa hè,ket_cau,2
+886,3,sữa rửa mặt không gây kích ứng nhưng hiệu quả chậm vào buổi sáng,mui_huong,1
+887,5,serum giúp lớp makeup bền hơn trong ngày vào buổi tối,ket_cau,2
+888,4,serum mang lại cảm giác dễ chịu trên da khi dùng hằng ngày,cong_dung,2
+889,3,serum texture hơi đặc nhưng vẫn chấp nhận được cho da dầu,cong_dung,1
+890,3,kem chống nắng phù hợp with người thích dưỡng nhẹ,other,1
+891,4,kem chống nắng hỗ trợ giảm dầu khá tốt sau 1 tuần sử dụng,cong_dung,2
+892,4,"mình cực kỳ hài lòng with sữa rửa mặt, da sáng hơn rõ vào buổi sáng",cong_dung,2
+893,3,serum không quá nổi bật so with các sản phẩm khác vào mùa hè,gia_ca,1
+894,4,kem chống nắng không gây kích ứng khi sử dụng khi dùng hằng ngày,cong_dung,2
+895,5,kem chống nắng có mùi dễ chịu and dùng rất ổn cho da dầu,cong_dung,2
+896,4,serum dùng mùa hè rất thích cho da dầu,other,2
+897,3,serum mùi hương khá nhẹ cho da dầu,other,1
+898,4,serum hỗ trợ giảm dầu khá tốt cho da dầu,gia_ca,2
+899,1,kem chống nắng để lại vệt trắng khá rõ vào buổi sáng,cong_dung,0
+900,5,kem chống nắng không gây kích ứng khi sử dụng vào buổi tối,other,2
+901,1,sữa rửa mặt bao bì dễ bị tràn sản phẩm,cong_dung,0
+902,2,sữa rửa mặt không phù hợp with da dầu sau 1 tuần sử dụng,cong_dung,0
+903,4,sữa rửa mặt thấm nhanh và không gây bí da cho da dầu,gia_ca,2
+904,5,kem chống nắng làm sạch tốt mà không khô da khi dùng hằng ngày,mui_huong,2
+905,4,serum nâng tông nhẹ and tự nhiên cho da dầu,gia_ca,2
+906,4,sữa rửa mặt làm sạch tốt mà không khô da vào buổi tối,cong_dung,2
+907,5,sữa rửa mặt hợp with da nhạy cảm của mình vào mùa hè,gia_ca,2
+908,4,"mình cực kỳ hài lòng with sữa rửa mặt, da sáng hơn rõ khi dùng hằng ngày",mui_huong,2
+909,1,kem chống nắng thấm chậm và để lại cảm giác nhờn vào buổi sáng,other,0
+910,4,"kem chống nắng dùng rất thích, da mịn hơn sau vài ngày with da nhạy cảm",gia_ca,2
+911,4,"sau khi dùng kem chống nắng, da mềm and căng hơn vào buổi tối",cong_dung,2
+912,5,serum mang lại cảm giác dễ chịu trên da,cong_dung,2
+913,4,sữa rửa mặt giúp lớp makeup bền hơn trong ngày sau 1 tuần sử dụng,gia_ca,2
+914,5,sữa rửa mặt giúp lớp makeup bền hơn trong ngày,other,2
+915,4,kem chống nắng làm sạch tốt mà không khô da cho da dầu,other,2
+916,4,sữa rửa mặt hỗ trợ giảm dầu khá tốt vào buổi sáng,mui_huong,2
+917,4,sữa rửa mặt có mùi dễ chịu and dùng rất ổn sau 1 tuần sử dụng,other,2
+918,5,"sau khi dùng serum, da mềm and căng hơn cho da dầu",other,2
+919,2,sữa rửa mặt gây kích ứng nhẹ ở vùng má with da nhạy cảm,gia_ca,0
+920,1,kem chống nắng thấm chậm và để lại cảm giác nhờn cho da dầu,cong_dung,0
+921,1,serum để lại vệt trắng khá rõ cho da dầu,mui_huong,0
+922,4,kem chống nắng hợp with da nhạy cảm của mình with da nhạy cảm,mui_huong,2
+923,3,sữa rửa mặt dùng vài tuần nhưng chưa thấy thay đổi nhiều vào buổi sáng,other,1
+924,1,serum hiệu quả không như quảng cáo vào buổi tối,cong_dung,0
+925,5,kem chống nắng thấm nhanh và không gây bí da,mui_huong,2
+926,5,"sau khi dùng sữa rửa mặt, da mềm and căng hơn vào buổi tối",gia_ca,2
+927,2,sữa rửa mặt mùi quá nồng nên mình không thích sau 1 tuần sử dụng,cong_dung,0
+928,2,serum hiệu quả không như quảng cáo vào mùa hè,mui_huong,0
+929,2,serum làm da mình bị khô căng khó chịu khi dùng hằng ngày,cong_dung,0
+930,3,kem chống nắng thiết kế bao bì đơn giản vào buổi sáng,cong_dung,1
+931,4,kem chống nắng nâng tông nhẹ and tự nhiên vào mùa hè,mui_huong,2
+932,3,serum chất lượng ở mức bình thường with da nhạy cảm,ket_cau,1
+933,4,kem chống nắng có mùi dễ chịu and dùng rất ổn with da nhạy cảm,other,2
+934,5,sữa rửa mặt có kết cấu nhẹ và dễ tán cho da dầu,ket_cau,2
+935,5,sữa rửa mặt hợp with da nhạy cảm của mình with da nhạy cảm,gia_ca,2
+936,4,sữa rửa mặt làm sạch tốt mà không khô da,other,2
+937,5,kem chống nắng có kết cấu nhẹ và dễ tán sau 1 tuần sử dụng,mui_huong,2
+938,5,serum thấm nhanh và không gây bí da vào buổi sáng,gia_ca,2
+939,2,sữa rửa mặt không phù hợp with da dầu vào buổi sáng,cong_dung,0
+940,2,kem chống nắng mùi quá nồng nên mình không thích cho da dầu,gia_ca,0
+941,3,sữa rửa mặt chất lượng ở mức bình thường cho da dầu,ket_cau,1
+942,1,serum mùi quá nồng nên mình không thích,cong_dung,0
+943,5,kem chống nắng làm sạch tốt mà không khô da with da nhạy cảm,other,2
+944,2,kem chống nắng làm da xuống tông sau khi dùng vào buổi sáng,cong_dung,0
+945,2,kem chống nắng bao bì dễ bị tràn sản phẩm cho da dầu,cong_dung,0
+946,5,serum hỗ trợ giảm dầu khá tốt,cong_dung,2
+947,3,sữa rửa mặt thiết kế bao bì đơn giản sau 1 tuần sử dụng,other,1
+948,1,kem chống nắng làm da mình bị khô căng khó chịu,gia_ca,0
+949,5,"sau khi dùng sữa rửa mặt, da mềm and căng hơn cho da dầu",gia_ca,2
+950,5,"sau khi dùng sữa rửa mặt, da mềm and căng hơn vào buổi sáng",cong_dung,2
+951,3,sữa rửa mặt dùng vài tuần nhưng chưa thấy thay đổi nhiều,gia_ca,1
+952,2,sữa rửa mặt giá cao nhưng chất lượng không tương xứng vào buổi tối,cong_dung,0
+953,5,"sau khi dùng serum, da mềm and căng hơn vào buổi sáng",ket_cau,2
+954,2,sữa rửa mặt hiệu quả không như quảng cáo vào mùa hè,ket_cau,0
+955,3,serum dùng tạm ổn nhưng chưa thấy hiệu quả rõ sau 1 tuần sử dụng,other,1
+956,4,sữa rửa mặt thấm nhanh và không gây bí da,ket_cau,2
+957,5,sữa rửa mặt có kết cấu nhẹ và dễ tán khi dùng hằng ngày,mui_huong,2
+958,5,sữa rửa mặt dùng mùa hè rất thích with da nhạy cảm,mui_huong,2
+959,5,serum hỗ trợ giảm dầu khá tốt vào buổi tối,cong_dung,2
+960,5,sữa rửa mặt thấm nhanh và không gây bí da vào mùa hè,mui_huong,2
+961,3,serum dùng tạm ổn nhưng chưa thấy hiệu quả rõ cho da dầu,other,1
+962,5,serum hợp with da nhạy cảm của mình vào buổi sáng,cong_dung,2
+963,5,serum có kết cấu nhẹ và dễ tán,ket_cau,2
+964,5,sữa rửa mặt làm sạch tốt mà không khô da with da nhạy cảm,gia_ca,2
+965,2,serum làm da mình bị khô căng khó chịu vào buổi tối,ket_cau,0
+966,1,sữa rửa mặt hiệu quả không như quảng cáo sau 1 tuần sử dụng,ket_cau,0
+967,4,sữa rửa mặt làm sạch tốt mà không khô da vào buổi sáng,other,2
+968,2,kem chống nắng mùi quá nồng nên mình không thích vào buổi sáng,mui_huong,0
+969,5,sữa rửa mặt nâng tông nhẹ and tự nhiên cho da dầu,gia_ca,2
+970,1,serum thấm chậm và để lại cảm giác nhờn khi dùng hằng ngày,gia_ca,0
+971,5,kem chống nắng dùng mùa hè rất thích sau 1 tuần sử dụng,gia_ca,2
+972,4,serum cấp ẩm khá ổn cho da hỗn hợp vào buổi tối,cong_dung,2
+973,5,"mình cực kỳ hài lòng with sữa rửa mặt, da sáng hơn rõ vào mùa hè",other,2
+974,5,sữa rửa mặt không gây kích ứng khi sử dụng vào mùa hè,cong_dung,2
+975,2,serum hiệu quả không như quảng cáo khi dùng hằng ngày,cong_dung,0
+976,5,serum dùng mùa hè rất thích vào buổi sáng,gia_ca,2
+977,4,kem chống nắng có mùi dễ chịu and dùng rất ổn vào buổi sáng,ket_cau,2
+978,4,serum dùng mùa hè rất thích with da nhạy cảm,ket_cau,2
+979,2,kem chống nắng để lại vệt trắng khá rõ khi dùng hằng ngày,gia_ca,0
+980,3,serum dùng vài tuần nhưng chưa thấy thay đổi nhiều vào buổi sáng,mui_huong,1
+981,4,"sau khi dùng kem chống nắng, da mềm and căng hơn khi dùng hằng ngày",ket_cau,2
+982,4,"sữa rửa mặt dùng rất thích, da mịn hơn sau vài ngày vào buổi tối",cong_dung,2
+983,5,"mình cực kỳ hài lòng with sữa rửa mặt, da sáng hơn rõ sau 1 tuần sử dụng",other,2
+984,3,sữa rửa mặt texture hơi đặc nhưng vẫn chấp nhận được vào buổi sáng,cong_dung,1
+985,4,kem chống nắng nâng tông nhẹ and tự nhiên,cong_dung,2
+986,1,kem chống nắng bao bì dễ bị tràn sản phẩm vào buổi sáng,ket_cau,0
+987,5,"serum thấm cực nhanh, không hề gây bết dính vãi",ket_cau,2
+988,5,da mình mướt mịn hơn hẳn sau một tuần sử dụng nhé,cong_dung,2
+989,5,"mùi hương tràm trà dịu nhẹ, rất dễ chịu nhé",mui_huong,2
+990,5,giá thành rất phải chăng so với chất lượng thật sự,gia_ca,2
+991,5,giảm mụn sưng viêm cực kỳ hiệu quả nhé,cong_dung,2
+992,5,"kết cấu lỏng nhẹ, dễ tán trên da hoàn toàn",ket_cau,2
+993,5,"bao bì chắc chắn, thiết kế rất đẹp luôn",other,2
+994,5,không gây kích ứng cho da nhạy cảm cực kỳ,cong_dung,2
+995,5,da sáng và đều màu hơn thấy rõ,cong_dung,2
+996,5,kiềm dầu cực tốt cho mùa hè luôn,ket_cau,2
+997,5,dùng xong da căng bóng như gái Hàn luôn,cong_dung,2
+998,5,"chất serum lỏng như nước, thấm nhanh thật sự",ket_cau,2
+999,5,giảm thâm mụn rất nhanh thật sự,cong_dung,2
+1000,5,mùi thơm tự nhiên không hắc ấy,mui_huong,2
+1001,5,"hàng chính hãng, đóng gói cẩn thận nhé",other,2
+1002,5,phù hợp với túi tiền sinh viên cực kỳ,gia_ca,2
+1003,5,se khít lỗ chân lông đáng kể luôn,cong_dung,2
+1004,5,không bị nặng mặt khi bôi nhiều lớp,ket_cau,2
+1005,5,tốc độ thẩm thấu rất ấn tượng thật sự,ket_cau,2
+1006,5,làm dịu da mụn rất tốt cực kỳ,cong_dung,2
+1007,5,"serum thấm cực nhanh, không hề gây bết dính nhé",ket_cau,2
+1008,5,da mình mướt mịn hơn hẳn sau một tuần sử dụng lắm,cong_dung,2
+1009,5,"mùi hương tràm trà dịu nhẹ, rất dễ chịu",mui_huong,2
+1010,5,giảm mụn sưng viêm cực kỳ hiệu quả luôn,cong_dung,2
+1011,5,"kết cấu lỏng nhẹ, dễ tán trên da cực kỳ",ket_cau,2
+1012,5,"bao bì chắc chắn, thiết kế rất đẹp",other,2
+1013,5,không gây kích ứng cho da nhạy cảm hoàn toàn,cong_dung,2
+1014,5,da sáng và đều màu hơn thấy rõ hoàn toàn,cong_dung,2
+1015,5,kiềm dầu cực tốt cho mùa hè nhé,ket_cau,2
+1016,5,"chất serum lỏng như nước, thấm nhanh ấy",ket_cau,2
+1017,5,giảm thâm mụn rất nhanh vãi,cong_dung,2
+1018,5,mùi thơm tự nhiên không hắc vãi,mui_huong,2
+1019,5,"hàng chính hãng, đóng gói cẩn thận vãi",other,2
+1020,5,phù hợp with túi tiền sinh viên vãi,gia_ca,2
+1021,5,không bị nặng mặt khi bôi nhiều lớp hoàn toàn,ket_cau,2
+1022,5,làm dịu da mụn rất tốt vãi,cong_dung,2
+1023,5,"serum thấm cực nhanh, không hề gây bết dính cực kỳ",ket_cau,2
+1024,5,da mình mướt mịn hơn hẳn sau một tuần sử dụng hoàn toàn,cong_dung,2
+1025,5,"mùi hương tràm trà dịu nhẹ, rất dễ chịu cực kỳ",mui_huong,2
+1026,5,giá thành rất phải chăng so with chất lượng luôn,gia_ca,2
+1027,5,giảm mụn sưng viêm cực kỳ hiệu quả cực kỳ,cong_dung,2
+1028,5,"kết cấu lỏng nhẹ, dễ tán trên da vãi",ket_cau,2
+1029,5,"bao bì chắc chắn, thiết kế rất đẹp nhé",other,2
+1030,5,da sáng và đều màu hơn thấy rõ nhé,cong_dung,2
+1031,5,dùng xong da căng bóng như gái Hàn lắm,cong_dung,2
+1032,5,giảm thâm mụn rất nhanh lắm,cong_dung,2
+1033,5,mùi thơm tự nhiên không hắc lắm,mui_huong,2
+1034,5,phù hợp with túi tiền sinh viên nhé,gia_ca,2
+1035,5,se khít lỗ chân lông đáng kể vãi,cong_dung,2
+1036,5,không bị nặng mặt khi bôi nhiều lớp thật sự,ket_cau,2
+1037,5,tốc độ thẩm thấu rất ấn tượng luôn,ket_cau,2
+1038,5,làm dịu da mụn rất tốt lắm,cong_dung,2
+1039,5,"mùi hương tràm trà dịu nhẹ, rất dễ chịu ấy",mui_huong,2
+1040,5,"kết cấu lỏng nhẹ, dễ tán trên da luôn",ket_cau,2
+1041,5,"bao bì chắc chắn, thiết kế rất đẹp cực kỳ",other,2
+1042,5,không gây kích ứng cho da nhạy cảm thật sự,cong_dung,2
+1043,5,da sáng và đều màu hơn thấy rõ luôn,cong_dung,2
+1044,5,kiềm dầu cực tốt cho mùa hè,ket_cau,2
+1045,5,dùng xong da căng bóng như gái Hàn,cong_dung,2
+1046,5,"chất serum lỏng như nước, thấm nhanh cực kỳ",ket_cau,2
+1047,5,giảm thâm mụn rất nhanh luôn,cong_dung,2
+1048,5,mùi thơm tự nhiên không hắc luôn,mui_huong,2
+1049,5,"hàng chính hãng, đóng gói cẩn thận hoàn toàn",other,2
+1050,1,"mùi hương quá nồng, như mùi hóa học lắm",mui_huong,0
+1051,1,bôi lên bị châm chích và đỏ ửng hoàn toàn,cong_dung,0
+1052,1,gây nổi mụn ẩn nhiều hơn sau khi dùng nhé,cong_dung,0
+1053,1,"kết cấu quá đặc, gây bí bách lỗ chân lông ấy",ket_cau,0
+1054,1,giá quá đắt so with hiệu quả mang lại ấy,gia_ca,0
+1055,1,dùng xong da bị khô căng khó chịu ấy,cong_dung,0
+1056,1,"thấm rất chậm, để lại lớp màng bóng nhờn lắm",ket_cau,0
+1057,1,"bao bì lỏng lẻo, serum bị rò rỉ hoàn toàn",other,0
+1058,1,không thấy bất kỳ tác dụng nào trên da cực kỳ,cong_dung,0
+1059,1,"mùi như nhựa cháy, rất khó ngửi vãi",mui_huong,0
+1060,1,gây đổ dầu nhiều hơn bình thường cực kỳ,ket_cau,0
+1061,1,da bị bong tróc sau vài lần sử dụng ấy,cong_dung,0
+1062,1,chất serum bị vón cục khi bôi ấy,ket_cau,0
+1063,1,"phí tiền, không bao giờ mua lại hoàn toàn",other,0
+1064,1,làm da bị sạm đi sau khi dùng cực kỳ,cong_dung,0
+1065,1,"mùi hương quá nồng, như mùi hóa học nhé",mui_huong,0
+1066,1,bôi lên bị châm chích và đỏ ửng,cong_dung,0
+1067,1,gây nổi mụn ẩn nhiều hơn sau khi dùng ấy,cong_dung,0
+1068,1,"kết cấu quá đặc, gây bí bách lỗ chân lông cực kỳ",ket_cau,0
+1069,1,giá quá đắt so with hiệu quả mang lại cực kỳ,gia_ca,0
+1070,1,dùng xong da bị khô căng khó chịu cực kỳ,cong_dung,0
+1071,1,"thấm rất chậm, để lại lớp màng bóng nhờn ấy",ket_cau,0
+1072,1,"bao bì lỏng lẻo, serum bị rò rỉ cực kỳ",other,0
+1073,1,không thấy bất kỳ tác dụng nào trên da,cong_dung,0
+1074,1,"mùi như nhựa cháy, rất khó ngửi nhé",mui_huong,0
+1075,1,gây đổ dầu nhiều hơn bình thường nhé,ket_cau,0
+1076,1,da bị bong tróc sau vài lần sử dụng nhé,cong_dung,0
+1077,1,chất serum bị vón cục khi bôi vãi,ket_cau,0
+1078,1,"phí tiền, không bao giờ mua lại lắm",other,0
+1079,1,làm da bị sạm đi sau khi dùng ấy,cong_dung,0
+1080,1,bôi lên bị châm chích và đỏ ửng cực kỳ,cong_dung,0
+1081,1,"kết cấu quá đặc, gây bí bách lỗ chân lông nhé",ket_cau,0
+1082,1,giá quá đắt so with hiệu quả mang lại vãi,gia_ca,0
+1083,1,dùng xong da bị khô căng khó chịu hoàn toàn,cong_dung,0
+1084,3,"mùi hương bình thường, không quá đặc sắc ấy",mui_huong,1
+1085,3,"kết cấu dạng nước, lỏng và trong suốt cực kỳ",ket_cau,1
+1086,3,mới dùng vài lần nên chưa thấy hiệu quả rõ rệt,cong_dung,1
+1087,3,"giá cả ổn, đóng gói bình thường",other,1
+1088,3,"thấm ở mức trung bình, không nhanh không chậm cực kỳ",ket_cau,1
+1089,3,"bao bì đơn giản, dễ sử dụng ấy",other,1
+1090,3,dùng ổn nhưng không thần thánh như quảng cáo cực kỳ,other,1
+1091,3,"mùi hơi nhẹ, bay nhanh sau khi bôi lắm",mui_huong,1
+1092,3,da không bị kích ứng nhưng cũng chưa đẹp lên cực kỳ,cong_dung,1
+1093,3,"sản phẩm lỏng như nước, dễ đổ vãi",ket_cau,1
+1094,3,"mùi hương bình thường, không quá đặc sắc lắm",mui_huong,1
+1095,3,"kết cấu dạng nước, lỏng và trong suốt",ket_cau,1
+1096,3,"giá cả ổn, đóng gói bình thường nhé",other,1
+1097,3,"thấm ở mức trung bình, không nhanh không chậm thật sự",ket_cau,1
+1098,3,"bao bì đơn giản, dễ sử dụng cực kỳ",other,1
+1099,3,dùng ổn nhưng không thần thánh như quảng cáo ấy,other,1
+1100,3,"mùi hơi nhẹ, bay nhanh sau khi bôi",mui_huong,1
